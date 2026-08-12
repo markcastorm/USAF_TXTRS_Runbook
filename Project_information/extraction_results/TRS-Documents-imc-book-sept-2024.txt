@@ -1,0 +1,32 @@
+PDF: D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\TRS-Documents-imc-book-sept-2024.pdf
+================================================================================
+Quarter:    2024-Q2
+As-of date: 6/30/2024
+Keys found: 20 / 20
+
+KEY                              LEVEL   ACTUAL%  INTERIM%
+------------------------------------------------------------
+TOTALEXPOSURE                       --     104.7     104.0
+DOMESTICEQUITIES                34,350      16.9      17.2
+DEVELOPEDEQUITIES               24,306      11.9      12.4
+EMEQUITIES                      17,894       8.8       8.6
+PRIVATEEQUITY                   33,676      16.5      16.7
+EQUITIES                       110,226      54.1      54.9
+GOVERNMENTBONDS                 27,643      13.6      15.3
+HEDGEFUNDS                      10,017       4.9       4.7
+ABSOLUTERETURN                   7,316       3.6       0.0
+STABLEVALUE                     44,976      22.1      20.0
+REALESTATE                      29,347      14.4      14.7
+NATURALRESOURCES                13,836       6.8       6.8
+COMMODITIES                        236       0.1       0.0
+REALRETURN                      43,419      21.3      21.5
+RISKPARITY                      14,706       7.2       7.6
+RISKPARITYSTRATEGIES            14,706       7.2       7.6
+CASH                             4,728       2.3       2.0
+LEVERAGE                       -14,362      -7.1      -6.0
+NETASSETALLOCATION              -9,635      -4.7      -4.0
+TOTAL                          203,693     100.0        --
+
+--- Spot-check vs. known values ---
+  EQUITIES.actual_alloc: OK
+  EQUITIES.interim_target: OK

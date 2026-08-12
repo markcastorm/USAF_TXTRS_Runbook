@@ -1,0 +1,28 @@
+PDF: D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\board-book-imd-2026-04.pdf
+================================================================================
+Quarter:    2025-Q4
+As-of date: December 31, 2025
+Keys found: 20 / 20
+
+KEY                              LEVEL   ACTUAL%  INTERIM%
+------------------------------------------------------------
+TOTALEXPOSURE                       --     103.2     104.0
+DOMESTICEQUITIES                87,297      37.1      37.9
+DEVELOPEDEQUITIES               11,729       5.0       4.9
+EMEQUITIES                       2,499       1.1       1.0
+PRIVATEEQUITY                   33,693      14.3      15.0
+EQUITIES                       135,218      57.5      58.7
+GOVERNMENTBONDS                 20,573       8.7       9.7
+HEDGEFUNDS                      11,850       5.0       4.9
+ABSOLUTERETURN                   8,323       3.5       0.0
+STABLEVALUE                     48,449      20.6      20.4
+REALESTATE                      30,650      13.0      13.3
+NATURALRESOURCES                15,928       6.8       6.7
+COMMODITIES                        703       0.3       0.0
+REALRETURN                      47,280      20.1      20.0
+RISKPARITY                      11,831       5.0       4.9
+RISKPARITYSTRATEGIES            11,831       5.0       4.9
+CASH                             6,648       2.8       2.0
+LEVERAGE                       -14,261      -6.1      -6.0
+NETASSETALLOCATION              -7,613      -3.2      -4.0
+TOTAL                          235,166     100.0     100.0

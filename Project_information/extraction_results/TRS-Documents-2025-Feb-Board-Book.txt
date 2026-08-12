@@ -1,0 +1,3 @@
+PDF: D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\TRS-Documents-2025-Feb-Board-Book.pdf
+================================================================================
+DATA_NOT_AVAILABLE: No Asset Allocation table found in D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\TRS-Documents-2025-Feb-Board-Book.pdf — likely a general board book with no investment committee data.

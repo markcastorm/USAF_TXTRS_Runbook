@@ -1,0 +1,264 @@
+PDF: D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\imc-book-july-2026.pdf
+================================================================================
+Pages: 69
+Table found on page 20 (0-idx: 19)
+As-of date: March 31, 2026
+
+--- RAW PAGE TEXT (first 3000 chars) ---
+Asset Allocation Compliance | As of March 31, 2026
+Allocation vs. Targets
+Within IPS
+Range?
+Policy Range¹
+(%)
+Relative to
+Long-Term
+Policy Target
+(%)
+Long-Term
+Policy Target
+(%)
+Relative to Interim
+Policy Target
+(%)
+Interim Policy
+Target
+(%)
+Current
+Allocation
+(%)
+Balance
+($M)
+93 – 115
+-1.3
+104.0
+-1.3
+104.0
+102.7
+Investment Exposure
+50 – 64
+-0.3
+57.0
+-1.9
+58.6
+56.7
+132,389
+Global Equity
+Yes
+29 – 44
+-2.7
+39.0
+-2.1
+38.4
+36.3
+84,886
+All Country
+Yes
+-5 – 5
+-
+-
+-
+-
+-
+0
+USA
+Yes
+0 – 10
+0.2
+5.0
+0.3
+4.9
+5.2
+12,085
+Non-U.S. Developed
+Yes
+-4 – 6
+0.3
+1.0
+0.3
+1.0
+1.3
+2,957
+Emerging Markets
+Yes
+7 – 19
+1.9
+12.0
+-0.4
+14.3
+13.9
+32,461
+Private Equity
+14 – 28
+-0.2
+21.0
+0.1
+20.7
+20.8
+48,513
+Stable Value
+Yes
+0 – 15
+-1.3
+10.0
+-1.1
+9.8
+8.7
+20,320
+Government Bonds - Nominal
+Yes
+0 – 11
+-2.4
+6.0
+-2.3
+5.9
+3.6
+8,329
+Government Bonds - Real
+Yes
+0 – 10
+0.2
+5.0
+0.3
+4.9
+5.2
+12,113
+Stable Value Hedge Funds
+Yes
+0 – 20
+3.3
+0.0
+3.3
+0.0
+3.3
+7,752
+Absolute Return
+14 – 28
+-1.1
+21.0
+0.1
+19.8
+19.9
+46,375
+Real Return
+Yes
+10 – 20
+-2.0
+15.0
+0.0
+13.0
+13.0
+30,254
+Real Estate
+Yes
+1 – 11
+0.8
+6.0
+0.0
+6.8
+6.8
+15,877
+ENRI
+Yes
+0 – 5
+0.1
+0.0
+0.1
+0.0
+0.1
+244
+Commodities
+0 – 10
+0.3
+5.0
+0.4
+4.9
+5.3
+12,473
+Risk Parity
+Yes
+0 – 10
+0.3
+5.0
+0.4
+4.9
+5.3
+12,473
+Risk Parity
+--
+1.3
+-4.0
+1.3
+-4.0
+-2.7
+-6,221
+Net Asset Allocation
+Yes
+0 – 7
+1.1
+2.0
+1.1
+2.0
+3.1
+7,332
+Cash Equivalents
+Yes
+--
+0.2
+-6.0
+0.2
+-6.0
+-5.8
+-13,552
+Asset Allocation Leverage
+--
+0.0
+100.0
+0.0
+100.0
+100.0
+233,530
+Total Fund
+¹Policy Range reflects ranges as noted in the TRS Investment Policy Statement
+Teacher Retirement System of Texas
+Page 11 of 34 
+
+
+fitz tables: 7 rows extracted
+
+--- RAW TABLE ROWS ---
+  Row   0: ['Allocation vs. Targets', '', '', '', '']
+  Row   1: ['', '', 'Relative to\nCurrent Interim Policy Relative to Interim Long-Term Long-Term\nBalance Allocation Target Policy Target Policy Target Policy Target Policy Range¹ Within IPS\n($M) (%) (%) (%) (%) (%) (%) Range?', '', '']
+  Row   2: ['', '', '', '', '']
+  Row   3: ['', '', '', '', '']
+  Row   4: ['', '', '', '', '']
+  Row   5: ['Investment Exposure', '', '', '102.7', '104.0 -1.3 104.0 -1.3 93 – 115']
+  Row   6: ['Global Equity 132,389 56.7 58.6 -1.9 57.0 -0.3 50 – 64', '', '', '', '']
+
+--- ROW MAPPING ---
+  UNMAPPED: 'Allocation vs. Targets' → 'allocation vs. targets'
+  TOTALEXPOSURE                  level=None, actual%=102.7, interim_tgt%=None  | raw=[102.7]
+  UNMAPPED: 'Global Equity 132,389 56.7 58.6 -1.9 57.0 -0.3 50 – 64' → 'global equity 132,389 56.7 58.6 -1.9 57.0 -0.3 50 – 64'
+
+--- FINAL MAPPED DATA ---
+As-of date: March 31, 2026
+  TOTALEXPOSURE                   level=None          actual%=102.7     interim_tgt%=None
+  EQUITIES                        level=None          actual%=None      interim_tgt%=None
+  DOMESTICEQUITIES                level=None          actual%=None      interim_tgt%=None
+  DEVELOPEDEQUITIES               level=None          actual%=None      interim_tgt%=None
+  EMEQUITIES                      level=None          actual%=None      interim_tgt%=None
+  PRIVATEEQUITY                   level=None          actual%=None      interim_tgt%=None
+  STABLEVALUE                     level=None          actual%=None      interim_tgt%=None
+  GOVERNMENTBONDS                 level=None          actual%=None      interim_tgt%=None
+  HEDGEFUNDS                      level=None          actual%=None      interim_tgt%=None
+  ABSOLUTERETURN                  level=None          actual%=None      interim_tgt%=None
+  REALRETURN                      level=None          actual%=None      interim_tgt%=None
+  REALESTATE                      level=None          actual%=None      interim_tgt%=None
+  NATURALRESOURCES                level=None          actual%=None      interim_tgt%=None
+  COMMODITIES                     level=None          actual%=None      interim_tgt%=None
+  RISKPARITY                      level=None          actual%=None      interim_tgt%=None
+  RISKPARITYSTRATEGIES            level=None          actual%=None      interim_tgt%=None
+  NETASSETALLOCATION              level=None          actual%=None      interim_tgt%=None
+  CASH                            level=None          actual%=None      interim_tgt%=None
+  LEVERAGE                        level=None          actual%=None      interim_tgt%=None
+  TOTAL                           level=None          actual%=None      interim_tgt%=None

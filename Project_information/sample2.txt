@@ -1,0 +1,1550 @@
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class="js fontawesome-i2svg-active fontawesome-i2svg-complete" data-once="cvjquery translateOverrides"><head>
+    <meta charset="utf-8">
+<script nonce="">window.__cspNonce="nQUR2JEfSvrFbiqSGtRHig";</script>
+<meta name="description" content="July 16, 2026 | Board Summary">
+<link rel="canonical" href="https://trs.texas.gov/about/trustees/board-meetings/board-meeting-july-16-17-2026">
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<link rel="icon" href="/themes/custom/trstx/favicon.ico" type="image/vnd.microsoft.icon">
+<script nonce="">window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};a2a_config.icon_color = "#154A6B";</script>
+
+    <title>Board Meeting | July 16-17, 2026 | Teacher Retirement System of Texas</title>
+    <link rel="stylesheet" media="all" href="/files/css/css_TVLoVZB00mV7LEFQOjWuJfYR-2u-TRXh4FNRPj0Vco0.css?delta=0&amp;language=en&amp;theme=trstx&amp;include=eJx9k2GOnDAMhS8EpKrU81hO4oF0kjiyzQA9fQO7lVa7bP8g8vJh-9kGYzTGejh8f5kewtUGVCWDVH9TMBYXVKdOgGeJJGAMhl7vqZLq7UVr-YC2-pwCWuIKr0Qb5KQGakcmPcMKNRZLdQZL7TYBvagaYI1QiC5ybRGNbuFH94IbKRf6H5ZqEEIlOHnQ9IeuBPneScaD17cS7Gg8C7blANsIn7fRP3reDk3bMYMWzBkK7rClaAs8hHSBlsJT4ZH2uzBChV8EASVCpIZi5eyExzjfuzLaUeHnrx-dqZVk8GTWp0d7Y6XY8-R-VDdTv8Q8eGZT6246L5LYPVjKV7VypCGwkAtcGtdehE6fqXHsxa0D7dab-HRR1oZ5ej8OhWJC95Z_CtjO1gxN-LVq_77PwRYq5ObMHvN4bkef8z_gvf1-TbnvovPZj4HzmAJXHRfCLn6DdjLVHopGnzk8x8ufEkpYAFsCXI1PT5mM3Df6oBwS9tGdFs4Near7Kk2XgUEPNSrutDSYqO2fLV0iKIVVkh3uw7oO59-h7npOheOa6S94_3Zu">
+<link rel="stylesheet" media="all" href="/files/css/css_Fvu_G1Zqg5L4KEs1g_FLSUgenQsYs2UKrPDxcu5N3MM.css?delta=1&amp;language=en&amp;theme=trstx&amp;include=eJx9k2GOnDAMhS8EpKrU81hO4oF0kjiyzQA9fQO7lVa7bP8g8vJh-9kGYzTGejh8f5kewtUGVCWDVH9TMBYXVKdOgGeJJGAMhl7vqZLq7UVr-YC2-pwCWuIKr0Qb5KQGakcmPcMKNRZLdQZL7TYBvagaYI1QiC5ybRGNbuFH94IbKRf6H5ZqEEIlOHnQ9IeuBPneScaD17cS7Gg8C7blANsIn7fRP3reDk3bMYMWzBkK7rClaAs8hHSBlsJT4ZH2uzBChV8EASVCpIZi5eyExzjfuzLaUeHnrx-dqZVk8GTWp0d7Y6XY8-R-VDdTv8Q8eGZT6246L5LYPVjKV7VypCGwkAtcGtdehE6fqXHsxa0D7dab-HRR1oZ5ej8OhWJC95Z_CtjO1gxN-LVq_77PwRYq5ObMHvN4bkef8z_gvf1-TbnvovPZj4HzmAJXHRfCLn6DdjLVHopGnzk8x8ufEkpYAFsCXI1PT5mM3Df6oBwS9tGdFs4Near7Kk2XgUEPNSrutDSYqO2fLV0iKIVVkh3uw7oO59-h7npOheOa6S94_3Zu">
+<link rel="stylesheet" media="all" href="/files/css/css_FR_YeuYoq4SDitGVaB77NLBpTK1v4U-hyvp0_2jHeRg.css?delta=2&amp;language=en&amp;theme=trstx&amp;include=eJx9k2GOnDAMhS8EpKrU81hO4oF0kjiyzQA9fQO7lVa7bP8g8vJh-9kGYzTGejh8f5kewtUGVCWDVH9TMBYXVKdOgGeJJGAMhl7vqZLq7UVr-YC2-pwCWuIKr0Qb5KQGakcmPcMKNRZLdQZL7TYBvagaYI1QiC5ybRGNbuFH94IbKRf6H5ZqEEIlOHnQ9IeuBPneScaD17cS7Gg8C7blANsIn7fRP3reDk3bMYMWzBkK7rClaAs8hHSBlsJT4ZH2uzBChV8EASVCpIZi5eyExzjfuzLaUeHnrx-dqZVk8GTWp0d7Y6XY8-R-VDdTv8Q8eGZT6246L5LYPVjKV7VypCGwkAtcGtdehE6fqXHsxa0D7dab-HRR1oZ5ej8OhWJC95Z_CtjO1gxN-LVq_77PwRYq5ObMHvN4bkef8z_gvf1-TbnvovPZj4HzmAJXHRfCLn6DdjLVHopGnzk8x8ufEkpYAFsCXI1PT5mM3Df6oBwS9tGdFs4Near7Kk2XgUEPNSrutDSYqO2fLV0iKIVVkh3uw7oO59-h7npOheOa6S94_3Zu">
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/23316","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"G-VMCZB24M9B","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":{"department":"EX"}},"ajaxPageState":{"libraries":"eJyNVG2S2yAMvZBtOp3pLXoHRgbFIQFEkezEPX2F4-1uE-9O_3hAetbH0xPgvRDk1cB-GE6VsnTAjGJDvqATqsYxD4qwI1WP1QpZgZGPUSnkQ0cpcbVlHmNwIIGyXQLebAwslmWNyC1sxUJVQp6shHKYABfMYiF7mxA35Fw8CB6CT9oL3JAp4VewkF1FYLQNbzn8xi1BPO4kwkrzowRZC00Vynm1ckO4Hkb_2PNt5XBbJ8sJYrQJ7vYWvJztqSKfbQnuyvYU7kdhKiZa0Dqo3nosUCU1Jkbw03FXgndg-_3HN8XkjPUZc3nMlBGqOyvzPEdhe0bwG__0ZupGFNGp470Qo9f6ol7ZTKhBIXYjkbAoC5qn1kDmRDW9WqdII8S-zVrjv_ozeexcDNoUB492gRj8g7XLrxnratwyPE5DOP03dPcpnioaR6lQbv8NzwX0vfI5v8Ckstz7Hpw6vGb4FBCxNiWDzPxG-P9AEzLD9Frejh1VmN7VOY2fITZBLEoDdXgX5fZqfJ0LxGG_dh-2wHw4D7xMX_kGPofUTURTRN33yUz6eb4PcIF7NymPmaPSbFTPk6rsFAmkS-gDmIdgBgeljagrlZaNI104OaMmfpLGDtj3bJxD1EfHjHHsHcU-OMrcN5kqw8dQRYasobAfI7lrvwly1zmUYGEWakRG1II_sXdMLoDuaGuhPQVXNq-mYWug45UFk2ktddtYzLteHvd_q2-qVdXtvqf2N6Pdpu3JzW3Lf7YxPuyMbq5BVk3mruMs8pbi3eO4bMGwz5QdPrs_jHl3vU_v78nqW6NboSvZnmk223dI5OeIfwB_NHcm","theme":"trstx","theme_token":null},"ajaxTrustedUrl":{"\/search":true},"clientside_validation_jquery":{"validate_all_ajax_forms":2,"force_validate_on_blur":true,"force_html5_validation":false,"messages":{"required":"This field is required.","remote":"Please fix this field.","email":"Please enter a valid email address.","url":"Please enter a valid URL.","date":"Please enter a valid date.","dateISO":"Please enter a valid date (ISO).","number":"Please enter a valid number.","digits":"Please enter only digits.","equalTo":"Please enter the same value again.","maxlength":"Please enter no more than {0} characters.","minlength":"Please enter at least {0} characters.","rangelength":"Please enter a value between {0} and {1} characters long.","range":"Please enter a value between {0} and {1}.","max":"Please enter a value less than or equal to {0}.","min":"Please enter a value greater than or equal to {0}.","step":"Please enter a multiple of {0}."}},"trstx":{"documentExtensions":["txt","rtf","doc","docx","ppt","pptx","xls","xlsx","pdf","odf","odg","odp","ods","odt","fodt","fods","fodp","fodg","key","numbers","pages"]},"translationOverrides":{"headerFooter":{"es":{"Obtenci\u00f3n":"Adquisiciones","Carreras":"Empleos","pol\u00edtica de privacidad":"Pol\u00edtica de privacidad","Texas en l\u00ednea":"Texas en L\u00ednea"}},"body":{"es":{"Formularios TRS":"Formularios de TRS","Portal MyTRS":"Ports de MyTRS"}},"paths":[{"path":"\/pension-benefits","overrides":{"es":{"jubilado o beneficiario":"jubilados o beneficiario"}}}]},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":false,"extTitleNoOverride":false,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"0","extLabel":"(link is external)","extImgClass":false,"extSubdomains":false,"extExclude":"","extInclude":"","extCssExclude":"","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"0","telClass":"0","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":true,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"gtranslate":{"switcher_horizontal_position":"inline","switcher_vertical_position":"inline","horizontal_position":"inline","vertical_position":"inline","float_switcher_open_direction":"top","switcher_open_direction":"bottom","default_language":"en","native_language_names":1,"detect_browser_language":0,"add_new_line":1,"select_language_label":"Select Language","flag_size":32,"flag_style":"2d","globe_size":60,"alt_flags":[],"wrapper_selector":".gtranslate_wrapper","url_structure":"none","custom_domains":null,"languages":["en","es"],"custom_css":"","flags_location":"\/modules\/contrib\/gtranslate\/flags\/"},"csp":{"nonce":"nQUR2JEfSvrFbiqSGtRHig"},"search_api_autocomplete":{"solr_search":{"selector":":submit:first","auto_submit":true}},"user":{"uid":0,"permissionsHash":"a1fa092a69ad10cbbd71a5a134f19f046777caa4dd485b1b6e2b71d6540e299c"}}</script>
+<script src="/files/js/js_Cp5M-d23QIQCONUnR-kc9Qk_iuUgwR8jMFhbDU8efPo.js?scope=header&amp;delta=0&amp;language=en&amp;theme=trstx&amp;include=eJyNUdFuwyAM_CESfmT_gBxwKK2LM9ukzd-Ptuk6Vdq0F3Q-Hz5zQErGUDcPOxhn4WoOVNFCqUeMxuKPOnZBUASJhyCojUzDASGVmoPxk3ITmqEEvC6smMJcqJfqM1YUIBepYDUtCcMKVBJY4RqOnw1l83EdH2gsM_5XuvfQ4dWo1JNP0hagcS_d3F8DF1Q-o_-BR13zX71RD-XsMnMmDAbZ53681yMc4eqyCVSlvoO_lJR7bDMxmFuE16ZhAu03Dtg9MvEENKhtfbX8FBBs3CxMrVBC8RNNQ2QaSuSqwy1iFLcHD0sJ0IwjnxfCbvgL70zUrh5iZEk9tr1-87-ToUvQJ47t3OP-uEX24BVjk2KbnyCepmb2HPPqRF3uw3CoXOPuGl5xfKPAK4r0r_wCw0f3-A"></script>
+<script src="/libraries/fontawesome/js/all.min.js?v=6.4.2" defer="" data-auto-add-css="false"></script>
+<script src="/libraries/fontawesome/js/v4-shims.min.js?v=6.4.2" defer=""></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tj5ep2"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-VMCZB24M9B" type="text/javascript"></script>
+<script src="/files/js/js_qIcjqkF-C35zuOgDfJ5pvrpA7M83ANSFID5e9gi0HFg.js?scope=header&amp;delta=4&amp;language=en&amp;theme=trstx&amp;include=eJyNUdFuwyAM_CESfmT_gBxwKK2LM9ukzd-Ptuk6Vdq0F3Q-Hz5zQErGUDcPOxhn4WoOVNFCqUeMxuKPOnZBUASJhyCojUzDASGVmoPxk3ITmqEEvC6smMJcqJfqM1YUIBepYDUtCcMKVBJY4RqOnw1l83EdH2gsM_5XuvfQ4dWo1JNP0hagcS_d3F8DF1Q-o_-BR13zX71RD-XsMnMmDAbZ53681yMc4eqyCVSlvoO_lJR7bDMxmFuE16ZhAu03Dtg9MvEENKhtfbX8FBBs3CxMrVBC8RNNQ2QaSuSqwy1iFLcHD0sJ0IwjnxfCbvgL70zUrh5iZEk9tr1-87-ToUvQJ47t3OP-uEX24BVjk2KbnyCepmb2HPPqRF3uw3CoXOPuGl5xfKPAK4r0r_wCw0f3-A"></script>
+
+          <script type="text/javascript" src="/modules/contrib/seckit/js/seckit.document_write.js"></script><!--
+        <link type="text/css" rel="stylesheet" id="seckit-clickjacking-no-body" media="all" href="/modules/contrib/seckit/css/seckit.no_body.css" />
+        <!-- stop SecKit protection -->
+        <noscript>
+        <link type="text/css" rel="stylesheet" id="seckit-clickjacking-noscript-tag" media="all" href="/modules/contrib/seckit/css/seckit.noscript_tag.css" />
+        <div id="seckit-noscript-tag">
+          Sorry, you need to enable JavaScript to visit this website.
+        </div>
+        </noscript><style class="gtranslate_css">div.skiptranslate,#google_translate_element2{display:none!important}body{top:0!important}font font{background-color:transparent!important;box-shadow:none!important;position:initial!important}.gt_float_switcher{font-family:Arial;font-size:20px;border-radius:2px;color:#555;display:inline-block;line-height:20px;box-shadow:rgba(0,0,0,0.15) 0 5px 15px;background:#fff;overflow:hidden;transition:all .5s cubic-bezier(0.4, 0, 1, 1)}.gt_float_switcher img{vertical-align:middle;display:inline-block;width:33px;height:auto;margin:0 5px 0 0;border-radius:3px}.gt_float_switcher .gt_options{position:relative;z-index:777;max-height:250px;overflow-y:auto;transform:translateY(-30px);opacity:0;cursor:pointer;transition:all .8s cubic-bezier(.3,1.1,.4,1.1)}.gt_float_switcher .gt_options a{display:block;text-decoration:none;padding:10px 15px;color:#444;transition:color .4s linear}.gt_float_switcher .gt-selected{position:relative;z-index:888;background-color:#fff;cursor:pointer;text-transform:uppercase;overflow:hidden;false}.gt_float_switcher .gt_options.gt-open{opacity:1;transform:translateX(0px)}.gt_float_switcher .gt_options::-webkit-scrollbar-track{background-color:#f5f5f5}.gt_float_switcher .gt_options::-webkit-scrollbar{width:5px}.gt_float_switcher .gt_options::-webkit-scrollbar-thumb{background-color:#888}.gt_float_switcher .gt_options a:hover{background:#6070a0;color:#fff}.gt_float_switcher .gt_options a.gt-current{display:none}.gt_float_switcher .gt-selected .gt-current-lang{padding:10px 15px;color:#333;font-weight:bold}.gt_float_switcher .gt-selected .gt-current-lang span.gt-lang-code{position:relative;top:2px}.gt_float_switcher .gt-selected .gt-current-lang span.gt_float_switcher-arrow{display:inline-block;height:24px;width:15px;vertical-align:middle;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 285 285'><path d='M282 76.5l-14.2-14.3a9 9 0 0 0-13.1 0L142.5 174.4 30.3 62.2a9 9 0 0 0-13.2 0L3 76.5a9 9 0 0 0 0 13.1l133 133a9 9 0 0 0 13.1 0l133-133a9 9 0 0 0 0-13z' style='fill:%23666'/></svg>");background-position:50%;background-size:11px;background-repeat:no-repeat;transition:all .3s;transform:rotate(-180deg)}.gt_float_switcher .gt-selected .gt-current-lang span.gt_float_switcher-arrow.gt_arrow_rotate{transform:rotate(0deg)}</style><script src="https://static.addtoany.com/menu/modules/core.esvb6xg2.js" type="module"></script></head>
+  <body class="layout-one-sidebar layout-sidebar-first has-featured-top page-node-23316 about-trs path-node node--type-provus-meeting scrolldown scrolled" data-once="b-root" data-new-gr-c-s-check-loaded="14.1317.0" data-gr-ext-installed="">
+    <a href="#main-content" class="visually-hidden-focusable" data-once="document-links">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    <div id="page-wrapper">
+  <div id="page">
+          <div class="alert-banner">
+          <section class="row region region-alert-banner">
+    <div class="views-element-container views-blockbootstrap-site-alert-bootstrap-site-alert-block block block-views block-views-blockbootstrap-site-alert-bootstrap-site-alert-block" id="block-trstx-views-block-bootstrap-site-alert-block">
+  
+    
+      <div class="content">
+      <div><div data-component-id="trstx:alert_status_banner" class="alert bs-site-alert alert-plain has-image">
+  <div class="alert--inner container-xl">
+    <div class="text">
+      <div class="title">
+                      <img loading="lazy" src="/files/styles/status_banner_image/public/images/logo-texas-america250_color.png?itok=HyUM2e4U" width="170" height="63" alt="Logo for Texas America 250" class="image-style-status-banner-image">
+
+
+
+              </div>
+      <div class="message"><p>In 2026, America celebrates its 250th anniversary. Learn more at <a href="https://www.texasamerica250.com" class="ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">www.texasamerica250.com</a></p></div>
+    </div>
+      </div>
+</div>
+
+
+</div>
+
+    </div>
+  </div>
+
+  </section>
+
+      </div>
+    
+    <header id="header" class="header" role="banner" aria-label="Site header">
+  
+    <nav class="navbar navbar-expand-lg" id="navbar-main" aria-label="Main menu">
+            <div class="header-container container-xl">
+      
+        <div class="header-inner d-flex w-100">
+
+          <!-- Branding -->
+          <div class="header-branding d-flex align-items-center">
+              <section class="row region region-branding">
+      <a href="/" title="Home" rel="home" class="navbar-brand" data-once="document-links">
+          <img src="/themes/custom/trstx/logo-reversed.png" alt="Home" class="img-fluid d-inline-block align-top">
+        <span class="ml-2 d-none d-md-inline"></span>
+  </a>
+
+  </section>
+
+          </div>
+
+          <!-- Translate, Search, Mobile Toggle -->
+          <div class="header-controls-mobile d-flex d-lg-none justify-content-end">
+                          <div class="d-none d-md-block d-lg-none">  <nav role="navigation" aria-labelledby="block-trstx-mytrslogin-menu" id="block-trstx-mytrslogin" class="menu-blockmytrs-login block block-menu navigation menu--mytrs-login">
+            
+  <h2 class="visually-hidden" id="block-trstx-mytrslogin-menu">MyTRS Login</h2>
+  
+
+        
+                  <ul class="nav" data-component-id="bootstrap_barrio:menu">
+                    <li class="nav-item">
+                <a href="https://mytrs.texas.gov/MbrSelfService" class="nav-link nav-link-https--mytrstexasgov-mbrselfservice ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><span class="first">MyTRS</span> Login</a>
+              </li>
+        </ul>
+  
+
+
+
+  </nav>
+
+</div>
+            
+                            <div id="block-trstx-gtranslate" class="gtranslate-block block block-gtranslate block-gtranslate-block">
+  
+    
+      <div class="content">
+        <button class="language-switcher collapsed" aria-label="Language switcher" data-bs-toggle="collapse" data-bs-target="#gtranslateContainer" aria-expanded="false" aria-controls="gtranslateContainer" aria-haspopup="true"></button>
+  <div class="gtranslate-container collapse" id="gtranslateContainer" role="menu">
+    <div class="gtranslate_wrapper gt_container--c8la1f"><!-- GTranslate: https://gtranslate.com --><div id="google_translate_element2"></div><div id="gt_float_wrapper"><div class="gt_float_switcher notranslate" style="opacity: 1;"><div class="gt_options" style="display:none"><a href="#" class="nturl gt-current" data-gt-lang="en" role="menuitem" data-once="document-links"><img data-gt-lazy-src="/modules/contrib/gtranslate/flags/svg/en.svg" alt="en"> English</a><a href="#" class="nturl" data-gt-lang="es" role="menuitem" data-once="document-links"><img data-gt-lazy-src="/modules/contrib/gtranslate/flags/svg/es.svg" alt="es"> Español</a></div><div class="gt-selected"><div class="gt-current-lang"><img src="/modules/contrib/gtranslate/flags/svg/en.svg" alt="en"> <span class="gt-lang-code">en</span> <span class="gt_float_switcher-arrow"></span></div></div></div></div></div>
+  </div>
+
+    </div>
+  </div>
+
+
+            
+                          <div class="header-search-link d-flex align-items-center">
+                <a class="nav-link" aria-label="Search Page" href="/search" data-once="document-links">
+                  <span class="inner d-flex justify-content-center align-items-center">
+                    <svg class="svg-inline--fa fa-magnifying-glass" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="magnifying-glass" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"></path></svg><!-- <span class="fas fa-search"></span> Font Awesome fontawesome.com -->
+                  </span>
+                </a>
+              </div>
+            
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#CollapsingNavbar" aria-controls="CollapsingNavbar" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+          </div>
+
+          <!-- Main menu + mobile items -->
+          <div class="header-collapsing">
+            <!-- Utility menu on desktop -->
+            <div class="header-utility d-none d-lg-block">
+              <div class="d-flex justify-content-end">
+                  <nav role="navigation" aria-labelledby="block-trstx-utilitymenu-menu" id="block-trstx-utilitymenu" class="menu-blockutility-menu block block-menu navigation menu--utility-menu">
+            
+  <h2 class="visually-hidden" id="block-trstx-utilitymenu-menu">Utility Menu</h2>
+  
+
+        
+                  <ul class="nav">
+                    <li class="nav-item menu-item--collapsed">
+                <a href="/employers" class="nav-link nav-link--employers" data-drupal-link-system-path="node/2586" data-once="document-links">Employers</a>
+              </li>
+                <li class="nav-item menu-item--collapsed">
+                <a href="/procurement" class="nav-link nav-link--procurement" data-drupal-link-system-path="node/2836" data-once="document-links">Procurement</a>
+              </li>
+                <li class="nav-item menu-item--collapsed">
+                <a href="/careers" class="nav-link nav-link--careers" data-drupal-link-system-path="node/36" data-once="document-links">Careers</a>
+              </li>
+      </ul>
+  
+
+
+  </nav>
+
+
+                  <nav role="navigation" aria-labelledby="block-trstx-mytrslogin-menu" id="block-trstx-mytrslogin" class="menu-blockmytrs-login block block-menu navigation menu--mytrs-login">
+            
+  <h2 class="visually-hidden" id="block-trstx-mytrslogin-menu">MyTRS Login</h2>
+  
+
+        
+                  <ul class="nav" data-component-id="bootstrap_barrio:menu">
+                    <li class="nav-item">
+                <a href="https://mytrs.texas.gov/MbrSelfService" class="nav-link nav-link-https--mytrstexasgov-mbrselfservice ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><span class="first">MyTRS</span> Login</a>
+              </li>
+        </ul>
+  
+
+
+
+  </nav>
+
+
+              </div>
+            </div>
+
+            <div class="collapse navbar-collapse justify-content-end" id="CollapsingNavbar">
+              <div class="header-main d-flex">
+                <div class="header-menu d-flex flex-column">
+                  <div class="d-sm-block d-md-none">  <nav role="navigation" aria-labelledby="block-trstx-mytrslogin-menu" id="block-trstx-mytrslogin" class="menu-blockmytrs-login block block-menu navigation menu--mytrs-login">
+            
+  <h2 class="visually-hidden" id="block-trstx-mytrslogin-menu">MyTRS Login</h2>
+  
+
+        
+                  <ul class="nav" data-component-id="bootstrap_barrio:menu">
+                    <li class="nav-item">
+                <a href="https://mytrs.texas.gov/MbrSelfService" class="nav-link nav-link-https--mytrstexasgov-mbrselfservice ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><span class="first">MyTRS</span> Login</a>
+              </li>
+        </ul>
+  
+
+
+
+  </nav>
+
+</div>
+                  <div class="d-block d-lg-flex primary-menu">  <nav role="navigation" aria-labelledby="block-trstx-main-menu-menu" id="block-trstx-main-menu" class="system-menu-blockmain block block-menu navigation menu--main">
+            
+  <h2 class="visually-hidden" id="block-trstx-main-menu-menu">Main navigation</h2>
+  
+
+        
+              <ul class="nav navbar-nav">
+                    <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/pension-benefits" class="nav-link nav-link--pension-benefits" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/1226" data-once="document-links">Pension <span class="rest">Benefits</span></a>
+                        <a href="/pension-benefits" class="nav-link nav-link--pension-benefits mobile-link" data-drupal-link-system-path="node/1226" data-once="document-links">Pension <span class="rest">Benefits</span></a>
+                        <a href="/pension-benefits" class="nav-link nav-link--pension-benefits dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/1226" data-once="document-links"></a>
+                                      <div class="dropdown-menu">
+            <h3><a href="/pension-benefits" data-drupal-link-system-path="node/1226" data-once="document-links">Pension <span class="rest">Benefits</span></a></h3>
+            <ul>
+                            <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/pension-benefits/know-benefits" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits" data-drupal-link-system-path="node/19281" data-once="document-links">Know Your Benefits</a>
+                        <a href="/pension-benefits/know-benefits" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19281" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/pension-benefits/know-benefits/manage-account" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-manage-account" data-drupal-link-system-path="node/19106" data-once="document-links">Manage Your Member Account</a>
+                        <a href="/pension-benefits/know-benefits/manage-account" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-manage-account dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19106" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/manage-account/register-mytrs" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-manage-account-register-mytrs" data-drupal-link-system-path="node/221" data-once="document-links">Register for MyTRS Member Portal</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/manage-account/refund-account" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-manage-account-refund-account" data-drupal-link-system-path="node/1576" data-once="document-links">Refunding Your Member Account</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/manage-account/keep-info-current" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-manage-account-keep-info-current" data-drupal-link-system-path="node/3001" data-once="document-links">Keep Your Information Current</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/manage-account/name-beneficiary" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-manage-account-name-beneficiary" data-drupal-link-system-path="node/19111" data-once="document-links">Name a Beneficiary</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/manage-account/direct-deposit" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-manage-account-direct-deposit" data-drupal-link-system-path="node/19286" data-once="document-links">Set Up Direct Deposit</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/manage-account/protect-privacy" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-manage-account-protect-privacy" data-drupal-link-system-path="node/19676" data-once="document-links">Protect Your Privacy</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/pension-benefits/know-benefits/understand-benefits" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-understand-benefits" data-drupal-link-system-path="node/19396" data-once="document-links">Understand Your Benefits</a>
+                        <a href="/pension-benefits/know-benefits/understand-benefits" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-understand-benefits dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19396" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/understand-benefits/member-contributions" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-understand-benefits-member-contributions" data-drupal-link-system-path="node/19126" data-once="document-links">Member Contributions</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/understand-benefits/membership-tiers" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-understand-benefits-membership-tiers" data-drupal-link-system-path="node/1146" data-once="document-links">Membership Tiers</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/understand-benefits/understand-pension-fund" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-understand-benefits-understand-pension-fund" data-drupal-link-system-path="node/656" data-once="document-links">Understand Your Pension Fund</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/understand-benefits/social-security" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-understand-benefits-social-security" data-drupal-link-system-path="node/3491" data-once="document-links">Social Security &amp; TRS</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/know-benefits/find-trs-employer" class="nav-link dropdown-item nav-link--pension-benefits-know-benefits-find-trs-employer" data-drupal-link-system-path="node/4371" data-once="document-links">Find a TRS-Covered Employer</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/pension-benefits/active-member-resources" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources" data-drupal-link-system-path="node/2391" data-once="document-links">Active Member Resources</a>
+                        <a href="/pension-benefits/active-member-resources" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/2391" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/quick-start-guide" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-quick-start-guide" data-drupal-link-system-path="node/2216" data-once="document-links">New Member Quick Start Guide</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/benefits-handbook" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-benefits-handbook" data-drupal-link-system-path="node/22821" data-once="document-links">TRS Benefits Handbook</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/service-credit" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-service-credit" data-drupal-link-system-path="node/19401" data-once="document-links">Service Credit</a>
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/pension-benefits/active-member-resources/plan-retirement" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-plan-retirement" data-drupal-link-system-path="node/19181" data-once="document-links">Retirement Planning</a>
+                        <a href="/pension-benefits/active-member-resources/plan-retirement" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-plan-retirement dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19181" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/plan-retirement/resources" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-plan-retirement-resources" data-drupal-link-system-path="node/19116" data-once="document-links">Planning Resources</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/plan-retirement/steps-for-retirement" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-plan-retirement-steps-for-retirement" data-drupal-link-system-path="node/1536" data-once="document-links">Steps For Retirement</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/plan-retirement/retirement-deadlines" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-plan-retirement-retirement-deadlines" data-drupal-link-system-path="node/25641" data-once="document-links">Retirement Deadlines</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/plan-retirement/retirement-eligibility-requirements" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-plan-retirement-retirement-eligibility-requirements" data-drupal-link-system-path="node/18961" data-once="document-links">Eligibility Requirements</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/plan-retirement/annuity-payment-options" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-plan-retirement-annuity-payment-options" data-drupal-link-system-path="node/2066" data-once="document-links">Annuity Payment Options</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/annual-statement" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-annual-statement" data-drupal-link-system-path="node/2136" data-once="document-links">Annual Statement</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/active-member-resources/disability-retirement" class="nav-link dropdown-item nav-link--pension-benefits-active-member-resources-disability-retirement" data-drupal-link-system-path="node/2541" data-once="document-links">Disability Retirement</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/pension-benefits/retiree-resources" class="nav-link dropdown-item nav-link--pension-benefits-retiree-resources" data-drupal-link-system-path="node/1261" data-once="document-links">Retiree Resources</a>
+                        <a href="/pension-benefits/retiree-resources" class="nav-link dropdown-item nav-link--pension-benefits-retiree-resources dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/1261" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/pension-benefits/retiree-resources/annuity-payment-schedule" class="nav-link dropdown-item nav-link--pension-benefits-retiree-resources-annuity-payment-schedule" data-drupal-link-system-path="node/976" data-once="document-links">Annuity Payment Schedule</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/retiree-resources/employment-after-retirement" class="nav-link dropdown-item nav-link--pension-benefits-retiree-resources-employment-after-retirement" data-drupal-link-system-path="node/651" data-once="document-links">Employment After Retirement</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/retiree-resources/tax-information-forms" class="nav-link dropdown-item nav-link--pension-benefits-retiree-resources-tax-information-forms" data-drupal-link-system-path="node/2201" data-once="document-links">Tax Information and Forms</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/beneficiary-resources" class="nav-link dropdown-item nav-link--pension-benefits-beneficiary-resources" data-drupal-link-system-path="node/19121" data-once="document-links">Beneficiary Resources</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/forms" class="nav-link dropdown-item nav-link--pension-benefits-forms" data-drupal-link-system-path="node/76" data-once="document-links">Forms</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/calculators" class="nav-link dropdown-item nav-link--pension-benefits-calculators" data-drupal-link-system-path="node/3061" data-once="document-links">Calculators</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/pension-benefits/counseling-sessions" class="nav-link dropdown-item nav-link--pension-benefits-counseling-sessions" data-drupal-link-system-path="node/381" data-once="document-links">Retirement Sessions &amp; Counseling</a>
+              </li>
+                  </ul>
+          </div>
+        
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits" class="nav-link nav-link--health-benefits" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/3501" data-once="document-links">Health <span class="rest">Benefits</span></a>
+                        <a href="/health-benefits" class="nav-link nav-link--health-benefits mobile-link" data-drupal-link-system-path="node/3501" data-once="document-links">Health <span class="rest">Benefits</span></a>
+                        <a href="/health-benefits" class="nav-link nav-link--health-benefits dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/3501" data-once="document-links"></a>
+                                      <div class="dropdown-menu">
+            <h3><a href="/health-benefits" data-drupal-link-system-path="node/3501" data-once="document-links">Health <span class="rest">Benefits</span></a></h3>
+            <ul>
+                            <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/active-members" class="nav-link dropdown-item nav-link--health-benefits-active-members" data-drupal-link-system-path="node/19256" data-once="document-links">Active Member Health</a>
+                        <a href="/health-benefits/active-members" class="nav-link dropdown-item nav-link--health-benefits-active-members dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19256" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/active-members/coverage" class="nav-link dropdown-item nav-link--health-benefits-active-members-coverage" data-drupal-link-system-path="node/19011" data-once="document-links">Learn About Your Coverage</a>
+                        <a href="/health-benefits/active-members/coverage" class="nav-link dropdown-item nav-link--health-benefits-active-members-coverage dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19011" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/health-benefits/active-members/coverage/rates" class="nav-link dropdown-item nav-link--health-benefits-active-members-coverage-rates" data-drupal-link-system-path="node/1921" data-once="document-links">Rates &amp; Highlights</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/active-members/coverage/benefits" class="nav-link dropdown-item nav-link--health-benefits-active-members-coverage-benefits" data-drupal-link-system-path="node/4376" data-once="document-links">Benefits</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/active-members/coverage/plan-options" class="nav-link dropdown-item nav-link--health-benefits-active-members-coverage-plan-options" data-drupal-link-system-path="node/19016" data-once="document-links">Plan Options</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/active-members/retiring-soon" class="nav-link dropdown-item nav-link--health-benefits-active-members-retiring-soon" data-drupal-link-system-path="node/19036" data-once="document-links">Retiring Soon</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/active-members/resources" class="nav-link dropdown-item nav-link--health-benefits-active-members-resources" data-drupal-link-system-path="node/19091" data-once="document-links">Helpful Resources</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/active-members/trs-activecare-en-espanol" class="nav-link dropdown-item nav-link--health-benefits-active-members-trs-activecare-en-espanol" data-drupal-link-system-path="node/181" data-once="document-links">TRS-ActiveCare en Español</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/retiree-health" class="nav-link dropdown-item nav-link--health-benefits-retiree-health" data-drupal-link-system-path="node/19041" data-once="document-links">Retiree Health</a>
+                        <a href="/health-benefits/retiree-health" class="nav-link dropdown-item nav-link--health-benefits-retiree-health dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19041" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/care-resources" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-care-resources" data-drupal-link-system-path="node/21826" data-once="document-links">TRS-Care Resources</a>
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/retiree-health/eligibility" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-eligibility" data-drupal-link-system-path="node/2171" data-once="document-links">Eligibility &amp; Enrollment</a>
+                        <a href="/health-benefits/retiree-health/eligibility" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-eligibility dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/2171" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/eligibility/enrolling-through-mytrs-portal-faqs" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-eligibility-enrolling-through-mytrs-portal-faqs" data-drupal-link-system-path="node/25771" data-once="document-links">FAQs about Enrolling through the MyTRS Portal</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/retiree-health/care-standard" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-care-standard" data-drupal-link-system-path="node/19096" data-once="document-links">TRS-Care Standard</a>
+                        <a href="/health-benefits/retiree-health/care-standard" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-care-standard dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19096" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/care-standard/coverage" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-care-standard-coverage" data-drupal-link-system-path="node/19056" data-once="document-links">Learn About Coverage</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/sites/default/files/migrated/trs-care-faq-standard.pdf" class="nav-link dropdown-item nav-link--sites-default-files-migrated-trs-care-faq-standardpdf" data-once="document-links" target="_blank" rel="noopener noreferrer">TRS-Care Standard FAQs</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/care-standard/resources" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-care-standard-resources" data-drupal-link-system-path="node/1106" data-once="document-links">Helpful Resources</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/turning-65" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-turning-65" data-drupal-link-system-path="node/146" data-once="document-links">Turning 65</a>
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/retiree-health/medicare" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-medicare" data-drupal-link-system-path="node/2891" data-once="document-links">TRS-Care Medicare Advantage</a>
+                        <a href="/health-benefits/retiree-health/medicare" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-medicare dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/2891" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/medicare/coverage" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-medicare-coverage" data-drupal-link-system-path="node/19066" data-once="document-links">Learn About Coverage</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/sites/default/files/2025-07/trs-care-medicare-advantage-faqs-2025.pdf" class="nav-link dropdown-item nav-link--sites-default-files-2025-07-trs-care-medicare-advantage-faqs-2025pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">TRS-Care Medicare Advantage FAQs</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/medicare/resources" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-medicare-resources" data-drupal-link-system-path="node/19071" data-once="document-links">Helpful Resources</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/dental-vision" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-dental-vision" data-drupal-link-system-path="node/1306" data-once="document-links">TRS-Care Dental and Vision</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/trs-care-planes-de-salud-en-espanol" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-trs-care-planes-de-salud-en-espanol" data-drupal-link-system-path="node/23146" data-once="document-links">TRS-Care en Español</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/retiree-health/rac" class="nav-link dropdown-item nav-link--health-benefits-retiree-health-rac" data-drupal-link-system-path="node/2721" data-once="document-links">Retirees Advisory Committee</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/employers" class="nav-link dropdown-item nav-link--health-benefits-employers" data-drupal-link-system-path="node/646" data-once="document-links">TRS-ActiveCare for Employers</a>
+                        <a href="/health-benefits/employers" class="nav-link dropdown-item nav-link--health-benefits-employers dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/646" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/employers/benefit-admins" class="nav-link dropdown-item nav-link--health-benefits-employers-benefit-admins" data-drupal-link-system-path="node/19216" data-once="document-links">Benefit Administrators</a>
+                        <a href="/health-benefits/employers/benefit-admins" class="nav-link dropdown-item nav-link--health-benefits-employers-benefit-admins dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19216" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/health-benefits/active-care/employers/benefit-admins/plan-resources" class="nav-link dropdown-item nav-link--health-benefits-active-care-employers-benefit-admins-plan-resources" data-drupal-link-system-path="node/19076" data-once="document-links">Plan &amp; Enrollment Information</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/employers/benefit-admins/training-presentations-webinars" class="nav-link dropdown-item nav-link--health-benefits-employers-benefit-admins-training-presentations-webinars" data-drupal-link-system-path="node/19226" data-once="document-links">Training &amp; Presentations</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/employers/benefit-admins/service-teams" class="nav-link dropdown-item nav-link--health-benefits-employers-benefit-admins-service-teams" data-drupal-link-system-path="node/19231" data-once="document-links">Service Teams</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/health-benefits/employers/district-leadership" class="nav-link dropdown-item nav-link--health-benefits-employers-district-leadership" data-drupal-link-system-path="node/19241" data-once="document-links">District Leadership</a>
+                        <a href="/health-benefits/employers/district-leadership" class="nav-link dropdown-item nav-link--health-benefits-employers-district-leadership dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19241" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/health-benefits/employers/district-leadership/how-trs-activecare-works" class="nav-link dropdown-item nav-link--health-benefits-employers-district-leadership-how-trs-activecare-works" data-drupal-link-system-path="node/20331" data-once="document-links">How TRS-ActiveCare Works</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/employers/district-leadership/district-financial-considerations" class="nav-link dropdown-item nav-link--health-benefits-employers-district-leadership-district-financial-considerations" data-drupal-link-system-path="node/20381" data-once="document-links">Financial Considerations</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/employers/district-leadership/testimonials" class="nav-link dropdown-item nav-link--health-benefits-employers-district-leadership-testimonials" data-drupal-link-system-path="node/1356" data-once="document-links">Testimonials</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/employers/district-leadership/district-leaders-helpful-resources" class="nav-link dropdown-item nav-link--health-benefits-employers-district-leadership-district-leaders-helpful-resources" data-drupal-link-system-path="node/20346" data-once="document-links">Helpful Tools and Resources</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/employers/district-leadership/join-trsactivecare" class="nav-link dropdown-item nav-link--health-benefits-employers-district-leadership-join-trsactivecare" data-drupal-link-system-path="node/921" data-once="document-links">Join TRS-ActiveCare</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/contacts" class="nav-link dropdown-item nav-link--health-benefits-contacts" data-drupal-link-system-path="node/19081" data-once="document-links">Health Benefit Contacts</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/health-benefits/events" class="nav-link dropdown-item nav-link--health-benefits-events" data-drupal-link-system-path="node/2846" data-once="document-links">Health Events</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/publications/pulse" class="nav-link dropdown-item nav-link--learning-resources-publications-pulse" data-drupal-link-system-path="taxonomy/term/26" data-once="document-links">Health News &amp; Tips</a>
+              </li>
+                  </ul>
+          </div>
+        
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/learning-resources" class="nav-link nav-link--learning-resources" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/41" data-once="document-links">Learning <span class="rest">Resources</span></a>
+                        <a href="/learning-resources" class="nav-link nav-link--learning-resources mobile-link" data-drupal-link-system-path="node/41" data-once="document-links">Learning <span class="rest">Resources</span></a>
+                        <a href="/learning-resources" class="nav-link nav-link--learning-resources dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/41" data-once="document-links"></a>
+                                      <div class="dropdown-menu">
+            <h3><a href="/learning-resources" data-drupal-link-system-path="node/41" data-once="document-links">Learning <span class="rest">Resources</span></a></h3>
+            <ul>
+                            <li class="nav-item">
+                                    <a href="/learning-resources/peace-mind-resources" class="nav-link dropdown-item nav-link--learning-resources-peace-mind-resources" data-drupal-link-system-path="node/25851" data-once="document-links">Peace of Mind</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/events" class="nav-link dropdown-item nav-link--learning-resources-events" data-drupal-link-system-path="node/56" data-once="document-links">Event Calendar</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/videos" class="nav-link dropdown-item nav-link--learning-resources-videos" data-drupal-link-system-path="node/6" data-once="document-links">Video Library</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/publications" class="nav-link dropdown-item nav-link--learning-resources-publications" data-drupal-link-system-path="node/21" data-once="document-links">Publications</a>
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/learning-resources/life-and-job-changes/life-changes" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes" data-drupal-link-system-path="node/2116" data-once="document-links">Life Changes</a>
+                        <a href="/learning-resources/life-and-job-changes/life-changes" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/2116" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/life-changes/death" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-death" data-drupal-link-system-path="node/20276" data-once="document-links">Death</a>
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/learning-resources/life-and-job-changes/life-changes/divorce" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-divorce" data-drupal-link-system-path="node/20271" data-once="document-links">Divorce</a>
+                        <a href="/learning-resources/life-and-job-changes/life-changes/divorce" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-divorce dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/20271" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/life-changes/divorce/dro" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-divorce-dro" data-drupal-link-system-path="node/1216" data-once="document-links">Divorce and Domestic Relations Order (DRO)</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/life-changes/purchasing-home" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-purchasing-home" data-drupal-link-system-path="node/20266" data-once="document-links">Purchasing a Home</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/life-changes/change-address" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-change-address" data-drupal-link-system-path="node/20286" data-once="document-links">Change of Address</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/life-changes/marriage" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-marriage" data-drupal-link-system-path="node/3216" data-once="document-links">Marriage</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/life-changes/disability" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-disability" data-drupal-link-system-path="node/20281" data-once="document-links">Disability</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/turning-65" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-turning-65" data-drupal-link-system-path="node/20256" data-once="document-links">Turning 65</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/life-changes/starting-family" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-life-changes-starting-family" data-drupal-link-system-path="node/19406" data-once="document-links">Starting a Family</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/learning-resources/life-and-job-changes/job-changes" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes" data-drupal-link-system-path="node/19381" data-once="document-links">Job Changes</a>
+                        <a href="/learning-resources/life-and-job-changes/job-changes" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19381" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/retired" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-retired" data-drupal-link-system-path="node/20261" data-once="document-links">Retired</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/turning-65" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-turning-65" data-drupal-link-system-path="node/20256" data-once="document-links">Turning 65</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/terminating-employment" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-terminating-employment" data-drupal-link-system-path="node/20241" data-once="document-links">Terminating Employment</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/employment-after-retirement" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-employment-after-retirement" data-drupal-link-system-path="node/20251" data-once="document-links">Employment After Retirement</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/returning-to-employment" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-returning-to-employment" data-drupal-link-system-path="node/20246" data-once="document-links">Returning to Employment after Separation</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/new-hire" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-new-hire" data-drupal-link-system-path="node/20191" data-once="document-links">New Hire</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/ready-to-retire" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-ready-to-retire" data-drupal-link-system-path="node/20236" data-once="document-links">Ready to Retire</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/life-and-job-changes/job-changes/nearing-retirement" class="nav-link dropdown-item nav-link--learning-resources-life-and-job-changes-job-changes-nearing-retirement" data-drupal-link-system-path="node/20231" data-once="document-links">Nearing Retirement</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/faqs" class="nav-link dropdown-item nav-link--learning-resources-faqs" data-drupal-link-system-path="node/621" data-once="document-links">FAQs</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/learning-resources/glossary" class="nav-link dropdown-item nav-link--learning-resources-glossary" data-drupal-link-system-path="node/2571" data-once="document-links">Glossary</a>
+              </li>
+                  </ul>
+          </div>
+        
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/investments" class="nav-link nav-link--investments" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/3611" data-once="document-links">Investments <span class="rest"></span></a>
+                        <a href="/investments" class="nav-link nav-link--investments mobile-link" data-drupal-link-system-path="node/3611" data-once="document-links">Investments <span class="rest"></span></a>
+                        <a href="/investments" class="nav-link nav-link--investments dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/3611" data-once="document-links"></a>
+                                      <div class="dropdown-menu">
+            <h3><a href="/investments" data-drupal-link-system-path="node/3611" data-once="document-links">Investments <span class="rest"></span></a></h3>
+            <ul>
+                            <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/investments/strategy" class="nav-link dropdown-item nav-link--investments-strategy" data-drupal-link-system-path="node/1806" data-once="document-links">Investment Strategy</a>
+                        <a href="/investments/strategy" class="nav-link dropdown-item nav-link--investments-strategy dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/1806" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/investments/strategy/culture" class="nav-link dropdown-item nav-link--investments-strategy-culture" data-drupal-link-system-path="node/1166" data-once="document-links">Our Culture</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/strategy/diversification" class="nav-link dropdown-item nav-link--investments-strategy-diversification" data-drupal-link-system-path="node/2901" data-once="document-links">Diversification Framework</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/strategy/risk-management" class="nav-link dropdown-item nav-link--investments-strategy-risk-management" data-drupal-link-system-path="node/136" data-once="document-links">Risk Management</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/investments/teams" class="nav-link dropdown-item nav-link--investments-teams" data-drupal-link-system-path="node/2451" data-once="document-links">Investment Teams</a>
+                        <a href="/investments/teams" class="nav-link dropdown-item nav-link--investments-teams dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/2451" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/investments/teams/leadership" class="nav-link dropdown-item nav-link--investments-teams-leadership" data-drupal-link-system-path="node/2621" data-once="document-links">Executive Leadership</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/teams/risk-portfolio-management" class="nav-link dropdown-item nav-link--investments-teams-risk-portfolio-management" data-drupal-link-system-path="node/1266" data-once="document-links">Risk &amp; Portfolio Management</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/teams/private-markets" class="nav-link dropdown-item nav-link--investments-teams-private-markets" data-drupal-link-system-path="node/641" data-once="document-links">Private Markets</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/teams/public-markets" class="nav-link dropdown-item nav-link--investments-teams-public-markets" data-drupal-link-system-path="node/421" data-once="document-links">Public Markets</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/teams/trading" class="nav-link dropdown-item nav-link--investments-teams-trading" data-drupal-link-system-path="node/1316" data-once="document-links">Trading</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/teams/emerging-managers" class="nav-link dropdown-item nav-link--investments-teams-emerging-managers" data-drupal-link-system-path="node/891" data-once="document-links">Emerging Manager Program</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/teams/investment-operations" class="nav-link dropdown-item nav-link--investments-teams-investment-operations" data-drupal-link-system-path="node/1926" data-once="document-links">Investment Operations</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/investments/managing-capital" class="nav-link dropdown-item nav-link--investments-managing-capital" data-drupal-link-system-path="node/1196" data-once="document-links">Managing Capital for TRS</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/awards" class="nav-link dropdown-item nav-link--investments-awards" data-drupal-link-system-path="node/2531" data-once="document-links">Awards and Recognition</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/investments/join-imd" class="nav-link dropdown-item nav-link--investments-join-imd" data-drupal-link-system-path="node/1571" data-once="document-links">Join Our Team</a>
+              </li>
+                  </ul>
+          </div>
+        
+                        </li>
+                <li class="nav-item menu-item--expanded active dropdown">
+                                                  <a href="/about" class="nav-link active nav-link--about" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/46" data-once="document-links">About <span class="rest">TRS</span></a>
+                        <a href="/about" class="nav-link active nav-link--about mobile-link" data-drupal-link-system-path="node/46" data-once="document-links">About <span class="rest">TRS</span></a>
+                        <a href="/about" class="nav-link active nav-link--about dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/46" data-once="document-links"></a>
+                                      <div class="dropdown-menu">
+            <h3><a href="/about" data-drupal-link-system-path="node/46" data-once="document-links">About <span class="rest">TRS</span></a></h3>
+            <ul>
+                            <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/about/who-we-are" class="nav-link dropdown-item nav-link--about-who-we-are" data-drupal-link-system-path="node/19411" data-once="document-links">Who We Are</a>
+                        <a href="/about/who-we-are" class="nav-link dropdown-item nav-link--about-who-we-are dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19411" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/about/who-we-are/new-headquarters" class="nav-link dropdown-item nav-link--about-who-we-are-new-headquarters" data-drupal-link-system-path="node/19461" data-once="document-links">New Headquarters</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/who-we-are/commitment" class="nav-link dropdown-item nav-link--about-who-we-are-commitment" data-drupal-link-system-path="node/23361" data-once="document-links">A Commitment to You</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/who-we-are/trs-history" class="nav-link dropdown-item nav-link--about-who-we-are-trs-history" data-drupal-link-system-path="node/19136" data-once="document-links">TRS History</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/sites/default/files/2025-03/organizational_chart.pdf" class="nav-link dropdown-item nav-link--sites-default-files-2025-03-organizational-chartpdf" data-once="document-links" target="_blank" rel="noopener noreferrer">TRS Organizational Chart</a>
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/about/who-we-are/fund-insights" class="nav-link dropdown-item nav-link--about-who-we-are-fund-insights" data-drupal-link-system-path="node/1006" data-once="document-links">Pension Fund Insights</a>
+                        <a href="/about/who-we-are/fund-insights" class="nav-link dropdown-item nav-link--about-who-we-are-fund-insights dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/1006" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/fund-insights/financial-and-actuarial-highlights" class="nav-link dropdown-item nav-link--fund-insights-financial-and-actuarial-highlights" data-drupal-link-system-path="node/2996" data-once="document-links">Financial and Actuarial Highlights</a>
+              </li>
+              </ul>
+      
+                        </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded active dropdown">
+                                                  <a href="/about/trustees" class="nav-link dropdown-item active nav-link--about-trustees" data-drupal-link-system-path="node/61" data-once="document-links">Board of Trustees</a>
+                        <a href="/about/trustees" class="nav-link dropdown-item active nav-link--about-trustees dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/61" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/about/trustees/trustee-profiles-and-committees" class="nav-link dropdown-item nav-link--about-trustees-trustee-profiles-and-committees" data-drupal-link-system-path="node/19426" data-once="document-links">Trustees and Committees</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/trustees/board-meeting-calendar" class="nav-link dropdown-item nav-link--about-trustees-board-meeting-calendar" data-drupal-link-system-path="node/24096" data-once="document-links">Board Meeting Calendar</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/trustees/board-meeting-materials" class="nav-link dropdown-item nav-link--about-trustees-board-meeting-materials" data-drupal-link-system-path="node/16" data-once="document-links">Board Meeting Materials</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/trustees/board-policies" class="nav-link dropdown-item nav-link--about-trustees-board-policies" data-drupal-link-system-path="node/19146" data-once="document-links">Board Policies</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/trustees/board-elections" class="nav-link dropdown-item nav-link--about-trustees-board-elections" data-drupal-link-system-path="node/2806" data-once="document-links">TRS Board of Trustees Nominations</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/about/legislative" class="nav-link dropdown-item nav-link--about-legislative" data-drupal-link-system-path="node/1246" data-once="document-links">Legislative Resources</a>
+                        <a href="/about/legislative" class="nav-link dropdown-item nav-link--about-legislative dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/1246" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/about/legislative/laws" class="nav-link dropdown-item nav-link--about-legislative-laws" data-drupal-link-system-path="node/486" data-once="document-links">Laws</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/legislative/rules" class="nav-link dropdown-item nav-link--about-legislative-rules" data-drupal-link-system-path="node/536" data-once="document-links">Rules</a>
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/about/legislative/legislative-materials" class="nav-link dropdown-item nav-link--about-legislative-legislative-materials" data-drupal-link-system-path="node/19446" data-once="document-links">Legislative Materials</a>
+                        <a href="/about/legislative/legislative-materials" class="nav-link dropdown-item nav-link--about-legislative-legislative-materials dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19446" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/about/legislative/legislative-materials/2025-trs-related-legislation-summary" class="nav-link dropdown-item nav-link--about-legislative-legislative-materials-2025-trs-related-legislation-summary" data-drupal-link-system-path="node/22066" data-once="document-links">2025 TRS-Related Legislation Summary</a>
+              </li>
+              </ul>
+      
+                        </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/about/ethics-and-audits" class="nav-link dropdown-item nav-link--about-ethics-and-audits" data-drupal-link-system-path="node/20691" data-once="document-links">Ethics &amp; Audits</a>
+                        <a href="/about/ethics-and-audits" class="nav-link dropdown-item nav-link--about-ethics-and-audits dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/20691" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/about/ethics-and-audits/ethics-policies-and-forms" class="nav-link dropdown-item nav-link--about-ethics-and-audits-ethics-policies-and-forms" data-drupal-link-system-path="node/2196" data-once="document-links">Ethics Policies and Forms</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/ethics-and-audits/ai-trs" title="How TRS uses artificial intelligence" class="nav-link dropdown-item nav-link--about-ethics-and-audits-ai-trs" data-drupal-link-system-path="node/24676" data-once="document-links">AI at TRS</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/about/media" class="nav-link dropdown-item nav-link--about-media" data-drupal-link-system-path="node/3496" data-once="document-links">Media Relations</a>
+                        <a href="/about/media" class="nav-link dropdown-item nav-link--about-media dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/3496" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/about/media/press-releases" class="nav-link dropdown-item nav-link--about-media-press-releases" data-drupal-link-system-path="node/25766" data-once="document-links">Press Releases</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/media/contacts" class="nav-link dropdown-item nav-link--about-media-contacts" data-drupal-link-system-path="node/2516" data-once="document-links">Media Contacts</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/about/media/public-information-requests" class="nav-link dropdown-item nav-link--about-media-public-information-requests" data-drupal-link-system-path="node/1831" data-once="document-links">Public Information Requests</a>
+              </li>
+              </ul>
+      
+                        </li>
+                  </ul>
+          </div>
+        
+                        </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/contact" class="nav-link nav-link--contact" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/3631" data-once="document-links">Contact <span class="rest">Us</span></a>
+                        <a href="/contact" class="nav-link nav-link--contact mobile-link" data-drupal-link-system-path="node/3631" data-once="document-links">Contact <span class="rest">Us</span></a>
+                        <a href="/contact" class="nav-link nav-link--contact dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/3631" data-once="document-links"></a>
+                                      <div class="dropdown-menu">
+            <h3><a href="/contact" data-drupal-link-system-path="node/3631" data-once="document-links">Contact <span class="rest">Us</span></a></h3>
+            <ul>
+                            <li class="nav-item menu-item--expanded dropdown">
+                                                  <a href="/contact/locations-and-hours" class="nav-link dropdown-item nav-link--contact-locations-and-hours" data-drupal-link-system-path="node/19416" data-once="document-links">Locations and Hours</a>
+                        <a href="/contact/locations-and-hours" class="nav-link dropdown-item nav-link--contact-locations-and-hours dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-haspopup="true" role="button" data-drupal-link-system-path="node/19416" data-once="document-links"></a>
+                                        <ul class="dropdown-menu">
+                            <li class="nav-item">
+                                    <a href="/contact/locations-and-hours/trs-headquarters" class="nav-link dropdown-item nav-link--contact-locations-and-hours-trs-headquarters" data-drupal-link-system-path="node/21251" data-once="document-links">Austin Headquarters</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/contact/locations-and-hours/el-paso-regional-office" class="nav-link dropdown-item nav-link--contact-locations-and-hours-el-paso-regional-office" data-drupal-link-system-path="node/786" data-once="document-links">El Paso Regional Office</a>
+              </li>
+              </ul>
+      
+                        </li>
+                <li class="nav-item">
+                                    <a href="/contact/ombuds" class="nav-link dropdown-item nav-link--contact-ombuds" data-drupal-link-system-path="node/2151" data-once="document-links">TRS Ombuds</a>
+              </li>
+                <li class="nav-item">
+                                    <a href="/contact/upload-member-forms-and-files" class="nav-link dropdown-item nav-link--contact-upload-member-forms-and-files" data-drupal-link-system-path="node/341" data-once="document-links">Upload Files</a>
+              </li>
+                  </ul>
+          </div>
+        
+                        </li>
+              </ul>
+      
+
+
+  </nav>
+
+</div>
+                  <div class="d-lg-none d-xl-none">  <nav role="navigation" aria-labelledby="block-trstx-utilitymenu-menu" id="block-trstx-utilitymenu" class="menu-blockutility-menu block block-menu navigation menu--utility-menu">
+            
+  <h2 class="visually-hidden" id="block-trstx-utilitymenu-menu">Utility Menu</h2>
+  
+
+        
+                  <ul class="nav">
+                    <li class="nav-item menu-item--collapsed">
+                <a href="/employers" class="nav-link nav-link--employers" data-drupal-link-system-path="node/2586" data-once="document-links">Employers</a>
+              </li>
+                <li class="nav-item menu-item--collapsed">
+                <a href="/procurement" class="nav-link nav-link--procurement" data-drupal-link-system-path="node/2836" data-once="document-links">Procurement</a>
+              </li>
+                <li class="nav-item menu-item--collapsed">
+                <a href="/careers" class="nav-link nav-link--careers" data-drupal-link-system-path="node/36" data-once="document-links">Careers</a>
+              </li>
+      </ul>
+  
+
+
+  </nav>
+
+</div>
+                </div>
+
+                <!-- Translate, Search for Desktop -->
+                <div class="header-controls-desktop d-none d-lg-flex justify-content-end">
+                                        <div id="block-trstx-gtranslate" class="gtranslate-block block block-gtranslate block-gtranslate-block">
+  
+    
+      <div class="content">
+        <button class="language-switcher collapsed" aria-label="Language switcher" data-bs-toggle="collapse" data-bs-target="#gtranslateContainer" aria-expanded="false" aria-controls="gtranslateContainer" aria-haspopup="true"></button>
+  <div class="gtranslate-container collapse" id="gtranslateContainer" role="menu">
+    <div class="gtranslate_wrapper gt_container--c8la1f"><!-- GTranslate: https://gtranslate.com --><div id="google_translate_element2"></div><div id="gt_float_wrapper"><div class="gt_float_switcher notranslate" style="opacity: 1;"><div class="gt_options" style="display:none"><a href="#" class="nturl gt-current" data-gt-lang="en" role="menuitem" data-once="document-links"><img data-gt-lazy-src="/modules/contrib/gtranslate/flags/svg/en.svg" alt="en"> English</a><a href="#" class="nturl" data-gt-lang="es" role="menuitem" data-once="document-links"><img data-gt-lazy-src="/modules/contrib/gtranslate/flags/svg/es.svg" alt="es"> Español</a></div><div class="gt-selected"><div class="gt-current-lang"><img src="/modules/contrib/gtranslate/flags/svg/en.svg" alt="en"> <span class="gt-lang-code">en</span> <span class="gt_float_switcher-arrow"></span></div></div></div></div></div>
+  </div>
+
+    </div>
+  </div>
+
+
+                  
+                                      <div class="header-search-link d-flex align-items-center">
+                      <button class="search-toggle collapsed" aria-label="Search Bar" data-bs-toggle="collapse" data-bs-target="#searchCollapse" aria-expanded="false" aria-controls="searchCollapse" aria-haspopup="true"></button>
+                    </div>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+                  <div class="header-search-form form-inline navbar-form justify-content-end w-100">
+            <div class="collapse" id="searchCollapse">
+                <div class="views-exposed-form bef-exposed-form views-exposed-filter-blocksolr-search-search block block-views block-views-exposed-filter-blocksolr-search-search" data-drupal-selector="views-exposed-form-solr-search-search" id="block-trstx-exposedformsolr-searchsearch">
+  
+      <h2>Search Results</h2>
+    
+      <div class="content">
+      
+<form action="/search" method="get" id="views-exposed-form-solr-search-search" accept-charset="UTF-8" data-once="cvJqueryValidate" novalidate="novalidate">
+  <div class="d-flex flex-wrap">
+  <div class="keyword-search-wrapper js-form-wrapper form-wrapper mb-3" data-drupal-selector="edit-keyword-search-wrapper" id="edit-keyword-search-wrapper">
+
+
+
+
+
+  <div class="js-form-item js-form-type-search-api-autocomplete form-type-search-api-autocomplete js-form-item-keys form-item-keys mb-3">
+          
+                    <input placeholder="Search our site…" aria-label="Search our site…" role="combobox" data-drupal-selector="edit-keys" data-search-api-autocomplete-search="solr_search" class="form-autocomplete form-control ui-autocomplete-input" data-autocomplete-path="/search_api_autocomplete/solr_search?display=search&amp;&amp;filter=keys" data-msg-maxlength="This field has a maximum length of 128." type="text" id="edit-keys" name="keys" value="" size="30" maxlength="128" data-once="autocomplete search-api-autocomplete" autocomplete="off" aria-controls="autocomplete-results-edit-keys" aria-expanded="false" aria-autocomplete="list">
+
+                      </div>
+<input class="btn-search button js-form-submit form-submit btn btn-primary form-control btn-lg" data-drupal-selector="edit-submit-search" type="submit" id="edit-submit-search" name="search" value="Search">
+<input class="btn-reset cancel button js-form-submit form-submit btn btn-primary form-control btn-lg" data-drupal-selector="edit-reset-solr-search" formnovalidate="formnovalidate" type="submit" id="edit-reset-solr-search" name="reset" value="Reset">
+</div>
+
+</div>
+
+</form>
+
+    </div>
+  </div>
+
+
+            </div>
+          </div>
+        
+            </div>
+          </nav>
+
+  </header>
+
+
+                      <div class="featured-top">
+          <aside class="featured-top__inner section clearfix" role="complementary">
+              <section class="row region region-featured-top">
+    <div id="block-trstx-trstxheaderbanner" class="trstx-header-banner block block-trstx-global-data block-trstx-header-banner">
+  
+    
+      <div class="content">
+      <div class="block block-header-banner">
+  <div class="banner-image container-xl">
+    <div>
+  
+  
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">    <picture>
+                  <source srcset="/files/styles/header_banner_desktop_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=XKk_7An2 1x, /files/styles/header_banner_desktop_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=XKk_7An2 2x" media="all and (min-width: 1680px)" type="image/webp" width="2880" height="730">
+              <source srcset="/files/styles/header_banner_desktop_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=XKk_7An2 1x, /files/styles/header_banner_desktop_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=XKk_7An2 2x" media="all and (min-width: 1440px)" type="image/webp" width="2880" height="730">
+              <source srcset="/files/styles/header_banner_tablet_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=gM1ABrvC 1x, /files/styles/header_banner_tablet_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=gM1ABrvC 2x" media="all and (min-width: 992px)" type="image/webp" width="1800" height="516">
+              <source srcset="/files/styles/header_banner_tablet_1x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=InNnXGoC 1x, /files/styles/header_banner_tablet_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=gM1ABrvC 2x" media="all and (min-width: 768px)" type="image/webp" width="900" height="258">
+              <source srcset="/files/styles/header_banner_mobile_1x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=SzRvNxj1 1x, /files/styles/header_banner_mobile_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=F9mMit9p 2x" media="all and (max-width: 576px)" type="image/webp" width="400" height="225">
+              <source srcset="/files/styles/header_banner_mobile_1x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=SzRvNxj1 1x, /files/styles/header_banner_mobile_2x/public/2025-03/board-carousel-image.webp?h=bb4af2c2&amp;itok=F9mMit9p 2x" type="image/webp" width="400" height="225">
+              <source srcset="/files/styles/header_banner_desktop_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=XKk_7An2 1x, /files/styles/header_banner_desktop_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=XKk_7An2 2x" media="all and (min-width: 1680px)" type="image/jpeg" width="2880" height="730">
+              <source srcset="/files/styles/header_banner_desktop_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=XKk_7An2 1x, /files/styles/header_banner_desktop_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=XKk_7An2 2x" media="all and (min-width: 1440px)" type="image/jpeg" width="2880" height="730">
+              <source srcset="/files/styles/header_banner_tablet_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=gM1ABrvC 1x, /files/styles/header_banner_tablet_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=gM1ABrvC 2x" media="all and (min-width: 992px)" type="image/jpeg" width="1800" height="516">
+              <source srcset="/files/styles/header_banner_tablet_1x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=InNnXGoC 1x, /files/styles/header_banner_tablet_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=gM1ABrvC 2x" media="all and (min-width: 768px)" type="image/jpeg" width="900" height="258">
+              <source srcset="/files/styles/header_banner_mobile_1x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=SzRvNxj1 1x, /files/styles/header_banner_mobile_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=F9mMit9p 2x" media="all and (max-width: 576px)" type="image/jpeg" width="400" height="225">
+              <source srcset="/files/styles/header_banner_mobile_1x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=SzRvNxj1 1x, /files/styles/header_banner_mobile_2x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=F9mMit9p 2x" type="image/jpeg" width="400" height="225">
+                  <img loading="eager" width="400" height="225" src="/files/styles/header_banner_mobile_1x/public/2025-03/board-carousel-image.jpg?h=bb4af2c2&amp;itok=SzRvNxj1" alt="gavel, phone and notepad">
+
+  </picture>
+
+</div>
+      
+</div>
+
+  </div>
+</div>
+
+    </div>
+  </div>
+
+  </section>
+
+          </aside>
+        </div>
+              <div id="main-wrapper" class="layout-main-wrapper clearfix">
+              <div id="main" class="container-xl">
+            <div id="block-trstx-breadcrumbs" class="system-breadcrumb-block block block-system block-system-breadcrumb-block">
+  
+    
+      <div class="content">
+      
+  <nav role="navigation" aria-label="breadcrumb">
+  <ol class="breadcrumb">
+            <li class="breadcrumb-item">
+        <a href="/" data-once="document-links">Home</a>
+      </li>
+                <li class="breadcrumb-item">
+        <a href="/about" data-once="document-links">About TRS</a>
+      </li>
+                <li class="breadcrumb-item">
+        <a href="/about/trustees" data-once="document-links">...</a>
+      </li>
+                <li class="breadcrumb-item">
+        <a href="/about/trustees/board-meeting-materials" data-once="document-links">Board Meeting Materials</a>
+      </li>
+                <li class="breadcrumb-item active">
+        Board Meeting | July 16-17, 2026
+      </li>
+        </ol>
+</nav>
+
+
+    </div>
+  </div>
+
+
+          <div class="row row-offcanvas row-offcanvas-left clearfix">
+                          <div class="sidebar_first sidebar col-lg-3 order-first">
+                <aside class="section" role="complementary">
+                    <nav role="navigation" aria-labelledby="block-trstx-sidebarnav-menu" id="block-trstx-sidebarnav" class="menu-blockmain block block-menu navigation menu--main">
+      
+  <h2 id="block-trstx-sidebarnav-menu"><a href="/about" class="menu-item--active-trail" data-drupal-link-system-path="node/46" data-once="document-links">About TRS</a></h2>
+  
+
+        
+                  <ul class="nav">
+                    <li class="nav-item menu-item--expanded">
+                        <a href="/about/who-we-are" class="nav-link nav-link--about-who-we-are" data-drupal-link-system-path="node/19411" data-once="document-links">Who We Are</a>
+                              <button class="nav-link--icon" aria-label="Who We Are submenu" aria-expanded="false" aria-controls="submenu--about-who-we-are" data-once="sideBarNavigation">
+              <svg class="svg-inline--fa fa-angle-down" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg><!-- <i class="fas fa-angle-down"></i> Font Awesome fontawesome.com -->
+            </button>
+                                      <ul class="menu" id="submenu--about-who-we-are">
+                    <li class="nav-item">
+                        <a href="/about/who-we-are/new-headquarters" class="nav-link nav-link--about-who-we-are-new-headquarters" data-drupal-link-system-path="node/19461" data-once="document-links">New Headquarters</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/who-we-are/commitment" class="nav-link nav-link--about-who-we-are-commitment" data-drupal-link-system-path="node/23361" data-once="document-links">A Commitment to You</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/who-we-are/trs-history" class="nav-link nav-link--about-who-we-are-trs-history" data-drupal-link-system-path="node/19136" data-once="document-links">TRS History</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/sites/default/files/2025-03/organizational_chart.pdf" class="nav-link nav-link--sites-default-files-2025-03-organizational-chartpdf" data-once="document-links" target="_blank" rel="noopener noreferrer">TRS Organizational Chart</a>
+              </li>
+                <li class="nav-item menu-item--collapsed">
+                        <a href="/about/who-we-are/fund-insights" class="nav-link nav-link--about-who-we-are-fund-insights" data-drupal-link-system-path="node/1006" data-once="document-links">Pension Fund Insights</a>
+              </li>
+      </ul>
+  
+              </li>
+                <li class="nav-item menu-item--expanded active-trail">
+                        <a href="/about/trustees" class="nav-link active-trail nav-link--about-trustees" data-drupal-link-system-path="node/61" data-once="document-links">Board of Trustees</a>
+                              <button class="nav-link--icon" aria-label="Board of Trustees submenu" aria-expanded="true" aria-controls="submenu--about-trustees" data-once="sideBarNavigation">
+              <svg class="svg-inline--fa fa-angle-down" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg><!-- <i class="fas fa-angle-down"></i> Font Awesome fontawesome.com -->
+            </button>
+                                      <ul class="menu" id="submenu--about-trustees">
+                    <li class="nav-item">
+                        <a href="/about/trustees/trustee-profiles-and-committees" class="nav-link nav-link--about-trustees-trustee-profiles-and-committees" data-drupal-link-system-path="node/19426" data-once="document-links">Trustees and Committees</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/trustees/board-meeting-calendar" class="nav-link nav-link--about-trustees-board-meeting-calendar" data-drupal-link-system-path="node/24096" data-once="document-links">Board Meeting Calendar</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/trustees/board-meeting-materials" class="nav-link nav-link--about-trustees-board-meeting-materials" data-drupal-link-system-path="node/16" data-once="document-links">Board Meeting Materials</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/trustees/board-policies" class="nav-link nav-link--about-trustees-board-policies" data-drupal-link-system-path="node/19146" data-once="document-links">Board Policies</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/trustees/board-elections" class="nav-link nav-link--about-trustees-board-elections" data-drupal-link-system-path="node/2806" data-once="document-links">TRS Board of Trustees Nominations</a>
+              </li>
+      </ul>
+  
+              </li>
+                <li class="nav-item menu-item--expanded">
+                        <a href="/about/legislative" class="nav-link nav-link--about-legislative" data-drupal-link-system-path="node/1246" data-once="document-links">Legislative Resources</a>
+                              <button class="nav-link--icon" aria-label="Legislative Resources submenu" aria-expanded="false" aria-controls="submenu--about-legislative" data-once="sideBarNavigation">
+              <svg class="svg-inline--fa fa-angle-down" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg><!-- <i class="fas fa-angle-down"></i> Font Awesome fontawesome.com -->
+            </button>
+                                      <ul class="menu" id="submenu--about-legislative">
+                    <li class="nav-item">
+                        <a href="/about/legislative/laws" class="nav-link nav-link--about-legislative-laws" data-drupal-link-system-path="node/486" data-once="document-links">Laws</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/legislative/rules" class="nav-link nav-link--about-legislative-rules" data-drupal-link-system-path="node/536" data-once="document-links">Rules</a>
+              </li>
+                <li class="nav-item menu-item--collapsed">
+                        <a href="/about/legislative/legislative-materials" class="nav-link nav-link--about-legislative-legislative-materials" data-drupal-link-system-path="node/19446" data-once="document-links">Legislative Materials</a>
+              </li>
+      </ul>
+  
+              </li>
+                <li class="nav-item menu-item--expanded">
+                        <a href="/about/ethics-and-audits" class="nav-link nav-link--about-ethics-and-audits" data-drupal-link-system-path="node/20691" data-once="document-links">Ethics &amp; Audits</a>
+                              <button class="nav-link--icon" aria-label="Ethics &amp; Audits submenu" aria-expanded="false" aria-controls="submenu--about-ethics-and-audits" data-once="sideBarNavigation">
+              <svg class="svg-inline--fa fa-angle-down" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg><!-- <i class="fas fa-angle-down"></i> Font Awesome fontawesome.com -->
+            </button>
+                                      <ul class="menu" id="submenu--about-ethics-and-audits">
+                    <li class="nav-item">
+                        <a href="/about/ethics-and-audits/ethics-policies-and-forms" class="nav-link nav-link--about-ethics-and-audits-ethics-policies-and-forms" data-drupal-link-system-path="node/2196" data-once="document-links">Ethics Policies and Forms</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/ethics-and-audits/ai-trs" title="How TRS uses artificial intelligence" class="nav-link nav-link--about-ethics-and-audits-ai-trs" data-drupal-link-system-path="node/24676" data-once="document-links">AI at TRS</a>
+              </li>
+      </ul>
+  
+              </li>
+                <li class="nav-item menu-item--expanded">
+                        <a href="/about/media" class="nav-link nav-link--about-media" data-drupal-link-system-path="node/3496" data-once="document-links">Media Relations</a>
+                              <button class="nav-link--icon" aria-label="Media Relations submenu" aria-expanded="false" aria-controls="submenu--about-media" data-once="sideBarNavigation">
+              <svg class="svg-inline--fa fa-angle-down" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg><!-- <i class="fas fa-angle-down"></i> Font Awesome fontawesome.com -->
+            </button>
+                                      <ul class="menu" id="submenu--about-media">
+                    <li class="nav-item">
+                        <a href="/about/media/press-releases" class="nav-link nav-link--about-media-press-releases" data-drupal-link-system-path="node/25766" data-once="document-links">Press Releases</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/media/contacts" class="nav-link nav-link--about-media-contacts" data-drupal-link-system-path="node/2516" data-once="document-links">Media Contacts</a>
+              </li>
+                <li class="nav-item">
+                        <a href="/about/media/public-information-requests" class="nav-link nav-link--about-media-public-information-requests" data-drupal-link-system-path="node/1831" data-once="document-links">Public Information Requests</a>
+              </li>
+      </ul>
+  
+              </li>
+      </ul>
+  
+
+
+  </nav>
+
+
+                </aside>
+              </div>
+                        <main class="main-content col order-last" id="content" role="main">
+              <section class="section">
+                <a id="main-content" tabindex="-1" data-once="document-links"></a>
+                                  <div class="title-container">
+                      <section class="row region region-title">
+    <div data-drupal-messages-fallback="" class="hidden"></div>
+<div id="block-trstx-page-title" class="page-title-block block block-core block-page-title-block">
+  
+    
+      <div class="content">
+      
+  <h1 aria-label="Board Meeting: Board Meeting | July 16-17, 2026. July 16, 2026 | Board Summary" class="title"><span class="field field--name-title field--type-string field--label-hidden">Board Meeting | July 16-17, 2026</span>
+</h1>
+
+
+    </div>
+  </div>
+
+  </section>
+
+                  </div>
+                                  <div id="block-trstx-content" class="system-main-block block block-system block-system-main-block">
+  
+    
+      <div class="content">
+      
+
+<article class="node node--type-provus-meeting node--promoted node--view-mode-full clearfix">
+  <header>
+    
+    
+  </header>
+  <div class="node__content clearfix">
+    <div class="row container-date-type">
+      <div class="col-md-12">
+        
+      <div class="field field--name-field-provus-display-smartdate field--type-smartdate field--label-hidden field__items">
+              <div class="field__item"><time datetime="2026-07-16T09:00:00-05:00" class="datetime">Jul 16 2026 | 9am</time>
+ - <time datetime="2026-07-16T18:00:00-05:00" class="datetime">6pm</time>
+</div>
+              <div class="field__item"><time datetime="2026-07-17T09:00:00-05:00" class="datetime">Jul 17 2026 | 9am</time>
+ - <time datetime="2026-07-17T13:00:00-05:00" class="datetime">1pm</time>
+</div>
+          </div>
+  
+        
+            <div class="field field--name-field-provus-address field--type-address field--label-hidden field__item">
+        <span role="img" aria-label="Location"></span>
+        <p class="address" translate="no"><span class="address-line1">4655 Mueller Blvd.</span><br>
+<span class="locality">Austin</span>, <span class="administrative-area">TX</span> <span class="postal-code">78723</span><br>
+<span class="country">United States</span></p>
+      </div>
+      
+      </div>
+    </div>
+    <div class="container-body">
+      <div class="row">
+        <div class="col">
+                    <div class="accordion" id="accordionboard-meeting-text">
+      <div class="accordion-item ">
+      <h2 class="accordion-header" id="headingboard-meeting-text-0">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseboard-meeting-text-0" aria-expanded="false" aria-controls="collapseboard-meeting-text-0">
+            About TRS Board Meetings
+            <div class="open-close">
+              <svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"></path></svg><!-- <i class="fa fa-solid fa-plus"></i> Font Awesome fontawesome.com -->
+              <svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.7-14.3 32-32 32L48 288c-17.7 0-32-14.3-32-32s14.3-32 32-32l352 0c17.7 0 32 14.3 32 32z"></path></svg><!-- <i class="fa fa-solid fa-minus"></i> Font Awesome fontawesome.com -->
+            </div>
+          </button>
+      </h2>
+
+      <div id="collapseboard-meeting-text-0" class="accordion-collapse collapse" data-bs-parent="#accordionboard-meeting-text">
+        <div class="card-body">
+          <p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:inherit;color:rgb(44, 47, 44);font-family:&quot;Public Sans&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:24px;margin-bottom:1rem;margin-top:1rem;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;&ZeroWidthSpace;The Teacher Retirement System of Texas was established pursuant to Article 16, Section 67 of the Texas Constitution, which requires TRS to have a Board of Trustees (the “Board”) to administer TRS and invest its funds. The assets of the TRS pension fund are required by state and federal law to be held in trust for the exclusive benefit of plan participants and beneficiaries. The Board of Trustees of TRS, the trustee of all plan assets, is responsible for the general administration and operation of TRS, and is authorized by law to adopt rules for the administration of TRS and the transaction of the business of the Board. &nbsp;</p><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:inherit;color:rgb(44, 47, 44);font-family:&quot;Public Sans&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:24px;margin-bottom:1rem;margin-top:1rem;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">Each meeting allows the trustees to review reports and presentations from the various TRS divisions. Trustees ask questions, discuss topics and vote when required. The meetings are broadcast live so that members, retirees and agency stakeholders may watch the proceedings without commuting to the TRS offices.</p>
+        </div>
+      </div>
+    </div>
+      <div class="accordion-item ">
+      <h2 class="accordion-header" id="headingboard-meeting-text-1">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseboard-meeting-text-1" aria-expanded="false" aria-controls="collapseboard-meeting-text-1">
+            Public Comment Opportunities
+            <div class="open-close">
+              <svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"></path></svg><!-- <i class="fa fa-solid fa-plus"></i> Font Awesome fontawesome.com -->
+              <svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.7-14.3 32-32 32L48 288c-17.7 0-32-14.3-32-32s14.3-32 32-32l352 0c17.7 0 32 14.3 32 32z"></path></svg><!-- <i class="fa fa-solid fa-minus"></i> Font Awesome fontawesome.com -->
+            </div>
+          </button>
+      </h2>
+
+      <div id="collapseboard-meeting-text-1" class="accordion-collapse collapse" data-bs-parent="#accordionboard-meeting-text">
+        <div class="card-body">
+          <p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:inherit;color:rgb(44, 47, 44);font-family:&quot;Public Sans&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:24px;margin-bottom:1rem;margin-top:1rem;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">TRS and the Board of Trustees encourage input from the public. Interested parties representing various points of view are allowed time to present their views while permitting the board to conduct its meetings in an efficient and effective manner. Members of the public may provide virtual public comment by registering first with the Board Secretary by submitting an email to <a style="box-sizing:inherit;color:rgb(66, 122, 115);font-weight:500;text-decoration:underline;" href="mailto:publiccomment@trs.texas.gov" data-once="document-links">publiccomment@trs.texas.gov</a> identifying the name of the speaker and topic.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+          
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><p><a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026/summary" data-entity-type="node" data-entity-uuid="9b7236e2-1bfb-4a75-94a3-0ab731478d62" data-entity-substitution="canonical" title="July 16, 2026 | Board Summary" data-once="document-links">July 16, 2026 | Board Summary</a></p></div>
+      
+        </div>
+      </div>
+    </div>
+    <div class="container-meeting-files">
+      <div class="row">
+        <div class="col">
+          <h2>Board Meeting Materials</h2>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-12">
+          <div id="webcast"></div>
+          
+
+          <div id="recordings"></div>
+          
+<div class="field field--name-field-provus-media-video-archive field--type-entity-reference field--label-above">
+      <div class="field__label">Recordings</div>
+    <div class="field__items d-flex justify-content-start row g-2">
+          <div class="field__item node--type-provus-video node--view-mode-card-small-video w-auto">
+                  <div class="card">
+  <div class="card-img">
+          <a href="https://vimeo.com/showcase/12331627?fl=so&amp;fe=fs" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><img src="/files/oembed_thumbnails/slgKrrpsrwmaRHTlRthRQoAR4FRRuXPdWaWGISEQdcM.jpg" alt="TRS July 2026 BOARD MEETING"></a>
+        <div class="play-icon"></div>
+  </div>
+  <div class="card-text">
+    <div class="card-title-wrapper">
+      <h3 class="card-title"><a href="https://vimeo.com/showcase/12331627?fl=so&amp;fe=fs" class="ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">TRS July 2026 BOARD MEETING</a></h3>
+                </div>
+    <div class="card-accessibility">
+                </div>
+  </div>
+</div>              </div>
+          <div class="field__item node--type-provus-video node--view-mode-card-small-video w-auto">
+                  <div class="card">
+  <div class="card-img">
+          <a href="https://vimeo.com/showcase/12331634?fl=so&amp;fe=fs" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><img src="/files/oembed_thumbnails/9aC34Ycuzv77H6DpqLCb8TPMCY3H8gqBahfrDocxvO8.jpg" alt="TRS July 2026 AUDIT, COMLIANCE AND ETHICS COMMITTEE"></a>
+        <div class="play-icon"></div>
+  </div>
+  <div class="card-text">
+    <div class="card-title-wrapper">
+      <h3 class="card-title"><a href="https://vimeo.com/showcase/12331634?fl=so&amp;fe=fs" class="ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">TRS July 2026 AUDIT, COMLIANCE AND ETHICS COMMITTEE</a></h3>
+                </div>
+    <div class="card-accessibility">
+                </div>
+  </div>
+</div>              </div>
+          <div class="field__item node--type-provus-video node--view-mode-card-small-video w-auto">
+                  <div class="card">
+  <div class="card-img">
+          <a href="https://vimeo.com/showcase/12331637?fl=so&amp;fe=fs" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><img src="/files/oembed_thumbnails/zvqnct8BSo1CNad6s9s60clX1EtriDkL4WyVfp_dfv8.jpg" alt="TRS July 2026 BENEFITS COMMITTEE"></a>
+        <div class="play-icon"></div>
+  </div>
+  <div class="card-text">
+    <div class="card-title-wrapper">
+      <h3 class="card-title"><a href="https://vimeo.com/showcase/12331637?fl=so&amp;fe=fs" class="ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">TRS July 2026 BENEFITS COMMITTEE</a></h3>
+                </div>
+    <div class="card-accessibility">
+                </div>
+  </div>
+</div>              </div>
+          <div class="field__item node--type-provus-video node--view-mode-card-small-video w-auto">
+                  <div class="card">
+  <div class="card-img">
+          <a href="https://vimeo.com/showcase/12331642?fl=so&amp;fe=fs" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><img src="/files/oembed_thumbnails/0vlLki92xC6edEForQxsLQYkNG_m2wbnBBN237wGoMw.jpg" alt="TRS July 2026 BUDGET COMMITTEE"></a>
+        <div class="play-icon"></div>
+  </div>
+  <div class="card-text">
+    <div class="card-title-wrapper">
+      <h3 class="card-title"><a href="https://vimeo.com/showcase/12331642?fl=so&amp;fe=fs" class="ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">TRS July 2026 BUDGET COMMITTEE</a></h3>
+                </div>
+    <div class="card-accessibility">
+                </div>
+  </div>
+</div>              </div>
+          <div class="field__item node--type-provus-video node--view-mode-card-small-video w-auto">
+                  <div class="card">
+  <div class="card-img">
+          <a href="https://vimeo.com/showcase/12331645?fl=so&amp;fe=fs" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><img src="/files/oembed_thumbnails/EmrKmWaxNcQrSD10Mf4tC-ZBLeazrjy9-i21DE70JTU.jpg" alt="TRS July 2026 GOVERNANCE COMMITTEE"></a>
+        <div class="play-icon"></div>
+  </div>
+  <div class="card-text">
+    <div class="card-title-wrapper">
+      <h3 class="card-title"><a href="https://vimeo.com/showcase/12331645?fl=so&amp;fe=fs" class="ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">TRS July 2026 GOVERNANCE COMMITTEE</a></h3>
+                </div>
+    <div class="card-accessibility">
+                </div>
+  </div>
+</div>              </div>
+          <div class="field__item node--type-provus-video node--view-mode-card-small-video w-auto">
+                  <div class="card">
+  <div class="card-img">
+          <a href="https://vimeo.com/showcase/12331648?fl=so&amp;fe=fs" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><img src="/files/oembed_thumbnails/iNjz3ufZlMFFVE1CdzzDCu7PHXKgzQkobCyCPd3g_H0.jpg" alt="TRS July 2026 INVESTMENT MANAGEMENT COMMITTEE"></a>
+        <div class="play-icon"></div>
+  </div>
+  <div class="card-text">
+    <div class="card-title-wrapper">
+      <h3 class="card-title"><a href="https://vimeo.com/showcase/12331648?fl=so&amp;fe=fs" class="ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">TRS July 2026 INVESTMENT MANAGEMENT COMMITTEE</a></h3>
+                </div>
+    <div class="card-accessibility">
+                </div>
+  </div>
+</div>              </div>
+      </div>
+</div>
+
+
+          
+
+          
+  <div class="field field--name-field-provus-agenda-files field--type-entity-reference field--label-above">
+    <div class="field__label">Agenda</div>
+    <ul class="field__items colored">
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-agenda-2026-07.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Agenda | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-agenda-audit-compliance-ethics-committee-2026-07.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Agenda | Audit, Compliance and Ethics Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-agenda-benefits-committee-2026-07.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Agenda | Benefits Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-agenda-budget-committee-2026-07.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Agenda | Budget Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-agenda-governance-committee-2026-07.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Agenda | Governance Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-agenda-investment-management-committee-2026-07.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Agenda | Investment Management Committee | July 2026</a>
+</div>
+</li>
+          </ul>
+  </div>
+
+  <div class="field field--name-field-provus-board-book field--type-entity-reference field--label-above">
+    <div class="field__label">Board Books</div>
+    <ul class="field__items colored">
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/benefits-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Benefits Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/governance-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Governance Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/ace-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Audit, Compliance and Ethics Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/budget-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Budget Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/imc-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Investment Committee | July 2026</a>
+</div>
+</li>
+          </ul>
+  </div>
+
+          <div class="status-message alert-wrapper">
+                          <div class="alert alert-info">
+            <svg class="svg-inline--fa fa-circle-info" role="img" aria-label="Information:" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fa-solid fa-circle-info" role="img" aria-label="Information:"></i> Font Awesome fontawesome.com -->
+        <div class="usa-alert__body">
+              Agenda, Board book and webcast link will be available closer to the board meeting date.
+      </div>
+</div>                      </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container-back-link row">
+    <div class="col">
+      <a href="/board-meetings" class="btn btn-primary" data-once="document-links">Back to calendar</a>
+    </div>
+  </div>
+</article>
+
+    </div>
+  </div>
+
+
+              </section>
+            </main>
+                      </div>
+        </div>
+          </div>
+        <footer id="footer" class="site-footer bg-primary-dk">
+              <div class="container-xl">
+                      <div class="site-footer__top row clearfix">
+              <div class="col-sm-5">
+                  <section class="row region region-footer-first">
+      <a href="/" title="Home" rel="home" class="navbar-brand" data-once="document-links">
+          <img src="/themes/custom/trstx/logo-reversed.png" alt="Home" class="img-fluid d-inline-block align-top">
+        <span class="ml-2 d-none d-md-inline"></span>
+  </a>
+
+<div id="block-trstx-footernameaddress" class="block-content576edb0a-eae3-46b9-be8d-81dba13904d7 block-provus-basic-text block-content-provus_basic_text block block-block-content block-block-content576edb0a-eae3-46b9-be8d-81dba13904d7">
+  
+    
+            <h2 class="title">
+            <div class="clearfix text-formatted field field--name-field-provus-title field--type-text field--label-hidden field__item">Teacher Retirement System of Texas</div>
+      </h2>
+              
+            <div class="clearfix text-formatted field field--name-field-provus-body field--type-text-with-summary field--label-hidden field__item"><p>4655 Mueller Blvd.<br>Austin, Texas 78723</p><p><svg class="svg-inline--fa fa-phone" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="phone" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"></path></svg><!-- <i class="fa-solid fa-phone">&nbsp;</i> Font Awesome fontawesome.com -->&nbsp;<a href="tel:800-223-8778" data-once="document-links">800-223-8778</a></p><!--
+<p>
+        &ZeroWidthSpace;4655 Mueller Blvd<br>
+        Austin, Texas 78723<br>
+(<a href="https://www.google.com/maps/dir/?api=1&destination=4655+Mueller+Boulevard,+Austin,+TX">Directions</a>)
+</p>
+<p>
+        <i class="fa-solid fa-phone">&nbsp;</i>&nbsp;<a href="tel:800-223-8778">800-223-8778</a>
+</p>
+ --></div>
+      
+      </div>
+
+<div id="block-trstx-footercopyright" class="block-content361ef927-59be-418e-a276-1969c9d0a4d1 block-provus-basic-text block-content-provus_basic_text block block-block-content block-block-content361ef927-59be-418e-a276-1969c9d0a4d1">
+  
+    
+                
+            <div class="clearfix text-formatted field field--name-field-provus-body field--type-text-with-summary field--label-hidden field__item"><div>
+  
+  
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/files/styles/wysiwyg_large/public/2025-03/earning-trust-reversed.png?itok=Fg0pPeCm" width="409" height="58" alt="Earning your trust every day" class="image-style-wysiwyg-large">
+
+
+</div>
+      
+</div>
+<p>© 2026 Teacher Retirement System of Texas</p></div>
+      
+      </div>
+
+  </section>
+
+              </div>
+              <div class="col-sm-4 px-sm-4 pe-xxl-8 my-3 my-sm-0">
+                  <section class="row region region-footer-second">
+    
+<div id="block-trstx-footerstayconnected" class="block-content393feeac-5572-4d63-a214-a4ce0a854a57 block-provus-basic-text block-content-provus_basic_text block block-block-content block-block-content393feeac-5572-4d63-a214-a4ce0a854a57">
+  
+      <h2>Stay Connected</h2>
+    
+                
+            <div class="clearfix text-formatted field field--name-field-provus-body field--type-text-with-summary field--label-hidden field__item"><p>Subscribe to TRS Newsletters and Alerts</p><p><a class="btn btn-secondary" href="/learning-resources/publications/subscribe-trs-newsletters" data-once="document-links">Subscribe&nbsp;<svg class="svg-inline--fa fa-paper-plane" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="paper-plane" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M498.1 5.6c10.1 7 15.4 19.1 13.5 31.2l-64 416c-1.5 9.7-7.4 18.2-16 23s-18.9 5.4-28 1.6L284 427.7l-68.5 74.1c-8.9 9.7-22.9 12.9-35.2 8.1S160 493.2 160 480l0-83.6c0-4 1.5-7.8 4.2-10.8L331.8 202.8c5.8-6.3 5.6-16-.4-22s-15.7-6.4-22-.7L106 360.8 17.7 316.6C7.1 311.3 .3 300.7 0 288.9s5.9-22.8 16.1-28.7l448-256c10.7-6.1 23.9-5.5 34 1.4z"></path></svg><!-- <i class="fa-solid fa-paper-plane">&nbsp;</i> Font Awesome fontawesome.com --></a></p><p class="social-links"><a class="social-facebook ext" href="https://www.facebook.com/trsoftexas" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><span class="visually-hidden">Connect with us on Facebook</span></a>&nbsp;<a class="social-x ext" href="http://www.twitter.com/trsoftexas" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><span class="visually-hidden">Connect with us on X</span></a>&nbsp;<a class="social-youtube ext" href="https://www.youtube.com/user/trsoftexas" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><span class="visually-hidden">Connect with us on YouTube</span></a>&nbsp;<a class="social-instagram ext" href="https://www.instagram.com/trsoftexas/" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><span class="visually-hidden">Connect with us on Instagram</span></a>&nbsp;<a class="social-linkedin ext" href="https://www.linkedin.com/company/trsoftexas" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links"><span class="visually-hidden">Connect with us on LinkedIn</span></a></p><p class="requisite-links"><a href="/about/who-we-are/website-accessibility-statement" data-entity-type="node" data-entity-uuid="67d0e7f2-60d0-4221-ae12-093c3159de0d" data-entity-substitution="canonical" title="Website Accessibility Statement" data-once="document-links">Accessibility</a> <a href="/about/who-we-are/trs-privacy-statement" data-entity-type="node" data-entity-uuid="6e4ec1db-f72c-47fc-8f78-8f9ef7fe58e1" data-entity-substitution="canonical" title="TRS Privacy Statement" data-once="document-links">Privacy Policy</a> <a href="/about/who-we-are/legal-disclaimer" data-entity-type="node" data-entity-uuid="86d0d459-f1ad-4326-b3c2-9a23196cfd81" data-entity-substitution="canonical" title="Legal Disclaimer" data-once="document-links">Legal Disclaimer</a> <a href="/contact" data-entity-type="node" data-entity-uuid="7d2cdaa2-9f06-4a02-9834-dd290b45922a" data-entity-substitution="canonical" title="Contact TRS" data-once="document-links">Contact Us</a> <a href="/about/who-we-are/compact-with-texans" data-entity-type="node" data-entity-uuid="464f774c-c993-42c7-9121-51b59514788d" data-entity-substitution="canonical" title="TRS Compact with Texans" data-once="document-links">Compact with Texans</a> <a href="/about/who-we-are/trs-terms-serve-and-use-policy" data-entity-type="node" data-entity-uuid="72a7daf9-31dd-49d4-8fbb-32e94e947d1a" data-entity-substitution="canonical" title="TRS Terms of Service and Use Policy" data-once="document-links">Terms of Service</a></p></div>
+      
+      </div>
+
+  </section>
+
+              </div>
+              <div class="col-sm-3 my-3 my-sm-0">
+                  <section class="row region region-footer-third">
+    <nav role="navigation" aria-labelledby="block-trstx-footermenu1-menu" id="block-trstx-footermenu1" class="menu-blockprovus-footer-menu-1 block block-menu navigation menu--provus-footer-menu-1">
+      
+  <h2 id="block-trstx-footermenu1-menu">State Agency Websites</h2>
+  
+
+        
+                  <ul class="nav" data-component-id="bootstrap_barrio:menu">
+                    <li class="nav-item">
+                <a href="https://comptroller.texas.gov/transparency/" class="nav-link nav-link-https--comptrollertexasgov-transparency- ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">Transparency</a>
+              </li>
+                <li class="nav-item">
+                <a href="/contact/reporting-fraud" class="nav-link nav-link--contact-reporting-fraud" data-drupal-link-system-path="node/20646" data-once="document-links">Reporting Fraud to State Auditor’s Office</a>
+              </li>
+                <li class="nav-item">
+                <a href="https://gov.texas.gov/organization/hsgd" class="nav-link nav-link-https--govtexasgov-organization-hsgd ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">Texas Homeland Security</a>
+              </li>
+                <li class="nav-item">
+                <a href="https://veterans.portal.texas.gov/" class="nav-link nav-link-https--veteransportaltexasgov- ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">Texas Veterans Portal</a>
+              </li>
+                <li class="nav-item">
+                <a href="https://www.texas.gov/" class="nav-link nav-link-https--wwwtexasgov- ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">Texas Online</a>
+              </li>
+                <li class="nav-item">
+                <a href="https://data.texas.gov/" class="nav-link nav-link-https--datatexasgov- ext" data-extlink="" target="_blank" rel="noopener noreferrer" title="(opens in a new window)" data-once="document-links">Texas Open Data Portal</a>
+              </li>
+        </ul>
+  
+
+
+
+  </nav>
+
+  </section>
+
+              </div>
+            </div>
+                  </div>
+          </footer>
+  </div>
+</div>
+
+  </div>
+
+    
+    <script src="/files/js/js_l9bzEkyz_nkA9j3GaW0Q38gpb0Zb6Lj2jdpBy1WDCE0.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=trstx&amp;include=eJyNUdFuwyAM_CESfmT_gBxwKK2LM9ukzd-Ptuk6Vdq0F3Q-Hz5zQErGUDcPOxhn4WoOVNFCqUeMxuKPOnZBUASJhyCojUzDASGVmoPxk3ITmqEEvC6smMJcqJfqM1YUIBepYDUtCcMKVBJY4RqOnw1l83EdH2gsM_5XuvfQ4dWo1JNP0hagcS_d3F8DF1Q-o_-BR13zX71RD-XsMnMmDAbZ53681yMc4eqyCVSlvoO_lJR7bDMxmFuE16ZhAu03Dtg9MvEENKhtfbX8FBBs3CxMrVBC8RNNQ2QaSuSqwy1iFLcHD0sJ0IwjnxfCbvgL70zUrh5iZEk9tr1-87-ToUvQJ47t3OP-uEX24BVjk2KbnyCepmb2HPPqRF3uw3CoXOPuGl5xfKPAK4r0r_wCw0f3-A"></script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script src="/files/js/js_cEpLGyyUxqZi5mDdbXwaOrov3cAqir6dZ4cBzM15TVE.js?scope=footer&amp;delta=2&amp;language=en&amp;theme=trstx&amp;include=eJyNUdFuwyAM_CESfmT_gBxwKK2LM9ukzd-Ptuk6Vdq0F3Q-Hz5zQErGUDcPOxhn4WoOVNFCqUeMxuKPOnZBUASJhyCojUzDASGVmoPxk3ITmqEEvC6smMJcqJfqM1YUIBepYDUtCcMKVBJY4RqOnw1l83EdH2gsM_5XuvfQ4dWo1JNP0hagcS_d3F8DF1Q-o_-BR13zX71RD-XsMnMmDAbZ53681yMc4eqyCVSlvoO_lJR7bDMxmFuE16ZhAu03Dtg9MvEENKhtfbX8FBBs3CxMrVBC8RNNQ2QaSuSqwy1iFLcHD0sJ0IwjnxfCbvgL70zUrh5iZEk9tr1-87-ToUvQJ47t3OP-uEX24BVjk2KbnyCepmb2HPPqRF3uw3CoXOPuGl5xfKPAK4r0r_wCw0f3-A"></script>
+<script src="https://static.addtoany.com/menu/page.js" defer=""></script>
+<script src="/files/js/js_xVFWfQxKbn1eyseJxxzGvF9IgrZDV8S-gdjRiXdkX2I.js?scope=footer&amp;delta=4&amp;language=en&amp;theme=trstx&amp;include=eJyNUdFuwyAM_CESfmT_gBxwKK2LM9ukzd-Ptuk6Vdq0F3Q-Hz5zQErGUDcPOxhn4WoOVNFCqUeMxuKPOnZBUASJhyCojUzDASGVmoPxk3ITmqEEvC6smMJcqJfqM1YUIBepYDUtCcMKVBJY4RqOnw1l83EdH2gsM_5XuvfQ4dWo1JNP0hagcS_d3F8DF1Q-o_-BR13zX71RD-XsMnMmDAbZ53681yMc4eqyCVSlvoO_lJR7bDMxmFuE16ZhAu03Dtg9MvEENKhtfbX8FBBs3CxMrVBC8RNNQ2QaSuSqwy1iFLcHD0sJ0IwjnxfCbvgL70zUrh5iZEk9tr1-87-ToUvQJ47t3OP-uEX24BVjk2KbnyCepmb2HPPqRF3uw3CoXOPuGl5xfKPAK4r0r_wCw0f3-A"></script>
+<script src="/modules/contrib/gtranslate/js/float.js?tj5ep2" data-gt-orig-domain="trs.texas.gov"></script>
+<script src="/files/js/js_1gc0smbUij9svEKeWnNK67nE3aR7LQqDZzwVuFoxfMo.js?scope=footer&amp;delta=6&amp;language=en&amp;theme=trstx&amp;include=eJyNUdFuwyAM_CESfmT_gBxwKK2LM9ukzd-Ptuk6Vdq0F3Q-Hz5zQErGUDcPOxhn4WoOVNFCqUeMxuKPOnZBUASJhyCojUzDASGVmoPxk3ITmqEEvC6smMJcqJfqM1YUIBepYDUtCcMKVBJY4RqOnw1l83EdH2gsM_5XuvfQ4dWo1JNP0hagcS_d3F8DF1Q-o_-BR13zX71RD-XsMnMmDAbZ53681yMc4eqyCVSlvoO_lJR7bDMxmFuE16ZhAu03Dtg9MvEENKhtfbX8FBBs3CxMrVBC8RNNQ2QaSuSqwy1iFLcHD0sJ0IwjnxfCbvgL70zUrh5iZEk9tr1-87-ToUvQJ47t3OP-uEX24BVjk2KbnyCepmb2HPPqRF3uw3CoXOPuGl5xfKPAK4r0r_wCw0f3-A"></script>
+
+  
+
+<div id="addtoany" style="position: static;"><div style="height: 1px; width: 1px; position: absolute; z-index: 100000; top: 0px; visibility: hidden;"><iframe id="a2a_sm_ifr" title="AddToAny Utility Frame" aria-hidden="true" src="https://static.addtoany.com/menu/sm.25.html#type=core&amp;event=load" style="height: 1px; width: 1px; border: 0px; left: 0px; top: 0px; position: absolute; z-index: 100000; display: none;"></iframe></div></div><ul id="autocomplete-results-edit-keys" tabindex="-1" class="ui-menu ui-widget ui-widget-content ui-autocomplete ui-front search-api-autocomplete-search" style="display: none;" role="listbox" aria-label="Search results"></ul><div role="status" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div id="drupal-live-announce" class="visually-hidden" aria-live="polite" aria-busy="false"></div></body><grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration></html>

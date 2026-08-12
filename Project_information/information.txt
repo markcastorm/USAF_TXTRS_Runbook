@@ -1,0 +1,584 @@
+Follow the SIMBA pipeline architecture documented in:
+-D:\Projects\SIMBA-RUNBOOKS\AUSFEDGOVCF\Project_information\CLAUDE.md(full technical context)
+((D:\Projects\SIMBA-RUNBOOKS\AUSFEDGOVCF\config.py)
+(D:\Projects\SIMBA-RUNBOOKS\AUSFEDGOVCF\extractor.py)
+(D:\Projects\SIMBA-RUNBOOKS\AUSFEDGOVCF\file_generator.py)
+(D:\Projects\SIMBA-RUNBOOKS\AUSFEDGOVCF\main.py)
+(D:\Projects\SIMBA-RUNBOOKS\AUSFEDGOVCF\orchestrator.py)
+(D:\Projects\SIMBA-RUNBOOKS\AUSFEDGOVCF\README.md)
+(D:\Projects\SIMBA-RUNBOOKS\AUSFEDGOVCF\scraper.py)) so this are the files that make upt the claud.md  read them only if you dont udertand the claude.md file to save tokens
+
+Imanaged to tackle a verry difficult pdf  you can get someideas if you need  to(D:\Projects\SIMBA-RUNBOOKS\OIRS_Runbook\Project_information\Claude.md) (D:\Projects\SIMBA-RUNBOOKS\OIRS_Runbook\scraper.py)
+(D:\Projects\SIMBA-RUNBOOKS\OIRS_Runbook\orchestrator.py)(D:\Projects\SIMBA-RUNBOOKS\OIRS_Runbook\main.py)(D:\Projects\SIMBA-RUNBOOKS\OIRS_Runbook\file_generator.py)
+(D:\Projects\SIMBA-RUNBOOKS\OIRS_Runbook\extractor.py)(D:\Projects\SIMBA-RUNBOOKS\OIRS_Runbook\config.py)
+
+- D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\Project_information\PIPELINE_PROMPT.md (file skeletons + rules)
+
+Same structure: config.py, scraper.py, extractor.py, file_generator.py, orchestrator.py, main.py
+Same output: DATA .xls, META .xls, ZIP, master CSV update, timestamped + latest folders
+Same environment: Windows dev, Docker Linux production, all packages pre-installed, os.path.join() everywhere
+
+now weare getting started on a new runnbook(D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\USAF_TXTRS_Runbook.xlsx) you can use a script to read xslx  you cant read them directly you lack that ability 
+Here is the xlsx version (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\USAF_TXTRS_DATA_20260729.xlsx) of the manual data
+Meta  file Learn from the other scripts
+
+analyze them first before we started 
+thistime we will  have the config.py  add the necessary collumns mapinng since the sub headers and headers in the manual data will be exactly the way they are to every output and in the exact arrangemen  since they are absolute unless other wise
+remember they are absolute so store them in the config .py
+(D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\USAF_TXTRS_DATA_20260729 - Data.csv)  analyze these files verry keenly they are verry important  lets get started
+the file is abit straight forward lets get started    i will highly suggest analyze the codes for the previous runbooks code thorough dont reade the claude.md alone get full context
+lets first start with the scraper.py 
+we need to  visit this link using selenium stealth ensure we mimic human clicks   and winreg too ensure it works for linux too other wise if it cant dont use it also ensure also works for headles true too
+lets visit this link
+(https://www.trs.texas.gov/Pages/board_meeting_books.aspx)
+we visit the site it looks like this (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 090454.png)
+here is  a sample html (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample.txt) its a huidge file so concentrate on only what is imposrtant and you need 
+you can see we need to under stand the (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\archives.txt) you can see they are organized by years and months meaning our config needs to have a setting for seting the date ifi want a specific date data of full year data but the default needs to be set to None such that we always look forthe latest data in the list always dynamicaly remember no hard coding elements  such that if the site changes structure we can adapt very fast without changing the code   
+
+
+as you see every date has links we are interested in the board books linkes (<div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026" data-once="document-links"><time datetime="2026-07-16T09:00:00-05:00" class="datetime">July 16</time>
+ - <time datetime="2026-07-17T18:00:00-05:00" class="datetime">17</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                                            <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>)
+  we click that dynamicaly like a human it will open up a new page (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 091655.png)
+  (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample2.txt) like this  what i have realized is that thise second pages tond look that alike for different  dates so i would employ you to create a script to colect the second pages from differens dates so that you can understand them extTargetAppendNewWindowLabelso based on this linke 
+
+  we are  we scroll down to the Boordbooks section dynamicaly without hardcoding (<div class="field field--name-field-provus-board-book field--type-entity-reference field--label-above">
+    <div class="field__label">Board Books</div>
+    <ul class="field__items colored">
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/benefits-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Benefits Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/governance-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Governance Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/ace-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Audit, Compliance and Ethics Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/budget-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Budget Committee | July 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/imc-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Investment Committee | July 2026</a>
+</div>
+</li>
+          </ul>
+  </div>)
+
+based on the logic we are interested  in Board books Investment comitee report (<div>
+  
+  <a href="/files/documents/imc-book-july-2026.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Investment Committee | July 2026</a>
+</div>) 
+
+am not saying it will always be named that ways but ill show you but be for ethat if we click that link it will open a pdf viwer page of the pdf on a new page you will figure out how to download it and save it to the output folder in time stamped subfolder for every run like the other scripts   
+lets analyze the aprill (<div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/board-meeting-april-30-may-1-2026" data-once="document-links"><time datetime="2026-04-30T09:00:00-05:00" class="datetime">April 30</time>
+ - <time datetime="2026-05-01T18:00:00-05:00" class="datetime">May 1</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-april-30-may-1-2026#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/documents/board-summary-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/documents/board-minutes-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-april-30-may-1-2026" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-april-30-may-1-2026" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>)
+
+
+so you seee for this  we have a different wording (<div class="field field--name-field-provus-board-book field--type-entity-reference field--label-above">
+    <div class="field__label">Board Books</div>
+    <ul class="field__items colored">
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-book-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | April/May 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-book-imd-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | IMD Committee | April 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/budget-book-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Budget Committee | April 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-book-governance-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Governance Committee | April 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-book-ace-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | ACE Committee | April 2026</a>
+</div>
+</li>
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-book-benefits-2026-05.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | Benefits Committee | May 2026</a>
+</div>
+</li>
+          </ul>
+  </div>)
+ 
+(Board Book | IMD Committee | April 2026)  this is the pdf we need its mor like a short form (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 093430.png)
+you can see the pdf it self will even guide you we have  the Investment  Management on the first page 
+
+lets try feb(February 12 - 13)
+in the board books we have only one link (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 093645.png)(<div class="field field--name-field-provus-board-book field--type-entity-reference field--label-above">
+    <div class="field__label">Board Books</div>
+    <ul class="field__items colored">
+              <li class="field__item">
+<div>
+  
+  <a href="/files/documents/board-book-2026-02.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Board Book | February 2026</a>
+</div>
+</li>
+          </ul>
+  </div>)
+
+  lets look at the actual pdf  (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 093755.png) it has a different heading seems we cant use the pdf heading then lets check ro the table we are looking for 
+
+  the febuary doesnt still make sense i will confirm in a few 
+
+  as for the table we are looking ro is the (Asset Allocation Compliance) table   i woud sugest creating an aray of key word you can use with fitz to find the table fasta 
+  like this is the july 2026 table (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 094620.png) 
+  (Asset Allocation Compliance | As of March 31, 2026
+Allocation vs. Targets
+Within IPS
+Range?
+Policy Range¹
+(%)
+Relative to
+Long-Term
+Policy Target
+(%)
+Long-Term
+Policy Target
+(%)
+Relative to Interim
+Policy Target
+(%)
+Interim Policy
+Target
+(%)
+Current
+Allocation
+(%)
+Balance
+($M)
+Investment Exposure 102.7 104.0 -1.3 104.0 -1.3 93 – 115
+Global Equity 132,389 56.7 58.6 -1.9 57.0 -0.3 50 – 64
+All Country 84,886 36.3 38.4 -2.1 39.0 -2.7 29 – 44 Yes
+USA 0 - - - - - -5 – 5 Yes
+Non-U.S. Developed 12,085 5.2 4.9 0.3 5.0 0.2 0 – 10 Yes
+Emerging Markets 2,957 1.3 1.0 0.3 1.0 0.3 -4 – 6 Yes
+Private Equity 32,461 13.9 14.3 -0.4 12.0 1.9 7 – 19 Yes
+Stable Value 48,513 20.8 20.7 0.1 21.0 -0.2 14 – 28
+Government Bonds - Nominal 20,320 8.7 9.8 -1.1 10.0 -1.3 0 – 15 Yes
+Government Bonds - Real 8,329 3.6 5.9 -2.3 6.0 -2.4 0 – 11 Yes
+Stable Value Hedge Funds 12,113 5.2 4.9 0.3 5.0 0.2 0 – 10 Yes
+Absolute Return 7,752 3.3 0.0 3.3 0.0 3.3 0 – 20 Yes
+Real Return 46,375 19.9 19.8 0.1 21.0 -1.1 14 – 28
+Real Estate 30,254 13.0 13.0 0.0 15.0 -2.0 10 – 20 Yes
+ENRI 15,877 6.8 6.8 0.0 6.0 0.8 1 – 11 Yes
+Commodities 244 0.1 0.0 0.1 0.0 0.1 0 – 5 Yes
+Risk Parity 12,473 5.3 4.9 0.4 5.0 0.3 0 – 10
+Risk Parity 12,473 5.3 4.9 0.4 5.0 0.3 0 – 10 Yes
+Net Asset Allocation -6,221 -2.7 -4.0 1.3 -4.0 1.3 --
+Cash Equivalents 7,332 3.1 2.0 1.1 2.0 1.1 0 – 7 Yes
+Asset Allocation Leverage -13,552 -5.8 -6.0 0.2 -6.0 0.2 -- Yes
+Total Fund 233,530 100.0 100.0 0.0 100.0 0.0 --)
+  april 2026 (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 094701.png)
+  (Asset Allocation Compliance | As of December 31, 2025
+Allocation vs. Targets
+Relative to
+Investment Exposure
+Global Equity
+All Country
+Balance
+($M)
+135,218
+87,297
+Current
+Allocation
+(%)
+103.2
+57.5
+37.1
+Interim Policy
+Target
+(%)
+104.0
+58.7
+37.9
+Relative to Interim
+Policy Target
+(%)
+-0.8
+-1.2
+-0.8
+Long-Term
+Policy Target
+(%)
+104.0
+57.0
+39.0
+Long-Term
+Policy Target
+(%)
+-0.8
+0.5
+-1.9
+Policy Range¹
+(%)
+93 – 115
+50 – 64
+29 – 44
+Within IPS
+Range?
+Yes
+USA 0 - - - - - -5 – 5 Yes
+Non-U.S. Developed 11,729 5.0 4.9 0.1 5.0 0.0 0 – 10 Yes
+Emerging Markets 2,499 1.1 1.0 0.1 1.0 0.1 -4 – 6 Yes
+Private Equity 33,693 14.3 15.0 -0.7 12.0 2.3 7 – 19 Yes
+Stable Value 48,449 20.6 20.4 0.2 21.0 -0.4 14 – 28
+Government Bonds - Nominal 20,573 8.7 9.7 -1.0 10.0 -1.3 0 – 15 Yes
+Government Bonds - Real 7,703 3.3 5.8 -2.5 6.0 -2.7 0 – 11 Yes
+Stable Value Hedge Funds 11,850 5.0 4.9 0.1 5.0 0.0 0 – 10 Yes
+Absolute Return 8,323 3.5 0.0 3.5 0.0 3.5 0 – 10 Yes
+Real Return 47,280 20.1 20.0 0.1 21.0 -0.9 14 – 28
+Real Estate 30,650 13.0 13.3 -0.3 15.0 -2.0 10 – 20 Yes
+ENRI 15,928 6.8 6.7 0.1 6.0 0.8 1 – 11 Yes
+Commodities 703 0.3 0.0 0.3 0.0 0.3 0 – 5 Yes
+Risk Parity
+Risk Parity
+11,831
+11,831
+5.0
+5.0
+4.9
+4.9
+0.1
+0.1
+5.0
+5.0
+0.0
+0.0
+0 – 10
+0 – 10 Yes
+Net Asset Allocation -7,613 -3.2 -4.0 0.8 -4.0 0.8 --
+Cash Equivalents 6,648 2.8 2.0 0.8 2.0 0.8 0 – 7 Yes
+Asset Allocation Leverage -14,261 -6.1 -6.0 -0.1 -6.0 -0.1 -- Yes
+Total Fund 235,166 100.0 100.0 0.0 100.0 0.0 --)
+
+lets chec for december luckily we have some thing we are farmiliar with (Board Books
+Board Book | December 2025
+Board Book | IMC | December 2025
+Board Book | Benefits | December 2025
+Board Book | Budget | December 2025
+Board Book | ACE | December 2025
+Board Book | Governance Committee | December 2025)
+meaning this is what we need (Board Book | IMC | December 2025) you can see the table wee need (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 094947.png)
+(Asset Allocation Compliance | As of September 30, 2025
+Allocation vs. Targets
+Relative to Relative to
+Current Interim Policy Interim Long -Term Long -Term
+Balance Allocation Target Policy Target Policy Target Policy Target Policy Range Within IPS
+($M) (%) (%) (%) (%) (%) (%) Range?
+Investment Exposure 104.7 104.0 0.7 104.0 0.7 93 - 115
+ Global Equity 135,398 59.0 58.8 0.3 57.0 2.0 50 - 64
+ All Country 86,310 37.6 37.7 -0.1 39.0 -1.4 29.0 - 44.0 Yes
+ USA 0.1 0.0 0.0 0.0 0.0 0.0 -5.0 - 5.0 Yes
+ Non-US Developed 12,415 5.4 4.8 0.6 5.0 0.4 0.0 - 10.0 Yes
+ Emerging Markets 2,300 1.0 1.0 0.0 1.0 0.0 -4.0 - 6.0 Yes
+ Private Equity 34,373 15.0 15.2 -0.3 12.0 3.0 7.0 - 19.0 Yes
+ Stable Value 47,197 20.6 20.3 0.3 21.0 -0.4 14 - 28
+ Government Bonds - Nominal 20,291 8.8 9.7 -0.8 10.0 -1.2 0.0 - 15.0 Yes
+ Government Bonds - Real 7,078 3.1 5.8 -2.7 6.0 -2.9 0.0 - 11.0 Yes
+ Stable Value Hedge Funds 11,211 4.9 4.8 0.1 5.0 -0.1 0.0 - 10.0 Yes
+ Absolute Return 8,616 3.8 0.0 3.8 0.0 3.8 0.0 - 10.0 Yes
+ Real Return 46,249 20.2 20.1 0.1 21.0 -0.8 14 - 28
+ Real Estate 30,407 13.3 13.6 -0.3 15.0 -1.7 10.0 - 20.0 Yes
+ ENRI 15,429 6.7 6.5 0.2 6.0 0.7 1.0 - 11.0 Yes
+ Commodities 413 0.2 0.0 0.2 0.0 0.2 0.0 - 5.0 Yes
+ Risk Parity 11,257 4.9 4.8 0.1 5.0 -0.1 0 - 10
+ Risk Parity 11,257 4.9 4.8 0.1 5.0 -0.1 0.0 - 10.0 Yes
+Net Asset Allocation -10,749 -4.7 -4.0 -0.7 -4.0 -0.7 --
+ Cash 4,722 2.1 2.0 0.1 2.0 0.1 0.0 - 7.0 Yes
+ Asset Allocation Leverage -15,471 -6.7 -6.0 -0.7 -6.0 -0.7 -- Yes
+Total Fund 229,352 100.0 100.0 0.0 100.0 0.0 --)
+
+now for september you can see we have something we recognize (Board Books
+Board Book | September 2025
+Benefits Board Book - Sept 2025
+Audit, Compliance and Ethics Board Book - Sept 2025
+Governance Board Book - Sept 2025
+Board Book | IMD | September 2025)  meaning this is what we need (Board Book | IMD | September 2025)
+you can see the table has abit different structure (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 101828.png)
+(3. Asset Allocation Detail
+Market Value $ in millions)
+as of 6/30/2025 Interim
+Policy
+Target
+Relative to
+Interim
+Policy
+Target
+Long
+Term
+Policy
+Target
+Long
+Term
+Policy
+($) (%) Ranges
+Investment Exposure -- 104.2% 104.0% +0.2% 104.0% 93-115%
+Total All Country $81,258 36.8% 36.6% +0.2% 39.0 29-44%
+Non-U.S. Developed $11,779 5.3% 4.7% +0.6% 5.0 0-10%
+Emerging Markets $2,159 1.0% 1.0% 0.0% 1.0 -4-6%
+Private Equity $33,678 15.2% 15.9% -0.7% 12.0 7-19%
+Global Equity $128,874 58.3% 58.2% +0.1% 57.0% 50-64%
+Government Bonds - Nominal $19,656 8.9% 9.4% -0.5% 10.0 0-15%
+Government Bonds - Real $6,873 3.1% 5.6% -2.5% 6.0 0-11%
+Stable Value Hedge Funds $10,987 5.0% 4.7% +0.3% 5.0 0-10%
+Absolute Return $8,616 3.9% 0.0% +3.9% 0.0 0-10%
+Stable Value $46,132 20.9% 19.7% +1.2% 21.0% 14-28%
+Real Estate $30,000 13.6% 14.3% -0.7% 15.0 10-20%
+Energy, Natural Resource and Inf. $14,438 6.5% 7.1% -0.6% 6.0 1-11%
+Commodities $312 0.1% 0.0% +0.1% 0.0 0-5%
+Real Return $44,750 20.3% 21.4% -1.1% 21.0% 14-28%
+Risk Parity $10,552 4.8% 4.7% +0.1% 5.0 0-10%
+Risk Parity $10,552 4.8% 4.7% +0.1% 5.0% 0-10%
+Cash $4,622 2.1% 2.0% +0.1% 2.0 0-7%
+Asset Allocation Leverage -$13,965 -6.3% -6.0% -0.3% -6.0 --
+Net Asset Allocation -$9,343 -4.2% -4.0% -0.2% -4.0% --
+Total Fund $220,965 100% 100% --- 100.0% --)
+
+lets check july 2025 (Board Books
+Board Book | July 2025
+Benefits Committee Book - July 2025
+Board Book | IMC | July 2025
+Governance Committee Book - July 2025
+Budget Committee Book - July 2025
+Audit, Compliance and Ethics Committee Book - July 2025) we have something we recognize (Board Book | IMC | July 2025)
+
+(D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 102226.png)
+
+(3. Asset Allocation Detail
+Market Value $ in millions)
+as of 3/31/2025 Interim
+Policy
+Target
+Relative to
+Interim
+Policy
+Target
+Long
+Term
+Policy
+Target
+Long
+Term
+Policy
+($) (%) Ranges
+Investment Exposure -- 104.5% 104.0% +0.5% 104.0% 93-115%
+Total All Country $72,952 35.0% 36.8% -1.8% 39.0% 34-44%
+Non-U.S. Developed $10,451 5.0% 4.7% +0.3% 5.0% 0-10%
+Emerging Markets $1,854 0.9% 1.0% -0.1% 1.0% -4-6%
+Private Equity $33,175 15.9% 15.7% +0.2% 12.0% 7-19%
+Global Equity $118,432 56.8% 58.2% -1.4% 57.0% 50-64%
+Government Bonds - Nominal $19,456 9.3% 9.4% -0.1% 10.0% 0-15%
+Government Bonds - Real $6,566 3.2% 5.6% -2.4% 6.0% 0-11%
+Stable Value Hedge Funds $10,924 5.2% 4.7% +0.5% 5.0% 0-10%
+Absolute Return $7,391 3.5% 0.0% +3.5% 0.0% 0-10%
+Stable Value $44,337 21.3% 19.8% +1.5% 21.0% 14-28%
+Real Estate $29,889 14.3% 14.4% -0.1% 15.0% 10-20%
+Energy, Natural Resource and Inf. $14,793 7.1% 6.9% +0.2% 6.0% 1-11%
+Commodities $160 0.1% 0.0% +0.1% 0.0% 0-5%
+Real Return $44,842 21.5% 21.3% +0.2% 21.0% 14-28%
+Risk Parity $10,068 4.8% 4.7% +0.1% 5.0% 0-10%
+Risk Parity $10,068 4.8% 4.7% +0.1% 5.0% 0-10%
+Cash $5,071 2.4% 2.0% +0.4% 2.0% 0-7%
+Asset Allocation Leverage -$14,423 -6.9% -6.0% -0.9% -6.0% --
+Net Asset Allocation -$9,352 -4.5% -4.0% -0.5% -4.0% --
+Total Fund $208,327 --- 100.0% --
+)
+
+i thing we are learning something a partarn or so 
+the june 2025   has a similat thing to the febuary 2026 so i think for this we will skip them or just to be safe we download it parse the pdf you look for the table if it doesnt exist  means there is no new data then
+
+for april 2025 we have data (Board Books
+Budget Board Book - April 2025
+Benefits Board Book - April 2025
+Governance Board Book - April 2025
+Audit Compliance and Ethics Board Book - April 2025
+Board Book | IMD | April 2025
+Main Board Book - April 2025) you can see this (Board Book | IMD | April 2025)
+(D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 114106.png)(
+    3. Asset Allocation Detail
+Market Value $ in millions) Relative to Long Long
+as of 12/31/2024 Interim Interim Term Term
+Policy Policy Policy Policy
+($) (%) Target Target Target Ranges
+Investment Exposure -- 105.2% 104.0% +1.2% 104.0% 93-115%
+Total All Country $74,042 35.7% 37.0% -1.3% 39.0 34-44%
+Non-U.S. Developed $9,640 4.7% 4.7% 0.0% 5.0 0-10%
+Emerging Markets $1,931 0.9% 1.0% -0.1% 1.0 -4-6%
+Private Equity $32,646 15.7% 15.8% -0.1% 12.0 7-19%
+Global Equity $118,259 57.0% 58.3% -1.3% 57.0% 50-64%
+Government Bonds - Nominal $18,674 9.0% 9.5% -0.5% 10.0 0-15%
+Government Bonds - Real $6,281 3.0% 5.7% -2.7% 6.0 0-11%
+Stable Value Hedge Funds $11,075 5.3% 4.8% +0.5% 5.0 0-10%
+Absolute Return $7,327 3.5% 0.0% +3.5% 0.0 0-10%
+Stable Value $43,357 20.9% 20.1% +0.8% 21.0% 14-28%
+Real Estate $29,947 14.4% 14.1% +0.3%
+Energy, Natural Resource and Inf. $14,261 6.9% 6.8% +0.1%
+Commodities $241 0.1% 0.0% +0.1%
+15.0
+6.0
+0.0
+10-20%
+1-11%
+0-5%
+Real Return $44,449 21.4% 20.9% +0.5% 21.0% 14-28%
+Risk Parity $9,661 4.7% 4.7% 0.0% 5.0 0-10%
+Risk Parity $9,661 4.7% 4.7% 0.0% 5.0% 0-10%
+Cash $5,657 2.7% 2.0% +0.7%
+Asset Allocation Leverage -$14,081 -6.8% -6.0% -0.8%
+2.0
+-6.0
+0-7%
+--
+Net Asset Allocation -$8,424 -4.1% -4.0% -0.1% -4.0% --
+Total Fund $207,302 --- 100.0% --
+)
+
+
+ you can see how the pipeline need s to be future proof looks like 2025 febuary we have (Board Books
+Board-Book-Feb-2025) one link same case to the other you can see even the pdf has a different name (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\TRS-Documents-2025-Feb-Board-Book.pdf)
+analyze it see if you fingd a table but i doubt it      so by now you know what we are looking for  the data needs to be maped to the  output looks like in a cumulative formart meaning we need a master file which will guid us on what quater data we are missing  (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Master_Data\Master_USAF_TXTRS_DATA.csv)
+ so wewill be apending the new row data and not affecting the already existing in a surgical maner youcan see the other scripts
+ so when the script runs wewill be checking the last quater we have   
+like this (2026-Q1) that means we require q2 2026 data we go to the site to check the dates will guide us and also something i have noted the as of date on top of the table is verry important that is the date we need for editing the master and determining what quater tha data is for i belive you ca see it in the sample sreen shots and sample pdfs (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs)
+
+this is very importat dont forget this some times you cant trust the dates on the page might be miss leading 
+back to where i was so if we have a quater like t (2025-Q1) in the master meaning we are missing alot of quaters meaning the bulk processing will be trigered   where by the extractore will process the downloaded pdfs  using workeres and multiprocessing  to process faster and accuratly rrathere than sequentialy 
+
+we need too create a test extractor  i gues the first step will be to try extracting the full table to a txt to understand the extraction and structure remember harcoding structur is not future proof  we have to have a smart way of extracting the table that adapts even with the structure changes like you have seen between 2025 and 2026  and 2024
+be creative create something future proof   so the master will be updated then a copy of the master will be saves in xlsx formart  as our new output
+test the test script on the sample pdfd(D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs)
+ the output will be saved in outputfolder with timestamped subfolders for every run and latest folder always holding the latest files on every run with a cleanup effect like the other pipelines 
+
+ i think i have outlined most of the stuff ensure we doo testing that is verry important also anothere thing no trancating of the data ensure the values ar save in full this is finacial data  alaso lets have a claude.md file that we update in realtime after each step our architecture our findings what worked what dint work  our plans our architecture  very detailed ad we doo testing and write code we update it in realtime such that i can switch chats easily and pick from where i left of 
+ensure the pipeline is as dynamic as possible and future proof no hard codings 
+
+you can see 2024 sep (Board Books
+TRS-Documents-board-book-sept-2024.pdf
+TRS-Documents-benefits-committee-book-sept-2024.pdf
+TRS-Documents-compensation-committee-book-sept-2024.pdf
+TRS-Documents-imc-book-sept-2024.pdf
+TRS-Documents-spc-committee-book-sept-2024.pdf
+TRS-Documents-policy-committee-book-sept-2024.pdf
+TRS-Documents-ace-committee-book-sept-2024.pdf) we can see what we need (TRS-Documents-imc-book-sept-2024.pdf)
+(Board Books
+TRS-Documents-board-book-may-2024.pdf
+TRS-Documents-benefits-committee-book-may-2024.pdf
+TRS-Documents-budget-committee-book-may-2024.pdf
+TRS-Documents-compensation-committee-book-may-2024.pdf
+TRS-Documents-imc-book-may-2024.pdf
+TRS-Documents-policy-committee-book-may-2024.pdf
+TRS-Documents-spc-committee-book-may-2024.pdf
+TRS-Documents-ace-committee-book-may-2024.pdf)you can see how it changes but (TRS-Documents-imc-book-may-2024.pdf) you ccan figure pout whgat we need right 
+so as i said hard coding wont work you can see some things changes but some rmain the same  so the sript neeeds to be context aware at this poine 
+(Board Books
+TRS-Documents-trs-boardbook-dec2023.pdf
+TRS-Documents-benefits-boardbook-dec2023.pdf
+TRS-Documents-budget-boardbook-dec2023.pdf
+TRS-Documents-compensation-boardbook-dec2023.pdf
+TRS-Documents-investment-boardbook-dec2023.pdf
+TRS-Documents-ace-boardbook-dec2023.pdf)
+

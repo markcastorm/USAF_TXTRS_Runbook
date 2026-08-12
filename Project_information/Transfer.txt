@@ -1,0 +1,285 @@
+/**
+ * SPO document bulk processor
+ * -----------------------------------------------------------------------
+ * Scans Gmail for a configurable date range, finds PDF attachments whose
+ * FILE NAME starts with "SPO", saves each one to a Drive folder, and logs
+ * it to a Sheet in real time (row-by-row, not batched at the end).
+ *
+ * Handles:
+ *  - Multiple SPO PDFs in the same email thread
+ *  - Resuming safely if it's interrupted or re-run (no double processing)
+ *  - Apps Script's 6-minute execution limit (auto-continues itself)
+ *  - Optional parallel workers to chew through a big backlog faster
+ *
+ * ONE-TIME SETUP
+ *  1. Open your Sheet -> Extensions -> Apps Script
+ *  2. Select ALL existing code (including the old Docusign script, if present)
+ *     and replace it entirely with this file. Save.
+ *  3. Check the CONFIG block below - YEAR/MONTH/FOLDER_ID/SHEET_ID are already
+ *     set for August 2026 in your folder/sheet. Change YEAR/MONTH any time
+ *     you want to process a different month - nothing else needs editing.
+ *  4. Run "runSpoProcessing" once from the function dropdown to test/authorize.
+ *  5. (Optional) Run "runSpoProcessingParallel" instead for a large backlog -
+ *     it splits the month across a few workers that run side by side.
+ *  6. (Optional) Run "createRecurringTrigger" once to have it check for new
+ *     mail automatically every 15 minutes going forward.
+ */
+
+// ============================== CONFIG ==================================
+var CONFIG = {
+  // Reusable date window - change these two to point at a different month
+  YEAR: 2026,
+  MONTH: 8, // 1 = Jan ... 12 = Dec
+
+  // Where things go
+  SHEET_ID: '1lzHIWJBAcQ8OC8aJ6FDzCoC8VqdGMU3hpKVGBT_hHtg',
+  DATA_SHEET_NAME: 'Sheet1',
+  LOG_SHEET_NAME: '_ProcessedLog', // hidden ledger sheet - don't edit by hand
+  FOLDER_ID: '1pz8TxowCi0Gs3NvsobLzRC4tbc74K3Vc',
+
+  // Matching rule: PDF attachment file name must start with this (case-insensitive)
+  FILENAME_PREFIX: 'SPO',
+
+  // Gmail label used to mark a thread as already scanned (speeds up re-runs)
+  DONE_LABEL: 'SPO-Processed',
+
+  // Performance / quota safety
+  MAX_RUNTIME_MS: 4.5 * 60 * 1000, // hand off before Apps Script's 6-min hard limit
+  THREADS_PER_SEARCH_PAGE: 25,
+
+  // Parallel workers (see runSpoProcessingParallel) - 1 to 6
+  NUM_WORKERS: 3
+};
+// ==========================================================================
+
+function runSpoProcessing() {
+  var range = getMonthRange_(CONFIG.YEAR, CONFIG.MONTH);
+  processRange_(range.after, range.before, 'runSpoProcessing');
+}
+
+// Splits the configured month across up to 6 workers that run independently
+// (and roughly in parallel) so a big backlog clears faster.
+function runSpoProcessingParallel() {
+  var range = getMonthRange_(CONFIG.YEAR, CONFIG.MONTH);
+  var n = Math.max(1, Math.min(6, CONFIG.NUM_WORKERS));
+  var totalDays = Math.round((range.endDate - range.startDate) / (24 * 3600 * 1000));
+  var daysPerWorker = Math.max(1, Math.ceil(totalDays / n));
+  var props = PropertiesService.getScriptProperties();
+  var workerFns = ['spoWorker0', 'spoWorker1', 'spoWorker2', 'spoWorker3', 'spoWorker4', 'spoWorker5'];
+
+  var launched = 0;
+  for (var i = 0; i < n; i++) {
+    var segStart = new Date(range.startDate.getTime() + i * daysPerWorker * 24 * 3600 * 1000);
+    if (segStart >= range.endDate) break;
+    var segEndRaw = new Date(range.startDate.getTime() + (i + 1) * daysPerWorker * 24 * 3600 * 1000);
+    var segEnd = segEndRaw < range.endDate ? segEndRaw : range.endDate;
+
+    props.setProperty('SPO_RANGE_' + i, JSON.stringify({
+      after: formatDateForGmail_(segStart),
+      before: formatDateForGmail_(segEnd)
+    }));
+
+    deleteTriggersFor_(workerFns[i]);
+    ScriptApp.newTrigger(workerFns[i]).timeBased().after(1000 * (i + 1) * 2).create(); // stagger starts
+    launched++;
+  }
+  Logger.log('Launched ' + launched + ' worker(s) for ' + range.after + ' to ' + range.before);
+}
+
+function spoWorker0() { runWorker_(0); }
+function spoWorker1() { runWorker_(1); }
+function spoWorker2() { runWorker_(2); }
+function spoWorker3() { runWorker_(3); }
+function spoWorker4() { runWorker_(4); }
+function spoWorker5() { runWorker_(5); }
+
+function runWorker_(i) {
+  var raw = PropertiesService.getScriptProperties().getProperty('SPO_RANGE_' + i);
+  if (!raw) return; // this worker slot wasn't assigned a range this round
+  var range = JSON.parse(raw);
+  processRange_(range.after, range.before, 'spoWorker' + i);
+}
+
+// Have the script check for new mail automatically going forward
+function createRecurringTrigger() {
+  deleteTriggersFor_('runSpoProcessing');
+  ScriptApp.newTrigger('runSpoProcessing').timeBased().everyMinutes(15).create();
+  Logger.log('Recurring trigger created - runSpoProcessing will run every 15 minutes.');
+}
+
+// Quick sanity check you can run any time
+function getSpoStatus() {
+  var sheets = ensureSheets_();
+  var rowsLogged = Math.max(0, sheets.dataSheet.getLastRow() - 1);
+  var range = getMonthRange_(CONFIG.YEAR, CONFIG.MONTH);
+  var stillPending = GmailApp.search(buildQuery_(range.after, range.before), 0, 1).length > 0;
+  Logger.log('Rows logged so far: ' + rowsLogged);
+  Logger.log(stillPending ? 'There is still unscanned mail in this range.' : 'Nothing unscanned left for this range.');
+}
+
+// ============================ CORE LOGIC =================================
+
+function processRange_(after, before, resumeFnName) {
+  var startTime = Date.now();
+  var sheets = ensureSheets_();
+  var dataSheet = sheets.dataSheet, logSheet = sheets.logSheet;
+  var processedKeys = loadProcessedKeys_(logSheet);
+  var folder = DriveApp.getFolderById(CONFIG.FOLDER_ID);
+  var label = GmailApp.getUserLabelByName(CONFIG.DONE_LABEL) || GmailApp.createLabel(CONFIG.DONE_LABEL);
+  var query = buildQuery_(after, before);
+
+  var start = 0;
+  while (true) {
+    var threads = withBackoff_(function () {
+      return GmailApp.search(query, start, CONFIG.THREADS_PER_SEARCH_PAGE);
+    }, 'GmailApp.search');
+
+    if (threads.length === 0) break; // no unscanned threads left in this range
+
+    for (var t = 0; t < threads.length; t++) {
+      if (Date.now() - startTime > CONFIG.MAX_RUNTIME_MS) {
+        scheduleContinuation_(resumeFnName);
+        return; // out of time this run - continuation trigger will pick up here
+      }
+
+      var thread = threads[t];
+      var messages = thread.getMessages();
+
+      for (var m = 0; m < messages.length; m++) {
+        var message = messages[m];
+        var messageId = message.getId();
+        var attachments = message.getAttachments({ includeInlineImages: false });
+
+        for (var a = 0; a < attachments.length; a++) {
+          var att = attachments[a];
+          var name = att.getName();
+          if (!name) continue;
+          if (name.toUpperCase().indexOf(CONFIG.FILENAME_PREFIX.toUpperCase()) !== 0) continue;
+          if (att.getContentType() !== 'application/pdf') continue;
+
+          var key = messageId + '::' + name + '::' + att.getSize();
+          if (processedKeys[key]) continue; // already handled - safe to skip on resume
+
+          var file = withBackoff_(function () {
+            return folder.createFile(att).setName(name);
+          }, 'DriveApp.createFile');
+
+          var row = [new Date(), name, extractEmail_(message.getFrom()), message.getSubject(), file.getUrl()];
+          appendProcessedAndData_(logSheet, dataSheet, key, messageId, name, row);
+          processedKeys[key] = true;
+        }
+      }
+
+      // Label the thread as scanned either way, so future runs don't re-open it.
+      // (This only means "already looked at" - not every scanned thread has an SPO pdf.)
+      thread.addLabel(label);
+    }
+
+    start += threads.length;
+  }
+
+  deleteTriggersFor_(resumeFnName);
+  Logger.log((resumeFnName || 'processRange_') + ': finished ' + after + ' to ' + before);
+}
+
+// ============================ HELPERS =====================================
+
+function getMonthRange_(year, month) {
+  var start = new Date(year, month - 1, 1);
+  var end = new Date(year, month, 1); // first day of next month (exclusive)
+  return { after: formatDateForGmail_(start), before: formatDateForGmail_(end), startDate: start, endDate: end };
+}
+
+function formatDateForGmail_(d) {
+  return Utilities.formatDate(d, Session.getScriptTimeZone(), 'yyyy/MM/dd');
+}
+
+function buildQuery_(after, before) {
+  return 'has:attachment filename:pdf after:' + after + ' before:' + before + ' -label:' + CONFIG.DONE_LABEL;
+}
+
+function ensureSheets_() {
+  var ss = SpreadsheetApp.openById(CONFIG.SHEET_ID);
+  var dataSheet = ss.getSheetByName(CONFIG.DATA_SHEET_NAME) || ss.getSheets()[0];
+  if (dataSheet.getLastRow() === 0) {
+    dataSheet.appendRow(['Date Processed', 'File Name', 'From', 'Subject', 'Drive Link']);
+  }
+  var logSheet = ss.getSheetByName(CONFIG.LOG_SHEET_NAME);
+  if (!logSheet) {
+    logSheet = ss.insertSheet(CONFIG.LOG_SHEET_NAME);
+    logSheet.appendRow(['Key', 'MessageId', 'AttachmentName', 'Timestamp']);
+    logSheet.hideSheet();
+  }
+  return { dataSheet: dataSheet, logSheet: logSheet };
+}
+
+function loadProcessedKeys_(logSheet) {
+  var last = logSheet.getLastRow();
+  var set = {};
+  if (last > 1) {
+    var keys = logSheet.getRange(2, 1, last - 1, 1).getValues();
+    keys.forEach(function (r) { if (r[0]) set[r[0]] = true; });
+  }
+  return set;
+}
+
+function appendProcessedAndData_(logSheet, dataSheet, key, messageId, attachmentName, row) {
+  var lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    logSheet.appendRow([key, messageId, attachmentName, new Date()]);
+    dataSheet.appendRow(row); // written immediately - this is the "real time" update
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function extractEmail_(fromString) {
+  var match = fromString.match(/<(.+)>/);
+  return match ? match[1] : fromString;
+}
+
+function scheduleContinuation_(fnName) {
+  if (!fnName) return;
+  deleteTriggersFor_(fnName);
+  ScriptApp.newTrigger(fnName).timeBased().after(60 * 1000).create();
+  Logger.log(fnName + ': time budget reached, resuming in ~60s');
+}
+
+function deleteTriggersFor_(fnName) {
+  if (!fnName) return;
+  ScriptApp.getProjectTriggers().forEach(function (tr) {
+    if (tr.getHandlerFunction() === fnName) ScriptApp.deleteTrigger(tr);
+  });
+}
+
+function withBackoff_(fn, label) {
+  var attempts = 0;
+  while (true) {
+    try {
+      return fn();
+    } catch (err) {
+      attempts++;
+      if (attempts >= 5) throw err;
+      var wait = Math.pow(2, attempts) * 500;
+      Logger.log('Retrying ' + (label || '') + ' after error: ' + err + ' (waiting ' + wait + 'ms)');
+      Utilities.sleep(wait);
+    }
+  }
+}
+
+// Clears the "scanned" label and ledger so the configured range gets re-scanned.
+// WARNING: does NOT delete files already in Drive or rows already in the sheet,
+// so anything already processed WILL be logged again if you run this then re-run.
+function resetSpoProgress_DANGEROUS() {
+  var label = GmailApp.getUserLabelByName(CONFIG.DONE_LABEL);
+  if (label) {
+    label.getThreads().forEach(function (t) { t.removeLabel(label); });
+  }
+  var sheets = ensureSheets_();
+  var last = sheets.logSheet.getLastRow();
+  if (last > 1) {
+    sheets.logSheet.getRange(2, 1, last - 1, sheets.logSheet.getLastColumn()).clearContent();
+  }
+  Logger.log('Reset complete - next run will re-scan the configured range.');
+}

@@ -1,0 +1,32 @@
+PDF: D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\imc-book-july-2026.pdf
+================================================================================
+Quarter:    2026-Q1
+As-of date: March 31, 2026
+Keys found: 20 / 20
+
+KEY                              LEVEL   ACTUAL%  INTERIM%
+------------------------------------------------------------
+TOTALEXPOSURE                       --     102.7     104.0
+DOMESTICEQUITIES                84,886      36.3      38.4
+DEVELOPEDEQUITIES               12,085       5.2       4.9
+EMEQUITIES                       2,957       1.3       1.0
+PRIVATEEQUITY                   32,461      13.9      14.3
+EQUITIES                       132,389      56.7      58.6
+GOVERNMENTBONDS                 20,320       8.7       9.8
+HEDGEFUNDS                      12,113       5.2       4.9
+ABSOLUTERETURN                   7,752       3.3       0.0
+STABLEVALUE                     48,513      20.8      20.7
+REALESTATE                      30,254      13.0      13.0
+NATURALRESOURCES                15,877       6.8       6.8
+COMMODITIES                        244       0.1       0.0
+REALRETURN                      46,375      19.9      19.8
+RISKPARITY                      12,473       5.3       4.9
+RISKPARITYSTRATEGIES            12,473       5.3       4.9
+CASH                             7,332       3.1       2.0
+LEVERAGE                       -13,552      -5.8      -6.0
+NETASSETALLOCATION              -6,221      -2.7      -4.0
+TOTAL                          233,530     100.0     100.0
+
+--- Spot-check vs. known values ---
+  EQUITIES.actual_alloc: OK
+  EQUITIES.interim_target: OK

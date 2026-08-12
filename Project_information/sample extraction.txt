@@ -1,0 +1,72 @@
+==========================================================================================
+COMPREHENSIVE PDF EXTRACTION VERIFICATION vs. SAMPLE REFERENCE
+==========================================================================================
+
+── TRS-Documents-2025-Feb-Board-Book.pdf
+   NO_TABLE (expected for general board book): No Asset Allocation table found in D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\TRS-Documents-2025-Feb-Board-Book.pdf — likely a general board book with no investment committee data.
+
+── TRS-Documents-imc-book-may-2024.pdf
+   Quarter=2023-Q4  as_of=12/31/2023  keys=20
+   59 match, 1 MISMATCH
+   CODE                                                      SAMPLE     EXTRACTED
+   --------------------------------------------------  ------------  ------------
+   TOTAL.TARGETALLOCATION.NONE                                 'NA'       '100.0'
+
+── TRS-Documents-imc-book-sept-2024.pdf
+   Quarter=2024-Q2  as_of=6/30/2024  keys=20
+   59 match, 1 MISMATCH
+   CODE                                                      SAMPLE     EXTRACTED
+   --------------------------------------------------  ------------  ------------
+   TOTAL.ACTUALALLOCATION.NONE                                 'NA'       '100.0'
+
+── board-book-february-2023.pdf
+   NO_TABLE (expected for general board book): No Asset Allocation table found in D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\board-book-february-2023.pdf — likely a general board book with no investment committee data.
+
+── board-book-imc-2025-07.pdf
+   Quarter=2025-Q1  as_of=3/31/2025  keys=20
+   59 match, 1 MISMATCH
+   CODE                                                      SAMPLE     EXTRACTED
+   --------------------------------------------------  ------------  ------------
+   TOTAL.ACTUALALLOCATION.NONE                                 'NA'       '100.0'
+
+── board-book-imc-2025-12.pdf
+   Quarter=2025-Q3  as_of=September 30, 2025  keys=20
+   59 match, 1 MISMATCH
+   CODE                                                      SAMPLE     EXTRACTED
+   --------------------------------------------------  ------------  ------------
+   TOTAL.TARGETALLOCATION.NONE                                 'NA'       '100.0'
+
+── board-book-imd-2025-04.pdf
+   Quarter=2024-Q4  as_of=12/31/2024  keys=20
+   59 match, 1 MISMATCH
+   CODE                                                      SAMPLE     EXTRACTED
+   --------------------------------------------------  ------------  ------------
+   TOTAL.ACTUALALLOCATION.NONE                                 'NA'       '100.0'
+
+── board-book-imd-2025-09.pdf
+   Quarter=2025-Q2  as_of=6/30/2025  keys=20
+   57 match, 3 MISMATCH
+   CODE                                                      SAMPLE     EXTRACTED
+   --------------------------------------------------  ------------  ------------
+   TOTAL.ACTUALALLOCATION.NONE                                 'NA'       '100.0'
+   TOTALEXPOSURE.TARGETALLOCATION.NONE                      '100.0'       '104.0'
+   TOTAL.TARGETALLOCATION.NONE                                 'NA'       '100.0'
+
+── board-book-imd-2026-04.pdf
+   Quarter=2025-Q4  as_of=December 31, 2025  keys=20
+   57 match, 3 MISMATCH
+   CODE                                                      SAMPLE     EXTRACTED
+   --------------------------------------------------  ------------  ------------
+   DOMESTICEQUITIES.LEVEL.NONE                                 'NA'     '87297.0'
+   DOMESTICEQUITIES.ACTUALALLOCATION.NONE                      'NA'        '37.1'
+   DOMESTICEQUITIES.TARGETALLOCATION.NONE                      'NA'        '37.9'
+
+── imc-book-july-2026.pdf
+   Quarter=2026-Q1  as_of=March 31, 2026  keys=20
+   ALL 60 values match the reference ✓
+
+==========================================================================================
+SUMMARY: 10 PDFs — 2 no-table (expected)
+         Across all quarters: 469 cells match, 11 MISMATCH
+No-table PDFs: ['TRS-Documents-2025-Feb-Board-Book.pdf', 'board-book-february-2023.pdf']
+==========================================================================================

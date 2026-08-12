@@ -1,0 +1,894 @@
+<div class="views-element-container mt-6 views-blockmeetings-block-past block block-views block-views-blockmeetings-block-past">
+  
+      <h2>Board Meeting Materials Archives</h2>
+    
+      <div class="content">
+      <div><div class="view view-meetings view-id-meetings view-display-id-block_past js-view-dom-id-9e05d0022383ab13358a061ad0a1f08036107e36768d1b0404cc349bd3531d55">
+  
+    
+      
+      <div class="view-content">
+        <h3>2026</h3>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026" data-once="document-links"><time datetime="2026-07-16T09:00:00-05:00" class="datetime">July 16</time>
+ - <time datetime="2026-07-17T18:00:00-05:00" class="datetime">17</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                                            <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-16-17-2026" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/board-meeting-april-30-may-1-2026" data-once="document-links"><time datetime="2026-04-30T09:00:00-05:00" class="datetime">April 30</time>
+ - <time datetime="2026-05-01T18:00:00-05:00" class="datetime">May 1</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-april-30-may-1-2026#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/documents/board-summary-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/documents/board-minutes-2026-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-april-30-may-1-2026" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-april-30-may-1-2026" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/board-meeting-february-12-13-2026-0" data-once="document-links"><time datetime="2026-02-12T09:00:00-06:00" class="datetime">February 12</time>
+ - <time datetime="2026-02-13T18:00:00-06:00" class="datetime">13</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-february-12-13-2026-0#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/2026-03/Board%20Meeting%20Summary%20February%202026%201.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/documents/board-minutes-2026-02-12-13.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-february-12-13-2026-0" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-february-12-13-2026-0" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+  <h3>2025</h3>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/board-meeting-december-4-5-2025" data-once="document-links"><time datetime="2025-12-04T09:00:00-06:00" class="datetime">December 4</time>
+ - <time datetime="2025-12-05T18:00:00-06:00" class="datetime">5</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-december-4-5-2025#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/documents/board-summary-2025-12.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/2026-02/board-minutes-dec-2025.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-december-4-5-2025" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-december-4-5-2025" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/september-18-19-2025" data-once="document-links"><time datetime="2025-09-18T09:00:00-05:00" class="datetime">September 18</time>
+ - <time datetime="2025-09-19T18:00:00-05:00" class="datetime">19</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-18-19-2025#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/documents/board-summary-2025-09.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/documents/board-minutes-2025-09.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-18-19-2025" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-18-19-2025" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/board-meeting-july-17-18-2025" data-once="document-links"><time datetime="2025-07-17T09:00:00-05:00" class="datetime">July 17</time>
+ - <time datetime="2025-07-18T18:00:00-05:00" class="datetime">18</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-17-18-2025#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/documents/board-summary-2025-06.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/documents/board-minutes-2025-07.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-17-18-2025" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/board-meeting-july-17-18-2025" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/june-3-2025" data-once="document-links"><time datetime="2025-06-03T09:00:00-05:00" class="datetime">June 3</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/june-3-2025#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/2025-06/Board%20Meeting%20Summary%20June%202025.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/documents/board-minutes-2025-06.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/june-3-2025" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/june-3-2025" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/april-10-11-2025" data-once="document-links"><time datetime="2025-04-10T08:00:00-05:00" class="datetime">April 10</time>
+ - <time datetime="2025-04-11T17:00:00-05:00" class="datetime">11</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/april-10-11-2025#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/2025-05/Board%20Meeting%20Summary%20April%202025_1.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/documents/board-minutes-2025-04.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/april-10-11-2025" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/april-10-11-2025" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/february-27-2025" data-once="document-links"><time datetime="2025-02-27T08:00:00-06:00" class="datetime">February 27</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-27-2025#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/2025-04/board-summary-feb-2025.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/2025-04/board-minutes-feb-2025.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-27-2025" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-27-2025" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+  <h3>2024</h3>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/december-5-2024" data-once="document-links"><time datetime="2024-12-05T08:00:00-06:00" class="datetime">December 5</time>
+ - <time datetime="2024-12-06T17:00:00-06:00" class="datetime">6</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-media-video-archive">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/december-5-2024#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-summary-dec-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/2025-06/trs-board-minutes-december-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/december-5-2024" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/december-5-2024" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/september-19-20-2024" data-once="document-links"><time datetime="2024-09-19T08:00:00-05:00" class="datetime">September 19</time>
+ - <time datetime="2024-09-20T17:00:00-05:00" class="datetime">20</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-19-20-2024#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-summary-sept-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-minutes-sep-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-19-20-2024" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-19-20-2024" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/july-18-2024" data-once="document-links"><time datetime="2024-07-18T08:00:00-05:00" class="datetime">July 18</time>
+ - <time datetime="2024-07-19T17:00:00-05:00" class="datetime">19</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/july-18-2024#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-summary-july-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-minutes-july-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/july-18-2024" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/july-18-2024" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/may-2-3-2024" data-once="document-links"><time datetime="2024-05-02T08:00:00-05:00" class="datetime">May 2</time>
+ - <time datetime="2024-05-03T17:00:00-05:00" class="datetime">3</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/may-2-3-2024#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-summary-may-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-minutes-may-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/may-2-3-2024" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/may-2-3-2024" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/february-15-16-2024" data-once="document-links"><time datetime="2024-02-15T08:00:00-06:00" class="datetime">February 15</time>
+ - <time datetime="2024-02-16T17:00:00-06:00" class="datetime">16</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-15-16-2024#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-Board-Meeting-Summary-Feb-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-minutes-feb-2024.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-15-16-2024" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-15-16-2024" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+  <h3>2023</h3>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/december-7-8-2023" data-once="document-links"><time datetime="2023-12-07T08:00:00-06:00" class="datetime">December 7</time>
+ - <time datetime="2023-12-08T17:00:00-06:00" class="datetime">8</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/december-7-8-2023#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-summary-meeting-dec-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-minutes-dec-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/december-7-8-2023" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/december-7-8-2023" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/september-14-15-2023" data-once="document-links"><time datetime="2023-09-14T08:00:00-05:00" class="datetime">September 14</time>
+ - <time datetime="2023-09-15T17:00:00-05:00" class="datetime">15</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-14-15-2023#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-summary-september-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/TRS-Documents-board-minutes-sept-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-14-15-2023" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-14-15-2023" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/july-13-14-2023" data-once="document-links"><time datetime="2023-07-13T08:00:00-05:00" class="datetime">July 13</time>
+ - <time datetime="2023-07-14T17:00:00-05:00" class="datetime">14</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/july-13-14-2023#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/board-summary-july-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/board-minutes-july-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/july-13-14-2023" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/july-13-14-2023" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/april-27-28-2023" data-once="document-links"><time datetime="2023-04-27T08:00:00-05:00" class="datetime">April 27</time>
+ - <time datetime="2023-04-28T17:00:00-05:00" class="datetime">28</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/april-27-28-2023#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/board-summary-april-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/board-minutes-april-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/april-27-28-2023" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/april-27-28-2023" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/february-16-17-2023" data-once="document-links"><time datetime="2023-02-16T08:00:00-06:00" class="datetime">February 16</time>
+ - <time datetime="2023-02-17T17:00:00-06:00" class="datetime">17</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-16-17-2023#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-summary">
+          <div class="field-content">
+                          <a href="/files/migrated/board-summary-february-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Summary</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/board-minutes-february-2023.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-16-17-2023" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-board-book">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/february-16-17-2023" data-once="document-links">Board Books</a>
+                      </div>
+        </li>
+            </ul>
+</div>
+
+  </div>
+  <h3>2022</h3>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/december-8-9-2022" data-once="document-links"><time datetime="2022-12-08T08:00:00-06:00" class="datetime">December 8</time>
+ - <time datetime="2022-12-09T17:00:00-06:00" class="datetime">9</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/december-8-9-2022#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                                  <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/board-minutes-december-2022.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/december-8-9-2022" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                      </ul>
+</div>
+
+  </div>
+    <div>
+    <div class="past-meeting">
+  <h4 class="meeting-date">
+          <span class="views-field views-field-field-provus-smartdate">
+        <span class="field-content"><a href="/about/trustees/board-meetings/september-15-16-2022" data-once="document-links"><time datetime="2022-09-15T08:00:00-05:00" class="datetime">September 15</time>
+ - <time datetime="2022-09-16T17:00:00-05:00" class="datetime">16</time>
+</a></span>
+      </span>
+      </h4>
+
+  <ul class="fields-group">
+        
+                  
+    
+                            <li class="views-field views-field-field-provus-legacy-recordings">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-15-16-2022#recordings" data-once="document-links">Recordings</a>
+                      </div>
+        </li>
+                                  <li class="views-field views-field-field-provus-minutes-files">
+          <div class="field-content">
+                          <a href="/files/migrated/board-minutes-sept-2022.pdf" data-once="document-links" target="_blank" rel="noopener noreferrer">Minutes</a>
+                      </div>
+        </li>
+                        <li class="views-field views-field-field-provus-agenda-files">
+          <div class="field-content">
+                          <a href="/about/trustees/board-meetings/september-15-16-2022" data-once="document-links">Agenda</a>
+                      </div>
+        </li>
+                      </ul>
+</div>
+
+  </div>
+
+    </div>
+  
+          </div>
+</div>
+
+    </div>
+  </div>

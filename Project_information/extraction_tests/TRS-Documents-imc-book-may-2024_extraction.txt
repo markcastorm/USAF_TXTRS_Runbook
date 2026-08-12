@@ -1,0 +1,240 @@
+PDF: D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\TRS-Documents-imc-book-may-2024.pdf
+================================================================================
+Pages: 178
+Table found on page 17 (0-idx: 16)
+As-of date: None
+
+--- RAW PAGE TEXT (first 3000 chars) ---
+5
+Investment advice and consulting services provided by Aon Investments USA Inc.
+3. Asset Allocation Detail
+Long 
+Term
+Policy 
+Ranges
+Long 
+Term
+Policy 
+Target
+Relative to
+Interim
+Policy   
+Target
+Interim
+Policy
+Target 
+Market Value $ in millions)
+as of 12/31/2023
+(%)
+($)
+93-115%
+104.0%
++1.0%
+104.0%
+105.0%
+--
+Investment Exposure
+13-23%
+18.0
+-0.3%
+16.3%
+16.0%
+$30,785
+Total U.S.A.
+8-18%
+13.0
+-0.1%
+11.8%
+11.7%
+$22,588
+Non-U.S. Developed
+4-14%
+9.0
++0.3%
+8.1%
+8.4%
+$16,292
+Emerging Markets
+9-19%
+14.0
+-1.1%
+18.0%
+16.9%
+$32,523
+Private Equity
+47-61%
+54.0
+-1.2%
+54.2%
+53.0%
+$102,187
+Global Equity
+0-21%
+16.0
+-0.8%
+14.5%
+13.7%
+$26,489
+Government Bonds
+0-10%
+5.0
++0.8%
+4.5%
+5.3%
+$10,162
+Stable Value Hedge Funds
+0-20%
+0.0
++3.4%
+0.0%
+3.4%
+$6,471
+Absolute Return
+14-28%
+21.0
++3.4%
+18.9%
+22.3%
+$43,122
+Stable Value
+10-20%
+15.0
+-1.1%
+16.5%
+15.4%
+$29,668
+Real Estate
+1-11%
+6.0
+-0.1%
+7.1%
+7.0%
+$13,533
+Energy, Natural Resource and Inf.
+0-5%
+0.0
++0.3%
+0.0%
+0.3%
+$669
+Commodities
+14-28%
+21.0
+-0.9%
+23.6%
+22.7%
+$43,870
+Real Return
+0-13%
+8.0
+-0.2%
+7.2%
+7.0%
+$13,508
+Risk Parity
+0-13%
+8.0
+-0.2%
+7.2%
+7.0%
+$13,508
+Risk Parity
+0-7%
+2.0
++0.3%
+2.0%
+2.3%
+$4,531
+Cash
+--
+-6.0
+-1.4%
+-6.0%
+-7.4%
+-$14,265
+Asset Allocation Leverage
+--
+-4.0
+-1.0%
+-4.0%
+-5.0%
+-$9,734
+Net Asset Allocation
+--
+100.0%
+---
+100.0%
+$192,953
+Total Fund
+Note: Asset allocation information shown above is based upon MOPAR reporting. The excess returns shown above may not be a perfect difference between the actual and benchmark returns due entirely to rounding.
+
+
+fitz tables: 21 rows extracted
+
+--- RAW TABLE ROWS ---
+  Row   0: ['', 'Market Value $ in millions)\nas of 12/31/2023', '', 'Interim\nPolicy\nTarget', 'Relative to\nInterim\nPolicy\nTarget', 'Long\nTerm\nPolicy\nTarget', 'Long\nTerm\nPolicy\nRanges']
+  Row   1: ['', '($)', '(%)', '', '', '', '']
+  Row   2: ['Investment Exposure', '--', '105.0%', '104.0%', '+1.0%', '104.0%', '93-115%']
+  Row   3: ['Total U.S.A.', '$30,785', '16.0%', '16.3%', '-0.3%', '18.0', '13-23%']
+  Row   4: ['Non-U.S. Developed', '$22,588', '11.7%', '11.8%', '-0.1%', '13.0', '8-18%']
+  Row   5: ['Emerging Markets', '$16,292', '8.4%', '8.1%', '+0.3%', '9.0', '4-14%']
+  Row   6: ['Private Equity', '$32,523', '16.9%', '18.0%', '-1.1%', '14.0', '9-19%']
+  Row   7: ['Global Equity', '$102,187', '53.0%', '54.2%', '-1.2%', '54.0', '47-61%']
+  Row   8: ['Government Bonds', '$26,489', '13.7%', '14.5%', '-0.8%', '16.0', '0-21%']
+  Row   9: ['Stable Value Hedge Funds', '$10,162', '5.3%', '4.5%', '+0.8%\n+3.4%', '5.0', '0-10%']
+  Row  10: ['Absolute Return', '$6,471', '3.4%', '0.0%', '', '0.0', '0-20%']
+  Row  11: ['Stable Value', '$43,122', '22.3%', '18.9%', '+3.4%', '21.0', '14-28%']
+  Row  12: ['Real Estate', '$29,668', '15.4%', '16.5%', '-1.1%', '15.0', '10-20%']
+  Row  13: ['Energy, Natural Resource and Inf.', '$13,533', '7.0%', '7.1%', '-0.1%', '6.0', '1-11%']
+  Row  14: ['Commodities', '$669', '0.3%', '0.0%', '+0.3%', '0.0', '0-5%']
+  Row  15: ['Real Return', '$43,870', '22.7%', '23.6%', '-0.9%', '21.0', '14-28%']
+  Row  16: ['Risk Parity', '$13,508', '7.0%', '7.2%', '-0.2%', '8.0', '0-13%']
+  Row  17: ['Risk Parity', '$13,508', '7.0%', '7.2%', '-0.2%', '8.0', '0-13%']
+  Row  18: ['Cash\nAsset Allocation Leverage', '$4,531\n-$14,265', '2.3%\n-7.4%', '2.0%\n-6.0%', '+0.3%\n-1.4%', '2.0\n-6.0', '0-7%\n--']
+  Row  19: ['Net Asset Allocation', '-$9,734', '-5.0%', '-4.0%', '-1.0%', '-4.0', '--']
+  Row  20: ['Total Fund', '$192,953', '100.0%', '', '---', '100.0%', '--']
+
+--- ROW MAPPING ---
+  TOTALEXPOSURE                  level=None, actual%=105.0, interim_tgt%=104.0  | raw=[105.0, 104.0, 1.0, 104.0]
+  UNMAPPED: 'Total U.S.A.' → 'total u.s.a.'
+  DEVELOPEDEQUITIES              level=22588.0, actual%=11.7, interim_tgt%=11.8  | raw=[22588.0, 11.7, 11.8, -0.1, 13.0]
+  EMEQUITIES                     level=16292.0, actual%=8.4, interim_tgt%=8.1  | raw=[16292.0, 8.4, 8.1, 0.3, 9.0]
+  PRIVATEEQUITY                  level=32523.0, actual%=16.9, interim_tgt%=18.0  | raw=[32523.0, 16.9, 18.0, -1.1, 14.0]
+  EQUITIES                       level=102187.0, actual%=53.0, interim_tgt%=54.2  | raw=[102187.0, 53.0, 54.2, -1.2, 54.0]
+  UNMAPPED: 'Government Bonds' → 'government bonds'
+  HEDGEFUNDS                     level=10162.0, actual%=5.3, interim_tgt%=4.5  | raw=[10162.0, 5.3, 4.5, 5.0]
+  ABSOLUTERETURN                 level=6471.0, actual%=3.4, interim_tgt%=0.0  | raw=[6471.0, 3.4, 0.0, 0.0]
+  STABLEVALUE                    level=43122.0, actual%=22.3, interim_tgt%=18.9  | raw=[43122.0, 22.3, 18.9, 3.4, 21.0]
+  REALESTATE                     level=29668.0, actual%=15.4, interim_tgt%=16.5  | raw=[29668.0, 15.4, 16.5, -1.1, 15.0]
+  NATURALRESOURCES               level=13533.0, actual%=7.0, interim_tgt%=7.1  | raw=[13533.0, 7.0, 7.1, -0.1, 6.0]
+  COMMODITIES                    level=669.0, actual%=0.3, interim_tgt%=0.0  | raw=[669.0, 0.3, 0.0, 0.3, 0.0]
+  REALRETURN                     level=43870.0, actual%=22.7, interim_tgt%=23.6  | raw=[43870.0, 22.7, 23.6, -0.9, 21.0]
+  RISKPARITY                     level=13508.0, actual%=7.0, interim_tgt%=7.2  | raw=[13508.0, 7.0, 7.2, -0.2, 8.0]
+  RISKPARITYSTRATEGIES           level=13508.0, actual%=7.0, interim_tgt%=7.2  | raw=[13508.0, 7.0, 7.2, -0.2, 8.0]
+  UNMAPPED: 'Cash
+Asset Allocation Leverage' → 'cash asset allocation leverage'
+  NETASSETALLOCATION             level=-9734.0, actual%=-5.0, interim_tgt%=-4.0  | raw=[-9734.0, -5.0, -4.0, -1.0, -4.0]
+  TOTAL                          level=192953.0, actual%=100.0, interim_tgt%=100.0  | raw=[192953.0, 100.0, 100.0]
+
+--- FINAL MAPPED DATA ---
+As-of date: None
+  TOTALEXPOSURE                   level=None          actual%=105.0     interim_tgt%=104.0
+  EQUITIES                        level=102187.0      actual%=53.0      interim_tgt%=54.2
+  DOMESTICEQUITIES                level=None          actual%=None      interim_tgt%=None
+  DEVELOPEDEQUITIES               level=22588.0       actual%=11.7      interim_tgt%=11.8
+  EMEQUITIES                      level=16292.0       actual%=8.4       interim_tgt%=8.1
+  PRIVATEEQUITY                   level=32523.0       actual%=16.9      interim_tgt%=18.0
+  STABLEVALUE                     level=43122.0       actual%=22.3      interim_tgt%=18.9
+  GOVERNMENTBONDS                 level=None          actual%=None      interim_tgt%=None
+  HEDGEFUNDS                      level=10162.0       actual%=5.3       interim_tgt%=4.5
+  ABSOLUTERETURN                  level=6471.0        actual%=3.4       interim_tgt%=0.0
+  REALRETURN                      level=43870.0       actual%=22.7      interim_tgt%=23.6
+  REALESTATE                      level=29668.0       actual%=15.4      interim_tgt%=16.5
+  NATURALRESOURCES                level=13533.0       actual%=7.0       interim_tgt%=7.1
+  COMMODITIES                     level=669.0         actual%=0.3       interim_tgt%=0.0
+  RISKPARITY                      level=13508.0       actual%=7.0       interim_tgt%=7.2
+  RISKPARITYSTRATEGIES            level=13508.0       actual%=7.0       interim_tgt%=7.2
+  NETASSETALLOCATION              level=-9734.0       actual%=-5.0      interim_tgt%=-4.0
+  CASH                            level=None          actual%=None      interim_tgt%=None
+  LEVERAGE                        level=None          actual%=None      interim_tgt%=None
+  TOTAL                           level=192953.0      actual%=100.0     interim_tgt%=100.0

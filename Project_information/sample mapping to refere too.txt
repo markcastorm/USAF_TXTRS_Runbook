@@ -1,0 +1,99 @@
+
+i think you can see where we are wron take a step back lets start small with the extractor  lets look at the latest data the july data(D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\imc-book-july-2026.pdf) yo can see the table we need is on page 20 (D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\Screenshot 2026-08-04 094620.png)and based on the runbook you can see what we need  the subheaders from the sumple output will guide you (
+    here is a sample mapping 
+
+
+
+
+
+
+
+
+
+
+
+Balance($M)
+
+TXTRS, Domestic Equities, Level, None  = all countries
+TXTRS, Developed Equities, Level, None = Non-U.S. Developed
+TXTRS, EM Equities, Level, None = Emerging Markets
+TXTRS, Private Equity, Level, None = Private Equity
+TXTRS, Equities, Level, Specified =Global Equity
+TXTRS, Government Bonds, Level, None = Government Bonds - Nominal
+TXTRS, Hedge Funds, Level, None =  Stable Value Hedge Funds
+TXTRS, Absolute Return, Level, None=Absolute Return= Stable Value
+TXTRS, Real Estate, Level, None=Real Estate=ENRI
+TXTRS, Commodities, Level, Specified=Commodities
+TXTRS, Real Return, Level, Specified=Real Return
+TXTRS, Risk Parity, Level, None =Risk Parity
+TXTRS, Risk Parity Strategies, Level, None=Risk Parity
+TXTRS, Cash, Level, None =Cash Equivalents
+TXTRS, Leverage, Level, None=Asset Allocation Leverage
+TXTRS, Net Asset Allocation, Level, None=Net Asset Allocation
+TXTRS, Total, Level, None=Total Fund
+
+(Current Allocation)
+
+TXTRS, Total Exposure, Actual Allocation, None=Investment Exposure
+TXTRS, Domestic Equities, Actual Allocation, None=All Country
+TXTRS, Developed Equities, Actual Allocation, None=Non-U.S. Developed
+TXTRS, EM Equities, Actual Allocation, None=Emerging Markets
+TXTRS, Private- Equity, Actual Allocation, None=Private Equity
+TXTRS, Equities, Actual Allocation, Specified=Global Equity
+TXTRS, Government Bonds, Actual Allocation, None = Government Bonds - Nominal
+TXTRS, Hedge Funds, Actual Allocation, None = Stable Value Hedge Funds
+TXTRS, Absolute Return, Actual Allocation, None = Absolute Return
+TXTRS, Stable Value, Actual Allocation, None = Stable Value
+TXTRS, Real Estate, Actual Allocation, None = Real Estate
+TXTRS, Natural Resources, Actual Allocation, None=ENRI
+TXTRS, Commodities, Actual Allocation, Specified=Commodities
+TXTRS, Real Return, Actual Allocation, Specified=Real Estate
+TXTRS, Risk Parity, Actual Allocation, None= Risk Parity
+TXTRS, Risk Parity Strategies, Actual Allocation, None = Risk Parity
+TXTRS, Cash, Actual Allocation, None=Cash Equivalents
+TXTRS, Leverage, Actual Allocation, None = Asset Allocation Leverage
+TXTRS, Net Asset Allocation, Actual Allocation, None = Net Asset Allocation
+TXTRS, Total, Actual Allocation, None = Total Fund
+
+Interim Policy Target (%)
+
+TXTRS, Total Exposure, Target Allocation, None = Investment Exposure
+TXTRS, Domestic Equities, Target Allocation, None =  All Country
+TXTRS, Developed Equities, Target Allocation, None = Non-U.S. Developed
+TXTRS, EM Equities, Target Allocation, None = Emerging Markets
+TXTRS, Private Equity, Target Allocation, None = Private Equity
+TXTRS, Equities, Target Allocation, Specified = Global Equity
+TXTRS, Government Bonds, Target Allocation, None = Government Bonds - Nominal
+TXTRS, Hedge Funds, Target Allocation, None = Stable Value Hedge Funds
+TXTRS, Absolute Return, Target Allocation, None = Absolute Return
+TXTRS, Stable Value, Target Allocation, None = Stable Value
+TXTRS, Real Estate, Target Allocation, None = Real Estate
+TXTRS, Natural Resources, Target Allocation, None = ENRI
+TXTRS, Commodities, Target Allocation, Specified = Commodities
+TXTRS, Real Return, Target Allocation, Specified = Real Return
+TXTRS, Risk Parity, Target Allocation, None = Risk Parity
+TXTRS, Risk Parity Strategies, Target Allocation, None = Risk Parity
+TXTRS, Cash, Target Allocation, None = Cash Equivalents
+TXTRS, Leverage, Target Allocation, None = Asset Allocation Leverage
+TXTRS, Net Asset Allocation, Target Allocation, None = Net Asset Allocation
+TXTRS, Total, Target Allocation, None = Total Fund
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

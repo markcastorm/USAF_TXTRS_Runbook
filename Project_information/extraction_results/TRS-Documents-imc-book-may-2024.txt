@@ -1,0 +1,32 @@
+PDF: D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\TRS-Documents-imc-book-may-2024.pdf
+================================================================================
+Quarter:    2023-Q4
+As-of date: 12/31/2023
+Keys found: 20 / 20
+
+KEY                              LEVEL   ACTUAL%  INTERIM%
+------------------------------------------------------------
+TOTALEXPOSURE                       --     105.0     104.0
+DOMESTICEQUITIES                30,785      16.0      16.3
+DEVELOPEDEQUITIES               22,588      11.7      11.8
+EMEQUITIES                      16,292       8.4       8.1
+PRIVATEEQUITY                   32,523      16.9      18.0
+EQUITIES                       102,187      53.0      54.2
+GOVERNMENTBONDS                 26,489      13.7      14.5
+HEDGEFUNDS                      10,162       5.3       4.5
+ABSOLUTERETURN                   6,471       3.4       0.0
+STABLEVALUE                     43,122      22.3      18.9
+REALESTATE                      29,668      15.4      16.5
+NATURALRESOURCES                13,533       7.0       7.1
+COMMODITIES                        669       0.3       0.0
+REALRETURN                      43,870      22.7      23.6
+RISKPARITY                      13,508       7.0       7.2
+RISKPARITYSTRATEGIES            13,508       7.0       7.2
+CASH                             4,531       2.3       2.0
+LEVERAGE                       -14,265      -7.4      -6.0
+NETASSETALLOCATION              -9,734      -5.0      -4.0
+TOTAL                          192,953     100.0     100.0
+
+--- Spot-check vs. known values ---
+  EQUITIES.actual_alloc: OK
+  EQUITIES.interim_target: OK

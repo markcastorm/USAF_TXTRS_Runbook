@@ -1,0 +1,565 @@
+PDF: D:\Projects\SIMBA-RUNBOOKS\USAF_TXTRS_Runbook\Project_information\sample pdfs\board-book-imc-2025-12.pdf
+================================================================================
+Pages: 66
+Table found on page 17 (0-idx: 16)
+As-of date: September 30, 2025
+
+--- RAW PAGE TEXT (first 3000 chars) ---
+Teacher Retirement System of Texas 
+Asset Allocation Compliance | As of September 30, 2025 
+ 
+Allocation vs. Targets 
+ 
+ 
+ 
+  
+  
+ 
+ 
+ 
+Relative to 
+ 
+ 
+ 
+Relative to 
+ 
+ 
+ 
+ 
+  
+  
+ 
+Current 
+Interim Policy 
+Interim 
+Long Term 
+-
+ 
+Long Term 
+-
+ 
+ 
+ 
+  
+  
+Balance 
+Allocation 
+Target 
+Policy Target 
+Policy Target 
+Policy Target 
+Policy Range 
+Within IPS 
+  
+  
+($M) 
+(%) 
+(%) 
+(%) 
+(%) 
+(%) 
+(%) 
+Range? 
+ 
+Investment Exposure 
+  
+  
+ 
+104.7 
+ 
+104.0 
+ 
+0.7 
+ 
+104.0 
+ 
+0.7 
+ 
+93 - 115  
+  
+  
+ 
+Global Equity 
+  
+ 
+135,398 
+ 
+59.0 
+ 
+58.8 
+ 
+0.3 
+ 
+57.0 
+                  
+2.0 
+  
+50 - 64  
+  
+ 
+    
+ 
+All Country 
+ 
+86,310 
+ 
+37.6 
+ 
+37.7 
+ 
+-0.1 
+ 
+39.0 
+ 
+-1.4 
+  
+ 
+29.0 - 44.0 
+ 
+Yes 
+    USA  
+ 
+      
+ 
+0.1 
+ 
+0.0 
+ 
+0.0 
+ 
+0.0 
+ 
+0.0 
+ 
+0.0 
+  
+ 
+-5.0 - 5.0 
+ 
+Yes 
+ 
+    
+ 
+Non-US Developed  
+ 
+12,415 
+ 
+5.4 
+ 
+4.8 
+ 
+0.6 
+ 
+5.0 
+ 
+0.4 
+  
+ 
+0.0 - 10.0 
+ 
+Yes 
+ 
+    
+ 
+Emerging Markets 
+ 
+2,300 
+ 
+1.0 
+ 
+1.0 
+ 
+0.0 
+ 
+1.0 
+ 
+0.0 
+  
+ 
+-4.0 - 6.0 
+ 
+Yes 
+ 
+    
+ 
+Private Equity 
+ 
+34,373 
+ 
+15.0 
+ 
+15.2 
+ 
+-0.3 
+ 
+12.0 
+ 
+3.0 
+  
+ 
+7.0 - 19.0 
+ 
+Yes 
+  
+ 
+Stable Value 
+  
+ 
+47,197 
+ 
+20.6 
+ 
+20.3 
+ 
+0.3 
+ 
+21.0 
+ 
+-0.4 
+ 
+ 
+14 - 28 
+  
+ 
+    
+ 
+ 
+Government Bonds - Nominal 
+ 
+20,291 
+ 
+8.8 
+ 
+9.7 
+ 
+-0.8 
+ 
+10.0 
+ 
+-1.2 
+  
+ 
+0.0 - 15.0 
+ 
+Yes 
+ 
+    
+ 
+ 
+Government Bonds - Real 
+ 
+7,078 
+ 
+3.1 
+ 
+5.8 
+ 
+-2.7 
+ 
+6.0 
+ 
+-2.9 
+  
+ 
+0.0 - 11.0 
+ 
+Yes 
+ 
+    
+ 
+Stable Value Hedge Funds 
+ 
+11,211 
+ 
+4.9 
+ 
+4.8 
+ 
+0.1 
+ 
+5.0 
+ 
+-0.1 
+  
+ 
+0.0 - 10.0 
+ 
+Yes 
+ 
+    
+ 
+Absolute Return 
+ 
+8,616 
+ 
+3.8 
+ 
+0.0 
+ 
+3.8 
+ 
+0.0 
+ 
+3.8 
+  
+0.0 -
+ 
+10.0 
+ 
+Yes 
+  
+ 
+Real Return 
+  
+ 
+46,249 
+ 
+20.2 
+ 
+20.1 
+ 
+0.1 
+ 
+21.0 
+ 
+-0.8 
+ 
+14 - 28  
+  
+ 
+    
+ 
+Real Estate 
+ 
+30,407 
+ 
+13.3 
+ 
+13.6 
+ 
+-0.3 
+ 
+15.0 
+ 
+-1.7 
+  
+ 
+10.0 - 20.0 
+ 
+Yes 
+ 
+    
+ 
+ENRI 
+ 
+15,429 
+ 
+6.7 
+ 
+6.5 
+ 
+0.2 
+ 
+6.0 
+ 
+0.7 
+  
+ 
+1.0 - 11.0 
+ 
+Yes 
+ 
+    
+ 
+Commodities 
+ 
+413 
+ 
+0.2 
+ 
+0.0 
+ 
+0.2 
+ 
+0.0 
+ 
+0.2 
+  
+ 
+0.0 - 5.0 
+ 
+Yes 
+  
+ 
+Risk Parity 
+  
+ 
+11,257 
+ 
+4.9 
+ 
+4.8 
+ 
+0.1 
+ 
+5.0 
+ 
+-0.1 
+ 
+ 
+0 - 10 
+  
+ 
+    
+ 
+Risk Parity 
+ 
+11,257 
+ 
+4.9 
+ 
+4.8 
+ 
+0.1 
+ 
+5.0 
+ 
+-0.1 
+  
+ 
+0.0 - 10.0 
+ 
+Yes 
+ 
+Net Asset Allocation 
+  
+ 
+-10,749 
+ 
+-4.7 
+ 
+-4.0 
+ 
+-0.7 
+ 
+-4.0 
+ 
+-0.7 
+--
+ 
+  
+ 
+    
+ 
+Cash 
+ 
+ 
+4,722 
+ 
+2.1 
+ 
+2.0 
+ 
+0.1 
+ 
+2.0 
+ 
+0.1 
+  
+ 
+0.0 - 7.0 
+ 
+Yes 
+ 
+    
+ 
+Asset Allocation Leverage 
+ 
+-15,471 
+ 
+-6.7 
+ 
+-6.0 
+ 
+-0.7 
+ 
+-6.0 
+ 
+-0.7 
+ 
+--
+ 
+Yes 
+ 
+Total Fund 
+  
+ 
+229,352 
+ 
+100.0 
+ 
+100.0 
+ 
+0.0 
+ 
+100.0 
+ 
+0.0 
+ 
+--
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MEKETA 
+MEKETA.COM 
+Page 5 of 25 
+
+
+fitz tables: 8 rows extracted
+
+--- RAW TABLE ROWS ---
+  Row   0: ['', 'Allocation vs. Targets', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+  Row   1: ['', '', '', '', '', '', 'Balance\n($M)', '', '', 'Current\nAllocation\n(%)', '', '', 'Interim Policy\nTarget\n(%)', '', '', 'Relative to\nInterim\nPolicy Target\n(%)', '', '', 'Long -Term\nPolicy Target\n(%)', '', '', 'Relative to\nLong -Term\nPolicy Target\n(%)', '', '', 'Policy Range\n(%)', '', '', 'Within IPS\nRange?', '', '']
+  Row   2: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', 'Relative to', '', '', '', '', '', 'Relative to', '', '', '', '', '', '', '']
+  Row   3: ['', '', '', '', '', '', '', '', '', '', 'Current', '', '', 'Interim Policy', '', '', 'Interim', '', '', 'Long -Term', '', '', 'Long -Term', '', '', '', '', '', '', '']
+  Row   4: ['', '', '', '', '', '', '', 'Balance', '', '', 'Allocation', '', '', 'Target', '', '', 'Policy Target', '', '', 'Policy Target', '', '', 'Policy Target', '', '', 'Policy Range', '', '', 'Within IPS', '']
+  Row   5: ['', '', '', '', '', '', '', '($M)', '', '', '(%)', '', '', '(%)', '', '', '(%)', '', '', '(%)', '', '', '(%)', '', '', '(%)', '', '', 'Range?', '']
+  Row   6: ['', 'Investment Exposure', '', '', '', '', '', '', '', '', '104.7', '', '', '104.0', '', '', '0.7', '', '', '104.0', '', '', '0.7', '', '', '93 - 1 15', '', '', '', '']
+  Row   7: ['', 'Global Equity', '', '', '', '', '', '135,398', '', '', '59.0', '', '', '58.8', '', '', '0.3', '', '', '57.0', '', '', '2.0', '', '', '5 0 - 64', '', '', '', '']
+
+--- ROW MAPPING ---
+
+--- FINAL MAPPED DATA ---
+As-of date: September 30, 2025
+  TOTALEXPOSURE                   level=None          actual%=None      interim_tgt%=None
+  EQUITIES                        level=None          actual%=None      interim_tgt%=None
+  DOMESTICEQUITIES                level=None          actual%=None      interim_tgt%=None
+  DEVELOPEDEQUITIES               level=None          actual%=None      interim_tgt%=None
+  EMEQUITIES                      level=None          actual%=None      interim_tgt%=None
+  PRIVATEEQUITY                   level=None          actual%=None      interim_tgt%=None
+  STABLEVALUE                     level=None          actual%=None      interim_tgt%=None
+  GOVERNMENTBONDS                 level=None          actual%=None      interim_tgt%=None
+  HEDGEFUNDS                      level=None          actual%=None      interim_tgt%=None
+  ABSOLUTERETURN                  level=None          actual%=None      interim_tgt%=None
+  REALRETURN                      level=None          actual%=None      interim_tgt%=None
+  REALESTATE                      level=None          actual%=None      interim_tgt%=None
+  NATURALRESOURCES                level=None          actual%=None      interim_tgt%=None
+  COMMODITIES                     level=None          actual%=None      interim_tgt%=None
+  RISKPARITY                      level=None          actual%=None      interim_tgt%=None
+  RISKPARITYSTRATEGIES            level=None          actual%=None      interim_tgt%=None
+  NETASSETALLOCATION              level=None          actual%=None      interim_tgt%=None
+  CASH                            level=None          actual%=None      interim_tgt%=None
+  LEVERAGE                        level=None          actual%=None      interim_tgt%=None
+  TOTAL                           level=None          actual%=None      interim_tgt%=None

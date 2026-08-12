@@ -1,0 +1,130 @@
+[
+  {
+    "pdf": "TRS-Documents-imc-book-may-2024.pdf",
+    "as_of": null,
+    "keys_found": [
+      "TOTALEXPOSURE",
+      "DEVELOPEDEQUITIES",
+      "EMEQUITIES",
+      "PRIVATEEQUITY",
+      "EQUITIES",
+      "HEDGEFUNDS",
+      "ABSOLUTERETURN",
+      "STABLEVALUE",
+      "REALESTATE",
+      "NATURALRESOURCES",
+      "COMMODITIES",
+      "REALRETURN",
+      "RISKPARITY",
+      "RISKPARITYSTRATEGIES",
+      "NETASSETALLOCATION",
+      "TOTAL"
+    ]
+  },
+  {
+    "pdf": "TRS-Documents-imc-book-sept-2024.pdf",
+    "as_of": null,
+    "keys_found": [
+      "TOTALEXPOSURE",
+      "DEVELOPEDEQUITIES",
+      "EMEQUITIES",
+      "PRIVATEEQUITY",
+      "EQUITIES",
+      "HEDGEFUNDS",
+      "ABSOLUTERETURN",
+      "STABLEVALUE",
+      "REALESTATE",
+      "NATURALRESOURCES",
+      "COMMODITIES",
+      "REALRETURN",
+      "RISKPARITY",
+      "RISKPARITYSTRATEGIES",
+      "NETASSETALLOCATION",
+      "TOTAL"
+    ]
+  },
+  {
+    "pdf": "board-book-imc-2025-07.pdf",
+    "as_of": null,
+    "keys_found": [
+      "TOTALEXPOSURE",
+      "DOMESTICEQUITIES",
+      "DEVELOPEDEQUITIES",
+      "EMEQUITIES",
+      "PRIVATEEQUITY",
+      "EQUITIES",
+      "GOVERNMENTBONDS",
+      "HEDGEFUNDS",
+      "ABSOLUTERETURN",
+      "STABLEVALUE",
+      "REALESTATE",
+      "NATURALRESOURCES",
+      "COMMODITIES",
+      "REALRETURN",
+      "RISKPARITY",
+      "RISKPARITYSTRATEGIES",
+      "NETASSETALLOCATION",
+      "TOTAL"
+    ]
+  },
+  {
+    "pdf": "board-book-imc-2025-12.pdf",
+    "as_of": "September 30, 2025",
+    "keys_found": []
+  },
+  {
+    "pdf": "board-book-imd-2025-04.pdf",
+    "as_of": null,
+    "keys_found": [
+      "TOTALEXPOSURE",
+      "DOMESTICEQUITIES",
+      "EQUITIES",
+      "GOVERNMENTBONDS",
+      "STABLEVALUE",
+      "REALESTATE",
+      "REALRETURN",
+      "RISKPARITY",
+      "RISKPARITYSTRATEGIES",
+      "NETASSETALLOCATION",
+      "TOTAL"
+    ]
+  },
+  {
+    "pdf": "board-book-imd-2025-09.pdf",
+    "as_of": null,
+    "keys_found": [
+      "TOTALEXPOSURE",
+      "DOMESTICEQUITIES",
+      "DEVELOPEDEQUITIES",
+      "EMEQUITIES",
+      "PRIVATEEQUITY",
+      "EQUITIES",
+      "GOVERNMENTBONDS",
+      "HEDGEFUNDS",
+      "ABSOLUTERETURN",
+      "STABLEVALUE",
+      "REALESTATE",
+      "NATURALRESOURCES",
+      "COMMODITIES",
+      "REALRETURN",
+      "RISKPARITY",
+      "RISKPARITYSTRATEGIES",
+      "NETASSETALLOCATION",
+      "TOTAL"
+    ]
+  },
+  {
+    "pdf": "board-book-imd-2026-04.pdf",
+    "as_of": "December 31, 2025",
+    "keys_found": [
+      "TOTALEXPOSURE"
+    ]
+  },
+  {
+    "pdf": "imc-book-july-2026.pdf",
+    "as_of": "March 31, 2026",
+    "keys_found": [
+      "TOTALEXPOSURE"
+    ]
+  }
+]
