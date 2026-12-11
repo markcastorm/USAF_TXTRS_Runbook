@@ -122,6 +122,15 @@ def _meeting_matches_filter(href, title, target_year, target_quarter):
     return True
 
 
+def _is_valid_pdf(path):
+    """Return True if file starts with the PDF magic bytes %PDF."""
+    try:
+        with open(path, 'rb') as fh:
+            return fh.read(4) == b'%PDF'
+    except Exception:
+        return False
+
+
 def _download_via_requests(url, dest_path, cookies=None):
     """Download url → dest_path via requests. Returns True on success."""
     try:
@@ -146,11 +155,128 @@ def _download_via_requests(url, dest_path, cookies=None):
         if size < 50_000:
             logger.warning(f'Downloaded file is suspiciously small: {size} bytes')
             return False
+        if not _is_valid_pdf(dest_path):
+            logger.warning(f'Downloaded content is not a valid PDF (no %PDF header)')
+            os.remove(dest_path)
+            return False
         logger.info(f'Downloaded {size:,} bytes → {dest_path}')
         return True
     except Exception as exc:
         logger.warning(f'requests download failed: {exc}')
         return False
+
+
+def _try_download_pdf(context, page, original_href, full_url, filename, dest_path, meeting_url):
+    """
+    Download a PDF using up to four methods, falling through on each failure.
+
+    TRS board-book links use target="_blank" — Chrome opens them in its inline
+    PDF viewer (not a download dialog), so page.expect_download() never fires
+    for a raw link.click().  Four methods are tried in order:
+
+    1. JS-forced download: inject <a download> → click it.
+       The `download` attribute on a same-origin <a> bypasses the inline viewer
+       and forces a real browser download, which page.expect_download() captures.
+
+    2. context.expect_page(): let the real link open a new tab, capture its URL,
+       close the tab, then fetch the PDF URL with context.request.get() + Referer.
+
+    3. context.request.get() with Referer header: direct Playwright fetch.
+       Passing Referer satisfies CDN checks that rejected bare API requests.
+
+    4. requests with browser cookies: last-resort plain HTTP download.
+
+    Returns True on success, False if all methods fail.
+    """
+    # ── Method 1: JS-forced download via injected <a download> ────────────────
+    # Same-origin PDFs: the `download` attribute overrides target="_blank" and
+    # Chrome's inline PDF viewer, triggering a real download event.
+    try:
+        safe_href = original_href.replace("'", "\\'")
+        safe_name = filename.replace("'", "\\'")
+        with page.expect_download(timeout=120_000) as dl_info:
+            page.evaluate(f"""
+                (() => {{
+                    const a = document.createElement('a');
+                    a.href = '{safe_href}';
+                    a.download = '{safe_name}';
+                    a.style.display = 'none';
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                }})()
+            """)
+        dl_obj = dl_info.value
+        dl_obj.save_as(dest_path)
+        size = os.path.getsize(dest_path)
+        if size >= 50_000 and _is_valid_pdf(dest_path):
+            logger.info(f'Downloaded {size:,} bytes → {dest_path} (js-download)')
+            return True
+        reason = f'too small ({size} B)' if size < 50_000 else 'not a valid PDF'
+        logger.warning(f'JS download {reason}; trying new-tab approach')
+        if os.path.exists(dest_path):
+            os.remove(dest_path)
+    except Exception as exc:
+        logger.warning(f'JS download failed ({exc}); trying new-tab approach')
+
+    # ── Method 2: Click link → capture new tab → fetch URL with Referer ───────
+    # For servers that do Referer/origin checks, using the actual browser-opened
+    # tab URL is more reliable than constructing the URL manually.
+    try:
+        link_el = page.locator(f'a[href="{original_href}"]').first
+        link_el.scroll_into_view_if_needed(timeout=15_000)
+        link_el.wait_for(state='visible', timeout=15_000)
+        with context.expect_page(timeout=30_000) as new_page_info:
+            link_el.click(timeout=15_000)
+        new_tab = new_page_info.value
+        try:
+            new_tab.wait_for_load_state('domcontentloaded', timeout=30_000)
+        except Exception:
+            pass
+        pdf_url = new_tab.url
+        logger.info(f'New tab opened: {pdf_url}')
+        new_tab.close()
+
+        resp = context.request.get(
+            pdf_url,
+            headers={'Referer': meeting_url, 'Accept': 'application/pdf,*/*'},
+            timeout=120_000,
+        )
+        if resp.ok:
+            body = resp.body()
+            if len(body) >= 50_000 and body[:4] == b'%PDF':
+                with open(dest_path, 'wb') as fh:
+                    fh.write(body)
+                logger.info(f'Downloaded {len(body):,} bytes → {dest_path} (new-tab+api)')
+                return True
+            reason = f'too small ({len(body)} B)' if len(body) < 50_000 else 'not a valid PDF'
+            logger.warning(f'New-tab API response {reason}')
+    except Exception as exc:
+        logger.warning(f'New-tab approach failed ({exc}); trying API fallback')
+
+    # ── Method 3: context.request.get() with Referer header ───────────────────
+    # Passing a Referer satisfies CDN checks that blocked bare API requests.
+    try:
+        resp = context.request.get(
+            full_url,
+            headers={'Referer': meeting_url, 'Accept': 'application/pdf,*/*'},
+            timeout=120_000,
+        )
+        if resp.ok:
+            body = resp.body()
+            if len(body) >= 50_000 and body[:4] == b'%PDF':
+                with open(dest_path, 'wb') as fh:
+                    fh.write(body)
+                logger.info(f'Downloaded {len(body):,} bytes → {dest_path} (api+referer)')
+                return True
+            reason = f'too small ({len(body)} B)' if len(body) < 50_000 else 'not a valid PDF'
+            logger.warning(f'API+Referer response {reason}')
+    except Exception as exc:
+        logger.warning(f'API+Referer download failed ({exc}); trying requests fallback')
+
+    # ── Method 4: requests with browser cookies ────────────────────────────────
+    cookies = {c['name']: c['value'] for c in context.cookies()}
+    return _download_via_requests(full_url, dest_path, cookies)
 
 
 # ── Backfill helpers ──────────────────────────────────────────────────────────
@@ -227,8 +353,13 @@ def _collect_pdf_from_meeting_page(context, page, info, run_dir):
     best_href, best_title = scored[0]
 
     if _score_imc_link(best_title) == 0:
-        logger.info(f'  No IMC keyword match — not an investment meeting, skipping')
-        return None
+        if len(all_links) > 1:
+            # Multiple links but none match IMC keywords — not an investment meeting.
+            logger.info(f'  No IMC keyword match among {len(all_links)} links — skipping')
+            return None
+        # Single link with no IMC keyword: February meetings use one combined board
+        # book with no separate IMC label but still contain the investment table.
+        logger.info(f'  No IMC keyword but only 1 link — attempting: {best_title!r}')
 
     logger.info(f'  Selected: {best_title!r} → {best_href}')
 
@@ -247,44 +378,12 @@ def _collect_pdf_from_meeting_page(context, page, info, run_dir):
         return {'pdf_path': dest_path, 'meeting_url': meeting_url, 'as_of_hint': info['title']}
 
     if not best_href.lower().endswith('.pdf'):
-        logger.warning(f'  Non-PDF link ({best_href}) — skipping in backfill mode')
+        logger.warning(f'  Non-PDF URL ({best_href}) — skipping')
         return None
 
-    # ── Method 1: click the link and intercept the browser download ───────────
-    # Clicking from within the already-loaded meeting page uses the full browser
-    # session (cookies, referrer, headers) exactly as a real user would — the
-    # most reliable method for CDN-protected PDFs.
-    try:
-        with page.expect_download(timeout=120_000) as dl_info:
-            page.click(f'a[href="{original_href}"]', timeout=10_000)
-        dl_obj = dl_info.value
-        dl_obj.save_as(dest_path)
-        size = os.path.getsize(dest_path)
-        if size >= 50_000:
-            logger.info(f'  Downloaded {size:,} bytes → {dest_path} (click)')
-            return {'pdf_path': dest_path, 'meeting_url': meeting_url, 'as_of_hint': info['title']}
-        logger.warning(f'  Click download too small ({size} B); trying API fallback')
-        os.remove(dest_path)
-    except Exception as exc:
-        logger.warning(f'  Click download failed ({exc}); trying API fallback')
-
-    # ── Method 2: Playwright context.request.get → requests with cookies ──────
-    cookies = {c['name']: c['value'] for c in context.cookies()}
-
-    resp = context.request.get(best_href, timeout=120_000)
-    if not resp.ok:
-        logger.warning(f'  PDF request failed: HTTP {resp.status}')
+    if not _try_download_pdf(context, page, original_href, best_href, filename, dest_path, meeting_url):
+        logger.warning(f'  All download methods failed for {best_href}')
         return None
-
-    body = resp.body()
-    if len(body) < 50_000:
-        logger.warning(f'  API response too small ({len(body)} B); trying requests fallback')
-        if not _download_via_requests(best_href, dest_path, cookies):
-            return None
-    else:
-        with open(dest_path, 'wb') as fh:
-            fh.write(body)
-        logger.info(f'  Downloaded {len(body):,} bytes → {dest_path} (API)')
 
     return {'pdf_path': dest_path, 'meeting_url': meeting_url, 'as_of_hint': info['title']}
 
@@ -574,7 +673,8 @@ def download():
         logger.info(f'Selected: {best_title!r} → {best_href}')
 
         # ── Step 5: Download the PDF ──────────────────────────────────────────
-        cookies = {c['name']: c['value'] for c in context.cookies()}
+        # Keep original_href (relative) for the click selector.
+        original_href = best_href
 
         if not best_href.startswith('http'):
             best_href = _BASE_DOMAIN + best_href
@@ -582,39 +682,16 @@ def download():
         filename  = best_href.split('/')[-1].split('?')[0] or 'board_book.pdf'
         dest_path = os.path.join(run_dir, filename)
 
-        if best_href.lower().endswith('.pdf'):
-            # Use Playwright's API request context — shares the browser session's
-            # cookies automatically, so auth-gated PDFs work without needing to
-            # manually transfer cookies to a separate requests session.
-            logger.info(f'Downloading PDF via Playwright request context: {best_href}')
-            resp = context.request.get(best_href, timeout=120_000)
-            if not resp.ok:
-                raise RuntimeError(
-                    f'PDF request failed: HTTP {resp.status} from {best_href}'
-                )
-            body = resp.body()
-            if len(body) < 50_000:
-                # Fallback: try requests with cookies in case of CDN redirect
-                logger.warning(
-                    f'Playwright response too small ({len(body)} B); '
-                    'falling back to requests with browser cookies'
-                )
-                if not _download_via_requests(best_href, dest_path, cookies):
-                    raise RuntimeError(f'Failed to download PDF from {best_href}')
-            else:
-                with open(dest_path, 'wb') as fh:
-                    fh.write(body)
-                logger.info(f'Downloaded {len(body):,} bytes → {dest_path}')
-        else:
-            # Non-PDF link (e.g. a viewer page) — use Playwright download interception
-            logger.info(f'Opening viewer: {best_href}')
-            with page.expect_download(timeout=120_000) as dl_info:
-                page.evaluate(f"window.open('{best_href}', '_blank')")
-            dl = dl_info.value
-            dl.save_as(dest_path)
-            if not os.path.exists(dest_path) or os.path.getsize(dest_path) < 50_000:
-                raise RuntimeError(f'Playwright download produced invalid file: {dest_path}')
-            logger.info(f'Download complete via Playwright: {dest_path}')
+        if not best_href.lower().endswith('.pdf'):
+            raise RuntimeError(
+                f'Selected link is not a PDF: {best_href} — '
+                'check IMC_KEYWORDS or inspect the meeting page manually'
+            )
+
+        if not _try_download_pdf(
+            context, page, original_href, best_href, filename, dest_path, meeting_url
+        ):
+            raise RuntimeError(f'All download methods failed for {best_href}')
 
         logger.info(f'Scraper complete: {dest_path}')
         return {

@@ -69,7 +69,10 @@ def _find_table_page(doc):
 
     def search(indices):
         for i in indices:
-            if _score_page(page_texts[i]) >= TABLE_CONFIRM_MIN:
+            # Require an as-of date too: narrative pages (e.g. committee
+            # minutes) can hit the keyword threshold without holding the table.
+            if (_score_page(page_texts[i]) >= TABLE_CONFIRM_MIN
+                    and _parse_as_of(page_texts[i])[0] is not None):
                 return i
         return None
 
